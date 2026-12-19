@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="
+    @anim/opera_ads_*,
+    @attr/opera_ads_*,
+    @color/opera_ads_*,
+    @dimen/opera_ads_*,
+    @drawable/opera_ads_*,
+    @id/opera_ads_*,
+    @layout/opera_ads_*,
+    @string/opera_ads_*" />
