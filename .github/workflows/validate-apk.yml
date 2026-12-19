@@ -60,13 +60,20 @@ jobs:
           "$SDKMGR" --sdk_root="$SDK_ROOT" "emulator" "platform-tools" "system-images;android-34;google_apis;arm64-v8a" > ci/out/sdk.txt 2>&1
           echo "sdkmanager_rc=$?" >> ci/out/sdk.txt
           tail -3 ci/out/sdk.txt
+          if [ -d "${ANDROID_HOME:-/nonexistent}/emulator" ]; then echo "$ANDROID_HOME/emulator" >> "$GITHUB_PATH"; fi
+          if [ -d "${ANDROID_HOME:-/nonexistent}/platform-tools" ]; then echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"; fi
 
       - name: Create AVD + boot (manual, patient - arm64 runs under TCG)
         run: |
           set -u
-          echo no | avdmanager create avd -n ciarm64 -k "system-images;android-34;google_apis;arm64-v8a" -d pixel6 > ci/out/avd.txt 2>&1
-          echo "avdmanager_rc=$?" >> ci/out/avd.txt
+          AVD_RC=0
+          echo no | avdmanager create avd -n ciarm64 -k "system-images;android-34;google_apis;arm64-v8a" > ci/out/avd.txt 2>&1 || AVD_RC=$?
+          echo "avdmanager_rc=$AVD_RC" >> ci/out/avd.txt
           cat ci/out/avd.txt
+          if [ "$AVD_RC" != "0" ]; then
+            echo "::error title=AVD::avdmanager create failed rc=$AVD_RC"
+            exit 1
+          fi
           adb start-server
           nohup emulator -avd ciarm64 -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none > ci/out/emulator.log 2>&1 &
           echo "emulator launched pid=$!" | tee ci/out/emulator_pid.txt
