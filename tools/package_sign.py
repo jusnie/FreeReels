@@ -22,7 +22,8 @@ KEY_DIR = os.path.join(ROOT, 'tools')
 CERT_PEM = os.path.join(KEY_DIR, 'yasuda_cert.pem')
 KEY_PEM = os.path.join(KEY_DIR, 'yasuda_key.pem')
 
-EXCLUDE_TOP = {'.git', '.gitignore', 'tools', 'README.md', '.diag.txt', 'FreeReels-Yasuda.apk'}
+EXCLUDE_TOP = {'.git', '.gitignore', 'tools', 'README.md', '.diag.txt', 'FreeReels-Yasuda.apk',
+               'StoryReel-Yasuda.ipa', 'ios', 'google_drive', 'ci', '.github'}
 SIG_STRIP = ('META-INF/MANIFEST.MF',)
 MAGIC = b'APK Sig Block 42'
 V2_ID = 0x7109871a
@@ -42,9 +43,9 @@ def collect_entries():
         if rel_dir == '.' and top in EXCLUDE_TOP:
             continue
         # skip excluded top-level dirs anywhere they appear as first component
-        dirnames[:] = [d for d in dirnames if not (rel_dir == '.' and d in EXCLUDE_TOP)]
+        dirnames[:] = [d for d in dirnames if not (rel_dir == '.' and (d in EXCLUDE_TOP or d.startswith('.')))]
         for fn in filenames:
-            if rel_dir == '.' and fn in EXCLUDE_TOP:
+            if rel_dir == '.' and (fn in EXCLUDE_TOP or fn.endswith('.ipa') or fn.startswith('.')):
                 continue
             rel = os.path.relpath(os.path.join(dirpath, fn), ROOT).replace(os.sep, '/')
             if rel in EXCLUDE_TOP:
@@ -96,6 +97,15 @@ def build_unsigned(entries, out_path):
             zi = zipfile.ZipInfo(rel, date_time=(1980, 1, 1, 0, 0, 0))
             zi.compress_type = zipfile.ZIP_STORED if rel in stored else zipfile.ZIP_DEFLATED
             zi.external_attr = 0o644 << 16
+            if rel in stored:
+                # Android R+ (targetSdk>=30) rejects the install (-124) unless
+                # resources.arsc is stored AND its data offset is4-byte aligned.
+                # Pad the local extra field so (header_start +30 + name + extra) %4 ==0.
+                base = zf.fp.tell() + 30 + len(rel.encode('utf-8'))
+                k = base % 4
+                if k:
+                    extra_len = (4 - k) + 4  # >=4 (field header) and (base+extra_len)%4==0
+                    zi.extra = struct.pack('<HH', 0x0000, extra_len - 4) + b'\x00' * (extra_len - 4)
             zf.writestr(zi, data)
     raw = open(out_path, 'rb').read()
     eocd = raw.rfind(b'PK\x05\x06')
