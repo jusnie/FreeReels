@@ -81,10 +81,16 @@ _set(0xc6, 0xca, ['add-float/2addr','sub-float/2addr','mul-float/2addr','div-flo
 _set(0xcb, 0xcf, ['add-double/2addr','sub-double/2addr','mul-double/2addr','div-double/2addr','rem-double/2addr'], '12x')
 _set(0xd0, 0xd7, ['add-int/lit16','rsub-int/lit16','mul-int/lit16','div-int/lit16','rem-int/lit16','and-int/lit16','or-int/lit16','xor-int/lit16'], '22s')
 _set(0xd8, 0xe2, ['add-int/lit8','rsub-int/lit8','mul-int/lit8','div-int/lit8','rem-int/lit8','and-int/lit8','or-int/lit8','xor-int/lit8','shl-int/lit8','shr-int/lit8','ushr-int/lit8'], '22b')
+OPS[0xfa] = ('invoke-custom', '35c')
+OPS[0xfb] = ('invoke-custom/range', '3rc')
+OPS[0xfc] = ('const-method-handle', '21c')
+OPS[0xfd] = ('const-method-type', '21c')
+OPS[0xfe] = ('invoke-polymorphic', '45cc')
+OPS[0xff] = ('invoke-polymorphic/range', '4rcc')
 
 LEN = {'10x':1,'12x':1,'11n':1,'11x':1,'10t':1,'20t':2,'22x':2,'21t':2,'21s':2,'21h':2,'21c':2,
        '23x':2,'22b':2,'22t':2,'22s':2,'22c':2,'30t':3,'32x':3,'31i':3,'31t':3,'31c':3,
-       '35c':3,'3rc':3,'51l':5}
+       '35c':3,'3rc':3,'51l':5,'45cc':4,'4rcc':4}
 
 class Dex:
     def __init__(self, path):
@@ -181,7 +187,7 @@ class Dex:
                             u += plen; continue
                     if ident == 0x03 and u+2 <= insns_sz:
                         size, = struct.unpack_from('<H', raw, u*2+2)
-                        plen = 2 + size*8
+                        plen = 2 + size*4
                         if u + plen <= insns_sz:
                             yield u, f'payload sparse-switch size={size}', plen
                             u += plen; continue
