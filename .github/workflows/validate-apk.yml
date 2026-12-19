@@ -31,70 +31,16 @@ jobs:
           sudo udevadm trigger --name-match=kvm
           ls -l /dev/kvm
 
-      - name: Locate/bootstrap Android SDK tools
-        run: |
-          set -u
-          mkdir -p ci/out
-          SDKMGR=""
-          if command -v sdkmanager >/dev/null 2>&1; then SDKMGR="$(command -v sdkmanager)"; fi
-          if [ -z "$SDKMGR" ]; then
-            for d in "${ANDROID_HOME:-}" "${ANDROID_SDK_ROOT:-}" /usr/local/lib/android/sdk /usr/lib/android-sdk "$HOME/Android/Sdk"; do
-              [ -n "$d" ] || continue
-              c=$(find "$d" -maxdepth 5 -name sdkmanager -type f 2>/dev/null | head -1 || true)
-              if [ -n "$c" ]; then SDKMGR="$c"; break; fi
-            done
-          fi
-          if [ -z "$SDKMGR" ]; then
-            echo "::notice title=SDK::sdkmanager absent - bootstrapping cmdline-tools from dl.google.com"
-            mkdir -p "$HOME/android-cmdline"
-            curl -fsSL -o /tmp/cmdtools.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
-            unzip -q /tmp/cmdtools.zip -d "$HOME/android-cmdline"
-            SDKMGR="$HOME/android-cmdline/cmdline-tools/bin/sdkmanager"
-          fi
-          echo "using sdkmanager=$SDKMGR" | tee ci/out/sdkmanager_path.txt
-          BIN_DIR="$(dirname "$SDKMGR")"
-          echo "$BIN_DIR" >> "$GITHUB_PATH"
-          if [ -d "${ANDROID_HOME:-/nonexistent}/emulator" ]; then echo "$ANDROID_HOME/emulator" >> "$GITHUB_PATH"; fi
-          SDK_ROOT="${ANDROID_HOME:-$HOME/android-sdk}"
-          yes | "$SDKMGR" --sdk_root="$SDK_ROOT" --licenses > ci/out/sdk_licenses.txt 2>&1 || true
-          "$SDKMGR" --sdk_root="$SDK_ROOT" "emulator" "platform-tools" "system-images;android-34;google_apis;arm64-v8a" > ci/out/sdk.txt 2>&1
-          echo "sdkmanager_rc=$?" >> ci/out/sdk.txt
-          tail -3 ci/out/sdk.txt
-          if [ -d "${ANDROID_HOME:-/nonexistent}/emulator" ]; then echo "$ANDROID_HOME/emulator" >> "$GITHUB_PATH"; fi
-          if [ -d "${ANDROID_HOME:-/nonexistent}/platform-tools" ]; then echo "$ANDROID_HOME/platform-tools" >> "$GITHUB_PATH"; fi
-
-      - name: Create AVD + boot (manual, patient - arm64 runs under TCG)
-        run: |
-          set -u
-          AVD_RC=0
-          echo no | avdmanager create avd -n ciarm64 -k "system-images;android-34;google_apis;arm64-v8a" > ci/out/avd.txt 2>&1 || AVD_RC=$?
-          echo "avdmanager_rc=$AVD_RC" >> ci/out/avd.txt
-          cat ci/out/avd.txt
-          if [ "$AVD_RC" != "0" ]; then
-            echo "::error title=AVD::avdmanager create failed rc=$AVD_RC"
-            exit 1
-          fi
-          adb start-server
-          nohup emulator -avd ciarm64 -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none > ci/out/emulator.log 2>&1 &
-          echo "emulator launched pid=$!" | tee ci/out/emulator_pid.txt
-          BOOTED=0
-          for i in $(seq 1 120); do
-            boot=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
-            if [ "$boot" = "1" ]; then
-              BOOTED=1
-              echo "BOOTED after $((i*15))s" | tee ci/out/boot_time.txt
-              break
-            fi
-            sleep 15
-          done
-          if [ "$BOOTED" != "1" ]; then
-            echo "::error title=Emulator boot::did not complete in30 minutes"
-            tail -60 ci/out/emulator.log | tee ci/out/boot_fail_tail.txt || true
-            exit 1
-          fi
-
-      - name: Install & launch APK
-        run: bash ci/run_apk.sh
+      - name: Boot arm64 emulator + install & launch APK
+        uses: ReactiveCircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: arm64-v8a
+          emulator-boot-timeout: 1800
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          disable-animations: true
+          script: bash ci/run_apk.sh
 
       - name: Publish evidence (annotations + branch)
         if: always()
