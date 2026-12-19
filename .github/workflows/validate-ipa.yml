@@ -48,7 +48,7 @@ jobs:
 
           xcrun simctl list runtimes | tee ci/out/runtimes.txt
           xcrun simctl list devicetypes | tee ci/out/devicetypes.txt
-          DT=$(grep -E 'iPhone[0-9]+ ' ci/out/devicetypes.txt | head -1 | grep -oE 'com\.apple\.CoreSimulator\.SimDeviceType\.[A-Za-z0-9-]+' || true)
+          DT=$(grep -E 'iPhone [0-9]' ci/out/devicetypes.txt | head -1 | grep -oE 'com\.apple\.CoreSimulator\.SimDeviceType\.[A-Za-z0-9-]+' || true)
           RT=$(grep -E '^iOS ' ci/out/runtimes.txt | head -1 | grep -oE 'com\.apple\.CoreSimulator\.SimRuntime\.[A-Za-z0-9.-]+' || true)
           echo "device_type=$DT runtime=$RT" | tee ci/out/create.txt
           UDID=""

@@ -31,15 +31,39 @@ jobs:
           sudo udevadm trigger --name-match=kvm
           ls -l /dev/kvm
 
-      - name: Boot emulator, install & launch APK
-        uses: ReactiveCircus/android-emulator-runner@v2
-        with:
-          api-level: 34
-          target: google_apis
-          arch: arm64-v8a
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          disable-animations: true
-          script: bash ci/run_apk.sh
+      - name: Install SDK packages (arm64 image)
+        run: |
+          mkdir -p ci/out
+          yes | sdkmanager --licenses > ci/out/sdk_licenses.txt 2>&1 || true
+          sdkmanager "emulator" "platform-tools" "system-images;android-34;google_apis;arm64-v8a" > ci/out/sdk.txt 2>&1
+          tail -3 ci/out/sdk.txt
+
+      - name: Create AVD + boot (manual, patient - arm64 runs under TCG)
+        run: |
+          set -u
+          echo no | avdmanager create avd -n ciarm64 -k "system-images;android-34;google_apis;arm64-v8a" -d pixel6 > ci/out/avd.txt 2>&1
+          cat ci/out/avd.txt
+          adb start-server
+          nohup emulator -avd ciarm64 -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none > ci/out/emulator.log 2>&1 &
+          echo "emulator launched pid=$!" | tee ci/out/emulator_pid.txt
+          BOOTED=0
+          for i in $(seq 1 120); do
+            boot=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r' || true)
+            if [ "$boot" = "1" ]; then
+              BOOTED=1
+              echo "BOOTED after $((i*15))s" | tee ci/out/boot_time.txt
+              break
+            fi
+            sleep 15
+          done
+          if [ "$BOOTED" != "1" ]; then
+            echo "::error title=Emulator boot::did not complete in30 minutes"
+            tail -60 ci/out/emulator.log | tee ci/out/boot_fail_tail.txt || true
+            exit 1
+          fi
+
+      - name: Install & launch APK
+        run: bash ci/run_apk.sh
 
       - name: Publish evidence (annotations + branch)
         if: always()
