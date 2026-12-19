@@ -31,17 +31,41 @@ jobs:
           sudo udevadm trigger --name-match=kvm
           ls -l /dev/kvm
 
-      - name: Install SDK packages (arm64 image)
+      - name: Locate/bootstrap Android SDK tools
         run: |
+          set -u
           mkdir -p ci/out
-          yes | sdkmanager --licenses > ci/out/sdk_licenses.txt 2>&1 || true
-          sdkmanager "emulator" "platform-tools" "system-images;android-34;google_apis;arm64-v8a" > ci/out/sdk.txt 2>&1
+          SDKMGR=""
+          if command -v sdkmanager >/dev/null 2>&1; then SDKMGR="$(command -v sdkmanager)"; fi
+          if [ -z "$SDKMGR" ]; then
+            for d in "${ANDROID_HOME:-}" "${ANDROID_SDK_ROOT:-}" /usr/local/lib/android/sdk /usr/lib/android-sdk "$HOME/Android/Sdk"; do
+              [ -n "$d" ] || continue
+              c=$(find "$d" -maxdepth 5 -name sdkmanager -type f 2>/dev/null | head -1 || true)
+              if [ -n "$c" ]; then SDKMGR="$c"; break; fi
+            done
+          fi
+          if [ -z "$SDKMGR" ]; then
+            echo "::notice title=SDK::sdkmanager absent - bootstrapping cmdline-tools from dl.google.com"
+            mkdir -p "$HOME/android-cmdline"
+            curl -fsSL -o /tmp/cmdtools.zip https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            unzip -q /tmp/cmdtools.zip -d "$HOME/android-cmdline"
+            SDKMGR="$HOME/android-cmdline/cmdline-tools/bin/sdkmanager"
+          fi
+          echo "using sdkmanager=$SDKMGR" | tee ci/out/sdkmanager_path.txt
+          BIN_DIR="$(dirname "$SDKMGR")"
+          echo "$BIN_DIR" >> "$GITHUB_PATH"
+          if [ -d "${ANDROID_HOME:-/nonexistent}/emulator" ]; then echo "$ANDROID_HOME/emulator" >> "$GITHUB_PATH"; fi
+          SDK_ROOT="${ANDROID_HOME:-$HOME/android-sdk}"
+          yes | "$SDKMGR" --sdk_root="$SDK_ROOT" --licenses > ci/out/sdk_licenses.txt 2>&1 || true
+          "$SDKMGR" --sdk_root="$SDK_ROOT" "emulator" "platform-tools" "system-images;android-34;google_apis;arm64-v8a" > ci/out/sdk.txt 2>&1
+          echo "sdkmanager_rc=$?" >> ci/out/sdk.txt
           tail -3 ci/out/sdk.txt
 
       - name: Create AVD + boot (manual, patient - arm64 runs under TCG)
         run: |
           set -u
           echo no | avdmanager create avd -n ciarm64 -k "system-images;android-34;google_apis;arm64-v8a" -d pixel6 > ci/out/avd.txt 2>&1
+          echo "avdmanager_rc=$?" >> ci/out/avd.txt
           cat ci/out/avd.txt
           adb start-server
           nohup emulator -avd ciarm64 -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none > ci/out/emulator.log 2>&1 &
@@ -72,9 +96,10 @@ jobs:
         run: |
           mkdir -p ci/out
           if [ -f ci/out/verdict.txt ]; then echo "::notice title=Verdict::$(tr '\n' ' ' < ci/out/verdict.txt)"; fi
-          if [ -f ci/out/install.txt ]; then echo "::notice title=Install::$(tail -n 3 ci/out/install.txt | tr '\n' ' ')"; fi
-          if [ -f ci/out/launch.txt ]; then echo "::notice title=Launch::$(tail -n 3 ci/out/launch.txt | tr '\n' ' ')"; fi
+          if [ -f ci/out/install.txt ]; then echo "::notice title=Install::$(tr '\n' ' ' < ci/out/install.txt | tail -c 400)"; fi
+          if [ -f ci/out/launch.txt ]; then echo "::notice title=Launch::$(tail -c 400 ci/out/launch.txt | tr '\n' ' ')"; fi
           if [ -f ci/out/activity.txt ]; then echo "::notice title=Foreground::$(head -n 3 ci/out/activity.txt | tr '\n' ' ')"; fi
+          if [ -f ci/out/boot_time.txt ]; then echo "::notice title=Boot::$(cat ci/out/boot_time.txt)"; fi
           if [ -f ci/out/crash.txt ]; then
             grep -E 'FATAL|Process:|Exception' ci/out/crash.txt | tail -n 8 | while IFS= read -r l; do echo "::warning title=Crash::${l}"; done
           fi

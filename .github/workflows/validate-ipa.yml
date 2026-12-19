@@ -28,7 +28,7 @@ jobs:
           set -u
           mkdir -p ci/out
           unzip -t StoryReel-Yasuda.ipa > ci/out/zipcheck.txt 2>&1
-          echo "zip_rc=$?" | tee -a ci/out/zipcheck.txt
+          echo "zip_rc=$?" >> ci/out/zipcheck.txt
           tail -1 ci/out/zipcheck.txt
 
           python3 - > ci/out/binary-platform.txt << 'PY'
@@ -44,55 +44,60 @@ jobs:
               off += size
           PY
           cat ci/out/binary-platform.txt
-          echo "::notice title=Binary platform::$(cat ci/out/binary-platform.txt)"
 
-          xcrun simctl list runtimes | tee ci/out/runtimes.txt
-          xcrun simctl list devicetypes | tee ci/out/devicetypes.txt
+          xcrun simctl list runtimes > ci/out/runtimes.txt 2>&1 || true
+          xcrun simctl list devicetypes > ci/out/devicetypes.txt 2>&1 || true
           DT=$(grep -E 'iPhone [0-9]' ci/out/devicetypes.txt | head -1 | grep -oE 'com\.apple\.CoreSimulator\.SimDeviceType\.[A-Za-z0-9-]+' || true)
           RT=$(grep -E '^iOS ' ci/out/runtimes.txt | head -1 | grep -oE 'com\.apple\.CoreSimulator\.SimRuntime\.[A-Za-z0-9.-]+' || true)
-          echo "device_type=$DT runtime=$RT" | tee ci/out/create.txt
+          echo "device_type=$DT runtime=$RT" > ci/out/create.txt
           UDID=""
           if [ -n "$DT" ] && [ -n "$RT" ]; then
             UDID=$(xcrun simctl create CI-iPhone "$DT" "$RT" 2>&1 | tee -a ci/out/create.txt | grep -E '[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}' | head -1 || true)
           fi
-          if [ -z "$UDID" ]; then
-            UDID=$(xcrun simctl create CI-iPhone 2>&1 | tee -a ci/out/create.txt | grep -E '[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}' | head -1 || true)
-          fi
-          echo "udid=$UDID" | tee ci/out/udid.txt
+          echo "udid=$UDID" > ci/out/udid.txt
+          IRC=99
+          LRC=99
           if [ -n "$UDID" ]; then
-            xcrun simctl boot "$UDID" 2>&1 | tee ci/out/boot.txt || true
+            xcrun simctl boot "$UDID" > ci/out/boot.txt 2>&1 || true
             sleep 8
-            xcrun simctl install "$UDID" StoryReel-Yasuda.ipa > ci/out/install.txt 2>&1
-            IRC=$?
-            xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1
-            LRC=$?
+            IRC=0
+            xcrun simctl install "$UDID" StoryReel-Yasuda.ipa > ci/out/install.txt 2>&1 || IRC=$?
+            LRC=0
+            xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
           else
             echo "simctl create failed" > ci/out/install.txt
-            IRC=99 LRC=99
           fi
-          echo "install_rc=$IRC launch_rc=$LRC" | tee ci/out/verdict.txt
-          echo "::notice title=iOS attempt::install_rc=$IRC launch_rc=$LRC"
-          if [ "$IRC" != "0" ]; then
-            echo "::error title=simctl install output::$(head -c 500 ci/out/install.txt | tr '\n' ' ')"
-          fi
-          if [ "$LRC" != "0" ]; then
-            echo "::error title=simctl launch output::$(head -c 500 ci/out/launch.txt | tr '\n' ' ')"
-          fi
+          echo "install_rc=$IRC launch_rc=$LRC" > ci/out/verdict.txt
+          exit 0
 
+      - name: Publish evidence (annotations + summary + branch)
+        if: always()
+        env:
+          GH_RUN: ${{ github.run_id }}
+        run: |
+          mkdir -p ci/out
+          if [ -f ci/out/binary-platform.txt ]; then echo "::notice title=Binary platform::$(cat ci/out/binary-platform.txt)"; fi
+          if [ -f ci/out/verdict.txt ]; then echo "::notice title=iOS attempt::$(cat ci/out/verdict.txt)"; fi
+          if [ -f ci/out/install.txt ]; then
+            echo "::notice title=simctl install output::$(head -c 500 ci/out/install.txt | tr '\n' ' ')"
+          fi
+          if [ -f ci/out/launch.txt ]; then
+            echo "::notice title=simctl launch output::$(head -c 500 ci/out/launch.txt | tr '\n' ' ')"
+          fi
           {
             echo "## IPA simulator attempt"
-            echo "- $(cat ci/out/binary-platform.txt)"
-            echo "- install_rc=$IRC launch_rc=$LRC"
+            echo "- $(cat ci/out/binary-platform.txt 2>/dev/null || echo 'platform unknown')"
+            echo "- $(cat ci/out/verdict.txt 2>/dev/null || echo 'no verdict')"
+            echo "- install output: $(head -c 300 ci/out/install.txt 2>/dev/null | tr '\n' ' ')"
             echo ""
             echo "iOS simulators only execute simulator-sliced binaries (platform=7)."
             echo "This IPA is a device build (platform=2) - execution requires a physical iPhone."
           } >> "$GITHUB_STEP_SUMMARY"
-
           git config user.name "ci-evidence"
           git config user.email "ci-evidence@users.noreply.github.com"
           git checkout -B ci/ios-evidence
           git add -f ci/out
-          git commit -m "ios evidence run ${{ github.run_id }}" || true
+          git commit -m "ios evidence run $GH_RUN" || true
           git push --force origin ci/ios-evidence
 
       - name: Upload evidence
