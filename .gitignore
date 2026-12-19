@@ -1,3 +1,8 @@
 tools/__pycache__/
 tools/yasuda_key.pem
 tools/yasuda_cert.pem
+
+# iOS artifacts (large; never commit)
+google_drive/
+ios/
+*.ipa
