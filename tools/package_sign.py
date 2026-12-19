@@ -22,7 +22,7 @@ KEY_DIR = os.path.join(ROOT, 'tools')
 CERT_PEM = os.path.join(KEY_DIR, 'yasuda_cert.pem')
 KEY_PEM = os.path.join(KEY_DIR, 'yasuda_key.pem')
 
-EXCLUDE_TOP = {'.git', 'tools', 'README.md', '.diag.txt', 'FreeReels-Yasuda.apk'}
+EXCLUDE_TOP = {'.git', '.gitignore', 'tools', 'README.md', '.diag.txt', 'FreeReels-Yasuda.apk'}
 SIG_STRIP = ('META-INF/MANIFEST.MF',)
 MAGIC = b'APK Sig Block 42'
 V2_ID = 0x7109871a
