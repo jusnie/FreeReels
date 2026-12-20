@@ -88,20 +88,31 @@ jobs:
             xcrun simctl install "$UDID" simtest/Payload/Reel.app > ci/out/install.txt 2>&1 || IRC=$?
             LRC=0
             xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
-            sleep 15
+            sleep 3
+            xcrun simctl io "$UDID" screenshot ci/out/screenshot-early.png > ci/out/screenshot.txt 2>&1 || true
+            sleep 12
             xcrun simctl spawn "$UDID" ps -ax 2>/dev/null | grep -iE 'Reel\.app/Reel|storyreel' | grep -v grep > ci/out/running.txt || true
             if [ -s ci/out/running.txt ]; then
               echo "process_alive=yes" >> ci/out/running.txt
             else
               echo "process_alive=no" > ci/out/running.txt
             fi
-            xcrun simctl io "$UDID" screenshot ci/out/screenshot.png > ci/out/screenshot.txt 2>&1 || true
-            ls -t ~/Library/Logs/DiagnosticReports/ 2>/dev/null | grep -iE 'reel|storyreel' | head -5 > ci/out/crashreports.txt || true
-            for f in $(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -5); do
+            xcrun simctl io "$UDID" screenshot ci/out/screenshot.png >> ci/out/screenshot.txt 2>&1 || true
+            # app's own log output (NSLog/os_log) around the launch window
+            xcrun simctl spawn "$UDID" log show --last 5m --predicate 'process == "Reel"' --style compact > ci/out/applog.txt 2>&1 || true
+            tail -c 200000 ci/out/applog.txt > ci/out/applog.tail.txt || true
+            # give crash reports time to flush, then capture (main app first)
+            sleep 12
+            ls -t ~/Library/Logs/DiagnosticReports/ 2>/dev/null | head -10 > ci/out/crashreports.txt || true
+            for f in $(ls -t ~/Library/Logs/DiagnosticReports/Reel-*.ips 2>/dev/null | head -2); do
+              echo "== $f" >> ci/out/crashreports.txt
+              head -c14000 "$f" >> ci/out/crashreports.txt
+            done
+            for f in $(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -4); do
               case "$f" in
                 *[Rr]eel*)
                   echo "== $f" >> ci/out/crashreports.txt
-                  head -c3000 "$f" >> ci/out/crashreports.txt
+                  head -c6000 "$f" >> ci/out/crashreports.txt
                   ;;
               esac
             done
@@ -122,6 +133,8 @@ jobs:
           if [ -f ci/out/simbuild.txt ]; then echo "::notice title=Sim copy build::$(head -c 300 ci/out/simbuild.txt | tr '\n' ' ')"; fi
           if [ -f ci/out/verdict.txt ]; then echo "::notice title=iOS sim verdict::$(cat ci/out/verdict.txt)"; fi
           if [ -f ci/out/running.txt ]; then echo "::notice title=Process check::$(tail -1 ci/out/running.txt)"; fi
+          if [ -f ci/out/applog.tail.txt ]; then echo "::notice title=App log tail::$(tail -c 600 ci/out/applog.tail.txt | tr '\n' ' ')"; fi
+          if [ -f ci/out/crashreports.txt ]; then echo "::notice title=Crash reports::$(head -c 400 ci/out/crashreports.txt | tr '\n' ' ')"; fi
           if [ -f ci/out/install.txt ]; then
             echo "::notice title=simctl install output::$(head -c 500 ci/out/install.txt | tr '\n' ' ')"
           fi
