@@ -17,19 +17,23 @@ permissions:
 
 jobs:
   ios-simulator-attempt:
-    name: iOS simulator attempt (device binary wall check)
+    name: iOS simulator attempt (install + launch + screenshot)
     runs-on: macos-latest
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
 
-      - name: Structural checks + simulator install/launch attempt
+      - name: Structural checks + simulator run of platform-patched copy
         run: |
           set -u
           mkdir -p ci/out
           unzip -t StoryReel-Yasuda.ipa > ci/out/zipcheck.txt 2>&1
           echo "zip_rc=$?" >> ci/out/zipcheck.txt
           tail -1 ci/out/zipcheck.txt
+
+          uname -m > ci/out/host-arch.txt
+          sw_vers > ci/out/host-os.txt || true
+          echo "host=$(uname -m)"
 
           python3 - > ci/out/binary-platform.txt << 'PY'
           import struct, zipfile
@@ -45,6 +49,26 @@ jobs:
           PY
           cat ci/out/binary-platform.txt
 
+          # --- simulator-test COPY: patch platform 2->7 in every Mach-O (shipped IPA untouched) ---
+          python3 ci/make_sim_test.py StoryReel-Yasuda.ipa simtest > ci/out/simbuild.txt 2>&1
+          echo "simbuild_rc=$?" >> ci/out/simbuild.txt
+          cat ci/out/simbuild.txt
+
+          # ad-hoc sign the copy (simulator accepts ad-hoc; regenerates CodeResources)
+          if codesign --force --deep --sign - simtest/Payload/Reel.app > ci/out/codesign.txt 2>&1; then
+            echo "codesign_mode=deep" >> ci/out/codesign.txt
+          else
+            echo "--deep failed, per-binary fallback" >> ci/out/codesign.txt
+            find simtest/Payload -type f | while read -r f; do
+              if file "$f" | grep -q 'Mach-O'; then
+                codesign --force --sign - "$f" >> ci/out/codesign.txt 2>&1 || true
+              fi
+            done
+            codesign --force --sign - simtest/Payload/Reel.app >> ci/out/codesign.txt 2>&1 || true
+          fi
+          codesign -dv simtest/Payload/Reel.app >> ci/out/codesign.txt 2>&1 || true
+          head -10 ci/out/codesign.txt
+
           xcrun simctl list runtimes > ci/out/runtimes.txt 2>&1 || true
           xcrun simctl list devicetypes > ci/out/devicetypes.txt 2>&1 || true
           DT=$(grep -E 'iPhone [0-9]' ci/out/devicetypes.txt | head -1 | grep -oE 'com\.apple\.CoreSimulator\.SimDeviceType\.[A-Za-z0-9-]+' || true)
@@ -59,11 +83,28 @@ jobs:
           LRC=99
           if [ -n "$UDID" ]; then
             xcrun simctl boot "$UDID" > ci/out/boot.txt 2>&1 || true
-            sleep 8
+            xcrun simctl bootstatus "$UDID" -b >> ci/out/boot.txt 2>&1 || sleep 15
             IRC=0
-            xcrun simctl install "$UDID" StoryReel-Yasuda.ipa > ci/out/install.txt 2>&1 || IRC=$?
+            xcrun simctl install "$UDID" simtest/Payload/Reel.app > ci/out/install.txt 2>&1 || IRC=$?
             LRC=0
             xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
+            sleep 15
+            xcrun simctl spawn "$UDID" ps -ax 2>/dev/null | grep -iE 'Reel\.app/Reel|storyreel' | grep -v grep > ci/out/running.txt || true
+            if [ -s ci/out/running.txt ]; then
+              echo "process_alive=yes" >> ci/out/running.txt
+            else
+              echo "process_alive=no" > ci/out/running.txt
+            fi
+            xcrun simctl io "$UDID" screenshot ci/out/screenshot.png > ci/out/screenshot.txt 2>&1 || true
+            ls -t ~/Library/Logs/DiagnosticReports/ 2>/dev/null | grep -iE 'reel|storyreel' | head -5 > ci/out/crashreports.txt || true
+            for f in $(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -5); do
+              case "$f" in
+                *[Rr]eel*)
+                  echo "== $f" >> ci/out/crashreports.txt
+                  head -c3000 "$f" >> ci/out/crashreports.txt
+                  ;;
+              esac
+            done
           else
             echo "simctl create failed" > ci/out/install.txt
           fi
@@ -76,8 +117,11 @@ jobs:
           GH_RUN: ${{ github.run_id }}
         run: |
           mkdir -p ci/out
-          if [ -f ci/out/binary-platform.txt ]; then echo "::notice title=Binary platform::$(cat ci/out/binary-platform.txt)"; fi
-          if [ -f ci/out/verdict.txt ]; then echo "::notice title=iOS attempt::$(cat ci/out/verdict.txt)"; fi
+          if [ -f ci/out/host-arch.txt ]; then echo "::notice title=Host arch::$(cat ci/out/host-arch.txt)"; fi
+          if [ -f ci/out/binary-platform.txt ]; then echo "::notice title=Shipped IPA platform::$(cat ci/out/binary-platform.txt)"; fi
+          if [ -f ci/out/simbuild.txt ]; then echo "::notice title=Sim copy build::$(head -c 300 ci/out/simbuild.txt | tr '\n' ' ')"; fi
+          if [ -f ci/out/verdict.txt ]; then echo "::notice title=iOS sim verdict::$(cat ci/out/verdict.txt)"; fi
+          if [ -f ci/out/running.txt ]; then echo "::notice title=Process check::$(tail -1 ci/out/running.txt)"; fi
           if [ -f ci/out/install.txt ]; then
             echo "::notice title=simctl install output::$(head -c 500 ci/out/install.txt | tr '\n' ' ')"
           fi
@@ -85,13 +129,15 @@ jobs:
             echo "::notice title=simctl launch output::$(head -c 500 ci/out/launch.txt | tr '\n' ' ')"
           fi
           {
-            echo "## IPA simulator attempt"
-            echo "- $(cat ci/out/binary-platform.txt 2>/dev/null || echo 'platform unknown')"
+            echo "## IPA simulator run (platform-patched test copy)"
+            echo "- host: $(cat ci/out/host-arch.txt 2>/dev/null || echo '?') / $(head -1 ci/out/host-os.txt 2>/dev/null || echo '?')"
+            echo "- shipped IPA: $(cat ci/out/binary-platform.txt 2>/dev/null || echo 'platform unknown')"
+            echo "- sim copy: $(head -1 ci/out/simbuild.txt 2>/dev/null || echo 'not built')"
             echo "- $(cat ci/out/verdict.txt 2>/dev/null || echo 'no verdict')"
+            echo "- alive: $(tail -1 ci/out/running.txt 2>/dev/null || echo '?')"
             echo "- install output: $(head -c 300 ci/out/install.txt 2>/dev/null | tr '\n' ' ')"
-            echo ""
-            echo "iOS simulators only execute simulator-sliced binaries (platform=7)."
-            echo "This IPA is a device build (platform=2) - execution requires a physical iPhone."
+            echo "- launch output: $(head -c 300 ci/out/launch.txt 2>/dev/null | tr '\n' ' ')"
+            echo "- screenshot: ci/out/screenshot.png, crash reports: ci/out/crashreports.txt"
           } >> "$GITHUB_STEP_SUMMARY"
           git config user.name "ci-evidence"
           git config user.email "ci-evidence@users.noreply.github.com"
