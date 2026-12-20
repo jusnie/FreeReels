@@ -54,20 +54,24 @@ jobs:
           echo "simbuild_rc=$?" >> ci/out/simbuild.txt
           cat ci/out/simbuild.txt
 
-          # ad-hoc sign the copy (simulator accepts ad-hoc; regenerates CodeResources)
-          if codesign --force --deep --sign - simtest/Payload/Reel.app > ci/out/codesign.txt 2>&1; then
-            echo "codesign_mode=deep" >> ci/out/codesign.txt
-          else
-            echo "--deep failed, per-binary fallback" >> ci/out/codesign.txt
-            find simtest/Payload -type f | while read -r f; do
-              if file "$f" | grep -q 'Mach-O'; then
-                codesign --force --sign - "$f" >> ci/out/codesign.txt 2>&1 || true
-              fi
-            done
-            codesign --force --sign - simtest/Payload/Reel.app >> ci/out/codesign.txt 2>&1 || true
-          fi
-          codesign -dv simtest/Payload/Reel.app >> ci/out/codesign.txt 2>&1 || true
-          head -10 ci/out/codesign.txt
+          # ad-hoc sign the copy: inner-first (deep is deprecated/buggy and left
+          # stale signatures on patched frameworks -> dyld "code signature invalid")
+          : > ci/out/codesign.txt
+          for fw in simtest/Payload/Reel.app/Frameworks/*.framework; do
+            [ -e "$fw" ] && codesign --force --sign - "$fw" >> ci/out/codesign.txt 2>&1 || true
+          done
+          for dylib in simtest/Payload/Reel.app/Frameworks/*.dylib simtest/Payload/Reel.app/*.dylib; do
+            [ -e "$dylib" ] && codesign --force --sign - "$dylib" >> ci/out/codesign.txt 2>&1 || true
+          done
+          for appex in simtest/Payload/Reel.app/PlugIns/*.appex; do
+            [ -e "$appex" ] && codesign --force --sign - "$appex" >> ci/out/codesign.txt 2>&1 || true
+          done
+          codesign --force --sign - simtest/Payload/Reel.app >> ci/out/codesign.txt 2>&1 || true
+          echo "codesign_mode=manual-inner-first" >> ci/out/codesign.txt
+          codesign --verify --deep --strict --verbose=2 simtest/Payload/Reel.app > ci/out/csverify.txt 2>&1
+          echo "csverify_rc=$?" >> ci/out/csverify.txt
+          head -6 ci/out/csverify.txt
+          head -6 ci/out/codesign.txt
 
           xcrun simctl list runtimes > ci/out/runtimes.txt 2>&1 || true
           xcrun simctl list devicetypes > ci/out/devicetypes.txt 2>&1 || true
@@ -133,6 +137,7 @@ jobs:
           if [ -f ci/out/simbuild.txt ]; then echo "::notice title=Sim copy build::$(head -c 300 ci/out/simbuild.txt | tr '\n' ' ')"; fi
           if [ -f ci/out/verdict.txt ]; then echo "::notice title=iOS sim verdict::$(cat ci/out/verdict.txt)"; fi
           if [ -f ci/out/running.txt ]; then echo "::notice title=Process check::$(tail -1 ci/out/running.txt)"; fi
+          if [ -f ci/out/csverify.txt ]; then echo "::notice title=Codesign verify::$(head -3 ci/out/csverify.txt | tr '\n' ' ')"; fi
           if [ -f ci/out/applog.tail.txt ]; then echo "::notice title=App log tail::$(tail -c 600 ci/out/applog.tail.txt | tr '\n' ' ')"; fi
           if [ -f ci/out/crashreports.txt ]; then echo "::notice title=Crash reports::$(head -c 400 ci/out/crashreports.txt | tr '\n' ' ')"; fi
           if [ -f ci/out/install.txt ]; then
