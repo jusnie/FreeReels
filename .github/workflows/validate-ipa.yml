@@ -149,6 +149,13 @@ jobs:
               echo "== System Events GUI click on Thank you (real mouse event) =="
               python3 ci/gui_click.py || true
               SHOT ci/out/screenshot-guiclick.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== ax-coresimulator dismiss Thank you =="
+              TAP ui tap "Thank you" --api ax-coresimulator || true
+              sleep 1.5
+              SHOT ci/out/screenshot-axcs1.png >> ci/out/screenshot.txt 2>&1 || true
+              TAP ui tap 194 562 --api ax-coresimulator || true
+              sleep 1.5
+              SHOT ci/out/screenshot-axcs2.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== HID tap thank-you points (app alive now) =="
               TAP ui tap 194 562
               sleep 1.5
@@ -180,10 +187,14 @@ jobs:
               echo "== feed: ax press =="
               TAP ui tap 202 1160 --api ax || true
               TAP ui tap 186 539 --api ax || true
+              TAP ui tap 202 1160 --api ax-coresimulator || true
+              TAP ui tap 186 539 --api ax-coresimulator || true
+              TAP ui tap 200 400 --api ax-coresimulator || true
               sleep 6
               SHOT ci/out/screenshot-after-feed.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== locked-episode taps (unlock check) =="
               TAP ui tap 213 296 --api ax || true
+              TAP ui tap 213 296 --api ax-coresimulator || true
               TAP ui tap 213 296 || true
               sleep 4
               SHOT ci/out/screenshot-after-episode.png >> ci/out/screenshot.txt 2>&1 || true
