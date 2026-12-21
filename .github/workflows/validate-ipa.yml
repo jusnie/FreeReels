@@ -150,19 +150,26 @@ jobs:
               TAP ui describe-all --json > /tmp/axtree.json || true
               head -c4000 /tmp/axtree.json || true
               echo ""
-              echo "== dismiss dialog: AX label + HID, x5 rounds =="
-              for i in 1 2 3; do
-                TAP ui tap "Thank you" --api ax || true
-                TAP ui tap "Thank you" --api axbridge || true
+              echo "== dismiss dialog: HID only (AX blocked by dialog), x6 rounds =="
+              for i in 1 2 3 4 5 6; do
                 TAP ui tap 194 562 || true
-                sleep 1.5
+                sleep 1
+                TAP ui tap 581 1685 || true
+                sleep 1
+                if [ $((i % 2)) -eq 0 ]; then
+                  SHOT ci/out/screenshot-dismiss$i.png >> ci/out/screenshot.txt 2>&1 || true
+                fi
               done
               SHOT ci/out/screenshot-dismiss.png >> ci/out/screenshot.txt 2>&1 || true
-              echo "== feed navigation: HID + AX coords, x4 rounds =="
-              for i in 1 2; do
+              echo "== ax tree after dismiss =="
+              TAP ui describe-all --json > /tmp/axtree2.json || true
+              head -c4000 /tmp/axtree2.json || true
+              echo ""
+              echo "== feed navigation: HID + AX coords, x3 rounds =="
+              for i in 1 2 3; do
                 TAP ui tap 202 1160 --api ax || true
                 TAP ui tap 186 539 --api ax || true
-                TAP ui tap 194 562 || true
+                TAP ui tap 200 400 || true
                 sleep 2
               done
               sleep 4
