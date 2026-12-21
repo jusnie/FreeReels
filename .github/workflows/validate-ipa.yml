@@ -177,6 +177,10 @@ jobs:
               TAP ui tap 186 539 --api ax || true
               sleep 6
               xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-feed.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== close episodes panel (X) =="
+              TAP ui tap 350 433 || true
+              sleep 3
+              xcrun simctl io "$UDID" screenshot ci/out/screenshot-video.png >> ci/out/screenshot.txt 2>&1 || true
             } > ci/out/idb.txt 2>&1 || true
             tail -15 ci/out/idb.txt || true
             xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap.png >> ci/out/screenshot.txt 2>&1 || true
