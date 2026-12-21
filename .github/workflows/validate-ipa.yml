@@ -88,6 +88,10 @@ jobs:
           if [ -n "$UDID" ]; then
             xcrun simctl boot "$UDID" > ci/out/boot.txt 2>&1 || true
             xcrun simctl bootstatus "$UDID" -b >> ci/out/boot.txt 2>&1 || sleep 15
+            # pre-answer ATT if simctl supports the tracking service (no prompt -> UI reachable)
+            xcrun simctl privacy "$UDID" grant tracking com.storyreel.tv.ios > ci/out/privacy.txt 2>&1 || echo "privacy tracking unsupported" >> ci/out/privacy.txt
+            xcrun simctl privacy "$UDID" grant user-tracking com.storyreel.tv.ios >> ci/out/privacy.txt 2>&1 || true
+            cat ci/out/privacy.txt
             IRC=0
             xcrun simctl install "$UDID" simtest/Payload/Reel.app > ci/out/install.txt 2>&1 || IRC=$?
             LRC=0
