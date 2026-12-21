@@ -146,6 +146,9 @@ jobs:
               which idb || echo "idb still missing"
               CID="localhost:${PORT:-10882}"
               TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=30))" idb --companion "$CID" "$@" 2>&1 || true; }
+              echo "== System Events GUI click on Thank you (real mouse event) =="
+              python3 ci/gui_click.py || true
+              SHOT ci/out/screenshot-guiclick.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== HID tap thank-you points (app alive now) =="
               TAP ui tap 194 562
               sleep 1.5
