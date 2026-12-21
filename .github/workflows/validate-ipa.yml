@@ -158,8 +158,10 @@ jobs:
               # "Thank you!" button on iOSGods activation dialog (iPhone17Pro 402x874pt): (194,562)pt
               echo "== tap thank-you (points) =="
               python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --log DEBUG --companion "localhost:${PORT:-10882}" ui tap 194 562 2>&1 || true
-              sleep 2
+              sleep 0.4
               xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap1.png >> ci/out/screenshot.txt 2>&1 || true
+              sleep 1.6
+              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap1b.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== tap thank-you (pixels581,1685) =="
               python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --log DEBUG --companion "localhost:${PORT:-10882}" ui tap 581 1685 2>&1 || true
               sleep 2
