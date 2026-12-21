@@ -155,21 +155,29 @@ jobs:
               PORT=$(grep -o '"grpc_port":[0-9]*' /tmp/idbcomp.log | head -1 | grep -o '[0-9]*$' || true)
               echo "companion_port=$PORT"
               which idb || echo "idb still missing"
-              # "Thank you!" button on iOSGods activation dialog (iPhone17Pro 402x874pt): (194,562)pt
-              echo "== tap thank-you (points) =="
-              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --log DEBUG --companion "localhost:${PORT:-10882}" ui tap 194 562 2>&1 || true
-              sleep 0.4
+              CID="localhost:${PORT:-10882}"
+              TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=30))" idb --companion "$CID" "$@" 2>&1 || true; }
+              echo "== ax tree =="
+              TAP ui describe-all --json > /tmp/axtree.json || true
+              head -c4000 /tmp/axtree.json || true
+              echo ""
+              echo "== tap thank-you by AX label =="
+              TAP ui tap "Thank you" --api ax
+              sleep 1.5
               xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap1.png >> ci/out/screenshot.txt 2>&1 || true
-              sleep 1.6
+              echo "== retry axbridge =="
+              TAP ui tap "Thank you" --api axbridge
+              sleep 1.5
               xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap1b.png >> ci/out/screenshot.txt 2>&1 || true
-              echo "== tap thank-you (pixels581,1685) =="
-              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --log DEBUG --companion "localhost:${PORT:-10882}" ui tap 581 1685 2>&1 || true
-              sleep 2
+              echo "== ax coords fallback =="
+              TAP ui tap 194 562 --api ax
+              sleep 1.5
               xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap2.png >> ci/out/screenshot.txt 2>&1 || true
-              # feed tile mid-screen -> opens an episode
-              echo "== tap feed =="
-              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --companion "localhost:${PORT:-10882}" ui tap 186 539 2>&1 || true
-              sleep 5
+              echo "== feed: ax press =="
+              TAP ui tap 202 1160 --api ax || true
+              TAP ui tap 186 539 --api ax || true
+              sleep 6
+              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-feed.png >> ci/out/screenshot.txt 2>&1 || true
             } > ci/out/idb.txt 2>&1 || true
             tail -15 ci/out/idb.txt || true
             xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap.png >> ci/out/screenshot.txt 2>&1 || true
