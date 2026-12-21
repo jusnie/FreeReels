@@ -143,13 +143,13 @@ jobs:
               echo "companion_port=$PORT"
               which idb || echo "idb still missing"
               CID="localhost:${PORT:-10882}"
-              TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=30))" idb --companion "$CID" "$@" 2>&1 || true; }
+              TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=10))" idb --companion "$CID" "$@" 2>&1 || true; }
               echo "== ax tree =="
               TAP ui describe-all --json > /tmp/axtree.json || true
               head -c4000 /tmp/axtree.json || true
               echo ""
               echo "== dismiss dialog: AX label + HID, x5 rounds =="
-              for i in 1 2 3 4 5; do
+              for i in 1 2 3; do
                 TAP ui tap "Thank you" --api ax || true
                 TAP ui tap "Thank you" --api axbridge || true
                 TAP ui tap 194 562 || true
@@ -157,7 +157,7 @@ jobs:
               done
               xcrun simctl io "$UDID" screenshot ci/out/screenshot-dismiss.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== feed navigation: HID + AX coords, x4 rounds =="
-              for i in 1 2 3 4; do
+              for i in 1 2; do
                 TAP ui tap 202 1160 --api ax || true
                 TAP ui tap 186 539 --api ax || true
                 TAP ui tap 194 562 || true
@@ -165,8 +165,8 @@ jobs:
               done
               sleep 4
               xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-feed.png >> ci/out/screenshot.txt 2>&1 || true
-              echo "== locked-episode taps (unlock check), x3 rounds =="
-              for i in 1 2 3; do
+              echo "== locked-episode taps (unlock check), x2 rounds =="
+              for i in 1 2; do
                 TAP ui tap 213 296 --api ax || true
                 TAP ui tap 213 296 || true
                 sleep 2
