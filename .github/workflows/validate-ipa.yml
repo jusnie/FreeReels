@@ -146,8 +146,8 @@ jobs:
               which idb || echo "idb still missing"
               CID="localhost:${PORT:-10882}"
               TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=30))" idb --companion "$CID" "$@" 2>&1 || true; }
-              echo "== System Events GUI click on Thank you (real mouse event) =="
-              python3 ci/gui_click.py || true
+              echo "== multi-strategy dialog dismiss (sys-events click + screen/window idb taps) =="
+              IDB_COMPANION="$CID" python3 ci/gui_click.py || true
               SHOT ci/out/screenshot-guiclick.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== ax-coresimulator dismiss Thank you =="
               TAP ui tap "Thank you" --api ax-coresimulator || true
@@ -168,9 +168,11 @@ jobs:
               TAP ui describe-all --json > /tmp/axtree.json || true
               head -c4000 /tmp/axtree.json || true
               echo ""
-              echo "== tap thank-you by AX label =="
-              TAP ui tap "Thank you" --api ax
-              sleep 1.5
+              echo "== tap thank-you by AX label (x6, catches AX flaps) =="
+              for i in 1 2 3 4 5 6; do
+                TAP ui tap "Thank you" --api ax
+                sleep 1.5
+              done
               SHOT ci/out/screenshot-after-tap1.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== ax tree after dismiss =="
               TAP ui describe-all --json > /tmp/axtree2.json || true

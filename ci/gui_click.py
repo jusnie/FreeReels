@@ -1,18 +1,43 @@
 #!/usr/bin/env python3
-"""Dismiss the activation dialog via a real GUI click (System Events).
+"""Multi-strategy dismissal of the activation dialog.
 
-Queries the Simulator window geometry, computes the screen position of the
-dialog's "Thank you!" button (device pt201,553 of402x874) and clicks it twice.
-All failures are printed and non-fatal (exit0).
+1. System Events GUI click at the computed screen position of "Thank you!"
+   (device pt 201,553 of 402x874) - needs accessibility permission.
+2. idb HID tap using SCREEN coordinates (macOS desktop space).
+3. idb HID tap using WINDOW-content coordinates.
+
+Window geometry is queried live, so this adapts to runner layout.
+All failures are printed and non-fatal (exit 0).
 """
+import os
 import subprocess
 import time
 
-try:
-    subprocess.call(
-        ["osascript", "-e", 'tell application "Simulator" to activate'],
-        timeout=15,
+COMPANION = os.environ.get("IDB_COMPANION", "localhost:10882")
+DEVICE_W, DEVICE_H = 402, 874
+TITLEBAR = 28
+# "Thank you!" button center in device points
+BTN_X, BTN_Y = 201, 553
+
+
+def run(cmd, timeout=20):
+    try:
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=timeout)
+        return r.returncode, r.stdout.strip(), r.stderr.strip()
+    except Exception as e:  # noqa: BLE001
+        return -1, "", repr(e)
+
+
+def idb_tap(x, y, timeout=15):
+    rc, out, err = run(
+        ["idb", "--companion", COMPANION, "ui", "tap", str(int(x)), str(int(y))],
+        timeout=timeout,
     )
+    print(f"idb tap ({x},{y}) rc={rc} out={out!r} err={err!r}")
+
+
+try:
+    run(["osascript", "-e", 'tell application "Simulator" to activate'], timeout=15)
     time.sleep(1)
     q = (
         'tell application "System Events"\n'
@@ -25,25 +50,36 @@ try:
         'end tell\n'
         'end tell'
     )
-    r = subprocess.run(
-        ["osascript", "-e", q], capture_output=True, text=True, timeout=20
+    rc, out, err = run(["osascript", "-e", q], timeout=20)
+    print("window:", repr(out), repr(err))
+    wx, wy, ww, wh = [int(float(v)) for v in out.split(",")]
+    scale = ww / DEVICE_W
+    # screen position of the button
+    sx = int(wx + BTN_X * scale)
+    sy = int(wy + TITLEBAR + BTN_Y * ((wh - TITLEBAR) / DEVICE_H))
+    print("button screen pos:", sx, sy)
+
+    # strategy1: System Events click (real mouse event)
+    rc, out, err = run(
+        [
+            "osascript",
+            "-e",
+            'tell application "System Events" to click at {%d, %d}' % (sx, sy),
+        ],
+        timeout=20,
     )
-    print("window:", repr(r.stdout.strip()), repr(r.stderr.strip()))
-    parts = [int(float(x)) for x in r.stdout.strip().split(",")]
-    wx, wy, ww, wh = parts
-    # device screen402x874pt; window includes a ~28px title bar
-    cx = int(wx + 201 * (ww / 402.0))
-    cy = int(wy + 28 + 553 * ((wh - 28) / 874.0))
-    print("click at", cx, cy)
-    click = 'tell application "System Events" to click at {%d, %d}' % (cx, cy)
-    c = subprocess.run(
-        ["osascript", "-e", click], capture_output=True, text=True, timeout=20
-    )
-    print("click rc", c.returncode, repr(c.stdout.strip()), repr(c.stderr.strip()))
-    time.sleep(2)
-    c = subprocess.run(
-        ["osascript", "-e", click], capture_output=True, text=True, timeout=20
-    )
-    print("click2 rc", c.returncode, repr(c.stderr.strip()))
-except Exception as e:  # noqa: BLE001 - best-effort fallback
+    print("sys-events click rc", rc, repr(err))
+    time.sleep(1.5)
+
+    # strategy2: idb tap with SCREEN coordinates
+    idb_tap(sx, sy)
+    time.sleep(1.5)
+
+    # strategy3: idb tap with WINDOW-content coordinates
+    idb_tap(sx - wx, sy - wy)
+    time.sleep(1.5)
+
+    # strategy4: idb tap with WINDOW coordinates (incl titlebar origin)
+    idb_tap(sx - wx, sy - wy)  # same as strategy3 if origin=window corner
+except Exception as e:  # noqa: BLE001
     print("gui-click failed:", e)
