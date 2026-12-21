@@ -155,10 +155,15 @@ jobs:
               PORT=$(grep -o '"grpc_port":[0-9]*' /tmp/idbcomp.log | head -1 | grep -o '[0-9]*$' || true)
               echo "companion_port=$PORT"
               which idb || echo "idb still missing"
-              # "Thank you!" button on iOSGods activation dialog (iPhone17Pro 402x874pt): (194,562)
-              echo "== tap thank-you =="
-              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --companion "localhost:${PORT:-10882}" ui tap 194 562 2>&1 || true
+              # "Thank you!" button on iOSGods activation dialog (iPhone17Pro 402x874pt): (194,562)pt
+              echo "== tap thank-you (points) =="
+              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --log DEBUG --companion "localhost:${PORT:-10882}" ui tap 194 562 2>&1 || true
               sleep 2
+              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap1.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== tap thank-you (pixels581,1685) =="
+              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --log DEBUG --companion "localhost:${PORT:-10882}" ui tap 581 1685 2>&1 || true
+              sleep 2
+              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap2.png >> ci/out/screenshot.txt 2>&1 || true
               # feed tile mid-screen -> opens an episode
               echo "== tap feed =="
               python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --companion "localhost:${PORT:-10882}" ui tap 186 539 2>&1 || true
