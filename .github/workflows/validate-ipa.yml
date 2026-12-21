@@ -101,6 +101,20 @@ jobs:
             } > ci/out/tcc.txt 2>&1 || true
             cat ci/out/tcc.txt
             IRC=0
+            # pre-install idb BEFORE launch (post-launch brew eats the app's dialog-dismiss window)
+            {
+              echo "== brew tap =="
+              brew tap facebook/fb || true
+              echo "== brew trust =="
+              brew trust facebook/fb || brew trust --formula facebook/fb/idb-companion || true
+              echo "== brew install idb-companion =="
+              brew install idb-companion || true
+              echo "== venv fb-idb =="
+              python3 -m venv /tmp/idbvenv || true
+              /tmp/idbvenv/bin/pip install --quiet fb-idb || true
+              export PATH="/tmp/idbvenv/bin:$PATH"
+              which idb || echo "idb still missing"
+            } > ci/out/idbinstall.txt 2>&1 || true
             xcrun simctl install "$UDID" simtest/Payload/Reel.app > ci/out/install.txt 2>&1 || IRC=$?
             # enable the app accessibility server BEFORE launch so idb AX taps can see elements
             xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility ApplicationAccessibilityEnabled -bool true >> ci/out/launch.txt 2>&1 || true
@@ -138,18 +152,12 @@ jobs:
             end tell
           AS
             sleep 4
-            # best-effort UI taps via idb (no accessibility needed): dismiss activation dialog, then tap feed
+            # best-effort UI taps via idb: dismiss activation dialog, then tap feed
             {
-              echo "== brew tap =="
-              brew tap facebook/fb || true
-              echo "== brew trust =="
-              brew trust facebook/fb || brew trust --formula facebook/fb/idb-companion || true
-              echo "== brew install idb-companion =="
-              brew install idb-companion || true
-              echo "== venv fb-idb =="
-              python3 -m venv /tmp/idbvenv || true
-              /tmp/idbvenv/bin/pip install --quiet fb-idb || true
               export PATH="/tmp/idbvenv/bin:$PATH"
+              echo "== activate Simulator window (frontmost) =="
+              osascript -e 'tell application "Simulator" to activate' || open -a Simulator || true
+              sleep 2
               echo "== companion =="
               (idb_companion --udid "$UDID" > /tmp/idbcomp.log 2>&1 &) || true
               for i in $(seq 1 30); do grep -q grpc_port /tmp/idbcomp.log 2>/dev/null && break; sleep 1; done
