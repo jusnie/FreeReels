@@ -122,36 +122,9 @@ jobs:
             xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
             sleep 3
             xcrun simctl io "$UDID" screenshot ci/out/screenshot-early.png > ci/out/screenshot.txt 2>&1 || true
-            # dismiss first-run system alerts (ATT / notifications) by clicking "Allow"
-            osascript > ci/out/att.txt 2>&1 <<'AS' || true
-            tell application "System Events"
-              tell process "Simulator" to set frontmost to true
-              delay 1
-              repeat with p in {"Reel", "Simulator", "SpringBoard"}
-                try
-                  tell process p
-                    click (first button of entire contents of window 1 whose name contains "Allow")
-                  end tell
-                  exit repeat
-                end try
-              end repeat
-            end tell
-          AS
-            sleep 4
+            # ATT prompt no longer exists (patched) — go straight to UI evidence + taps
             xcrun simctl io "$UDID" screenshot ci/out/screenshot-ui.png >> ci/out/screenshot.txt 2>&1 || true
-            osascript >> ci/out/att.txt 2>&1 <<'AS' || true
-            tell application "System Events"
-              repeat with p in {"Reel", "Simulator", "SpringBoard"}
-                try
-                  tell process p
-                    click (first button of entire contents of window 1 whose name contains "Allow")
-                  end tell
-                  exit repeat
-                end try
-              end repeat
-            end tell
-          AS
-            sleep 4
+            sleep 1
             # best-effort UI taps via idb: dismiss activation dialog, then tap feed
             {
               export PATH="/tmp/idbvenv/bin:$PATH"
@@ -167,6 +140,14 @@ jobs:
               which idb || echo "idb still missing"
               CID="localhost:${PORT:-10882}"
               TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=30))" idb --companion "$CID" "$@" 2>&1 || true; }
+              echo "== HID tap thank-you points (app alive now) =="
+              TAP ui tap 194 562
+              sleep 1.5
+              xcrun simctl io "$UDID" screenshot ci/out/screenshot-hid1.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== HID tap thank-you pixels =="
+              TAP ui tap 581 1685
+              sleep 1.5
+              xcrun simctl io "$UDID" screenshot ci/out/screenshot-hid2.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== ax tree =="
               TAP ui describe-all --json > /tmp/axtree.json || true
               head -c4000 /tmp/axtree.json || true
