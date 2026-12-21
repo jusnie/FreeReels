@@ -157,11 +157,11 @@ jobs:
               which idb || echo "idb still missing"
               # "Thank you!" button on iOSGods activation dialog (iPhone17Pro 402x874pt): (194,562)
               echo "== tap thank-you =="
-              idb --companion "localhost:${PORT:-10882}" ui tap 194 562 2>&1 || true
+              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --companion "localhost:${PORT:-10882}" ui tap 194 562 2>&1 || true
               sleep 2
               # feed tile mid-screen -> opens an episode
               echo "== tap feed =="
-              idb --companion "localhost:${PORT:-10882}" ui tap 186 539 2>&1 || true
+              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=25))" idb --companion "localhost:${PORT:-10882}" ui tap 186 539 2>&1 || true
               sleep 5
             } > ci/out/idb.txt 2>&1 || true
             tail -15 ci/out/idb.txt || true
