@@ -129,7 +129,7 @@ jobs:
             {
               export PATH="/tmp/idbvenv/bin:$PATH"
               echo "== activate Simulator window (frontmost) =="
-              osascript -e 'tell application "Simulator" to activate' || open -a Simulator || true
+              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=15))" osascript -e 'tell application "Simulator" to activate' || open -a Simulator || true
               sleep 2
               echo "== companion =="
               (idb_companion --udid "$UDID" > /tmp/idbcomp.log 2>&1 &) || true
