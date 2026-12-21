@@ -1,0 +1,15 @@
+  bash arg: -p
+  bash arg: com.freereels.app
+  bash arg: -c
+  bash arg: android.intent.category.LAUNCHER
+  bash arg: 1
+args: [-p, com.freereels.app, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "com.freereels.app"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="com.freereels.app"
+data="android.intent.category.LAUNCHER"
+Events injected: 1
+## Network stats: elapsed time=125ms (0ms mobile, 0ms wifi, 125ms not connected)

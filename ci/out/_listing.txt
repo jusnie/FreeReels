@@ -1,0 +1,17 @@
+total 5956
+drwxr-xr-x 2 runner runner    4096 Dec 21 21:33 .
+drwxr-xr-x 4 runner runner    4096 Dec 21 21:32 ..
+-rw-r--r-- 1 runner runner       0 Dec 21 21:33 _listing.txt
+-rw-r--r-- 1 runner runner      17 Dec 21 21:32 abilist.txt
+-rw-r--r-- 1 runner runner     125 Dec 21 21:33 activity.txt
+-rw-r--r-- 1 runner runner       0 Dec 21 21:33 crash.txt
+-rw-r--r-- 1 runner runner      49 Dec 21 21:32 install.txt
+-rw-r--r-- 1 runner runner     454 Dec 21 21:32 launch.txt
+-rw-r--r-- 1 runner runner 6005700 Dec 21 21:33 logcat.txt
+-rw-r--r-- 1 runner runner       5 Dec 21 21:33 pid.txt
+-rw-r--r-- 1 runner runner   25267 Dec 21 21:32 pkginfo.txt
+-rw-r--r-- 1 runner runner      82 Dec 21 21:33 screencap.txt
+-rw-r--r-- 1 runner runner   15289 Dec 21 21:33 screenshot.png
+-rw-r--r-- 1 runner runner       3 Dec 21 21:32 sdk.txt
+-rw-r--r-- 1 runner runner     882 Dec 21 21:32 translation.txt
+-rw-r--r-- 1 runner runner      48 Dec 21 21:33 verdict.txt
