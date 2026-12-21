@@ -102,6 +102,8 @@ jobs:
             cat ci/out/tcc.txt
             IRC=0
             xcrun simctl install "$UDID" simtest/Payload/Reel.app > ci/out/install.txt 2>&1 || IRC=$?
+            # enable the app accessibility server BEFORE launch so idb AX taps can see elements
+            xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility ApplicationAccessibilityEnabled -bool true >> ci/out/launch.txt 2>&1 || true
             LRC=0
             xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
             sleep 3
@@ -165,6 +167,10 @@ jobs:
               TAP ui tap "Thank you" --api ax
               sleep 1.5
               xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap1.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== ax tree after dismiss =="
+              TAP ui describe-all --json > /tmp/axtree2.json || true
+              head -c4000 /tmp/axtree2.json || true
+              echo ""
               echo "== retry axbridge =="
               TAP ui tap "Thank you" --api axbridge
               sleep 1.5
