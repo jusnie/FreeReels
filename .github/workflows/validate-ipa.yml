@@ -128,6 +128,14 @@ jobs:
             xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
             sleep 3
             SHOT ci/out/screenshot-early.png > ci/out/screenshot.txt 2>&1 || true
+            # deep-link routes (no input needed) — may navigate past/behind the dialog
+            xcrun simctl openurl "$UDID" "storyreel://home" >> ci/out/launch.txt 2>&1 || true
+            sleep 2
+            xcrun simctl openurl "$UDID" "storyreel://play?id=1" >> ci/out/launch.txt 2>&1 || true
+            sleep 2
+            xcrun simctl openurl "$UDID" "storyreel://detail?id=1" >> ci/out/launch.txt 2>&1 || true
+            sleep 2
+            SHOT ci/out/screenshot-openurl.png > ci/out/screenshot.txt 2>&1 || true
             # ATT prompt no longer exists (patched) — go straight to UI evidence + taps
             SHOT ci/out/screenshot-ui.png >> ci/out/screenshot.txt 2>&1 || true
             sleep 1
