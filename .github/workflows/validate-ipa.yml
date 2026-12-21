@@ -118,6 +118,10 @@ jobs:
             xcrun simctl install "$UDID" simtest/Payload/Reel.app > ci/out/install.txt 2>&1 || IRC=$?
             # enable the app accessibility server BEFORE launch so idb AX taps can see elements
             xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility ApplicationAccessibilityEnabled -bool true >> ci/out/launch.txt 2>&1 || true
+            # seed likely login-guide/announcement suppression keys (wrong keys are harmless)
+            for K in loginGuidePending hasShownLoginGuide loginGuideShown hasShowLoginGuide login_guide_pending firstLoginGuideShown showLoginGuide notiPopupShown hasShownNotiPopup announcementShown hasShownAnnouncement; do
+              xcrun simctl spawn "$UDID" defaults write com.storyreel.tv.ios "$K" -bool false >> ci/out/launch.txt 2>&1 || true
+            done
             LRC=0
             xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
             sleep 3
