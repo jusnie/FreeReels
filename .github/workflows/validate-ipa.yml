@@ -209,6 +209,24 @@ jobs:
             } > ci/out/idb.txt 2>&1 || true
             tail -15 ci/out/idb.txt || true
             SHOT ci/out/screenshot-after-tap.png >> ci/out/screenshot.txt 2>&1 || true
+            # ---- XCUITest: privileged XCTest-agent input (last-resort dialog dismissal) ----
+            echo "== xcodegen + xcodebuild XCUITest =="
+            rm -rf ci/out/UITests.xcresult
+            brew list xcodegen >/dev/null 2>&1 || brew install xcodegen > ci/out/xcodegen.txt 2>&1 || true
+            (cd ci/xcuitest && xcodegen generate >> ci/out/xcodegen.txt 2>&1) || true
+            (cd ci/xcuitest && xcodebuild test -project UITests.xcodeproj -scheme UITests \
+              -destination "platform=iOS Simulator,id=$UDID" \
+              -resultBundlePath "$GITHUB_WORKSPACE/ci/out/UITests.xcresult" \
+              > ci/out/xcodebuild.txt 2>&1) &
+            XBPID=$!
+            for i in $(seq 1 30); do
+              sleep 10
+              SHOT ci/out/frame-$(printf %02d $i).png >> ci/out/screenshot.txt 2>&1 || true
+              kill -0 $XBPID 2>/dev/null || break
+            done
+            wait $XBPID; XRC=$?
+            echo "xcodebuild finished rc=$XRC" >> ci/out/xcodebuild.txt || true
+            SHOT ci/out/screenshot-after-xcui.png >> ci/out/screenshot.txt 2>&1 || true
             xcrun simctl spawn "$UDID" ps -ax 2>/dev/null | grep -i 'reel' | grep -v grep > ci/out/running.txt || true
             if [ -s ci/out/running.txt ]; then
               echo "process_alive=yes" >> ci/out/running.txt

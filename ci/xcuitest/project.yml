@@ -1,0 +1,26 @@
+name: UITests
+options:
+  bundleIdPrefix: com.freereels
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  UITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - UITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.freereels.uitests
+        SWIFT_VERSION: "5.0"
+        CODE_SIGNING_ALLOWED: "NO"
+        CODE_SIGNING_REQUIRED: "NO"
+        CODE_SIGN_IDENTITY: ""
+schemes:
+  UITests:
+    build:
+      targets:
+        UITests: all
+    test:
+      targets:
+        - UITests
