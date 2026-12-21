@@ -144,39 +144,35 @@ jobs:
               which idb || echo "idb still missing"
               CID="localhost:${PORT:-10882}"
               TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=30))" idb --companion "$CID" "$@" 2>&1 || true; }
-              echo "== HID tap thank-you points (app alive now) =="
-              TAP ui tap 194 562
-              sleep 1.5
-              xcrun simctl io "$UDID" screenshot ci/out/screenshot-hid1.png >> ci/out/screenshot.txt 2>&1 || true
-              echo "== HID tap thank-you pixels =="
-              TAP ui tap 581 1685
-              sleep 1.5
-              xcrun simctl io "$UDID" screenshot ci/out/screenshot-hid2.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== ax tree =="
               TAP ui describe-all --json > /tmp/axtree.json || true
               head -c4000 /tmp/axtree.json || true
               echo ""
-              echo "== tap thank-you by AX label =="
-              TAP ui tap "Thank you" --api ax
-              sleep 1.5
-              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap1.png >> ci/out/screenshot.txt 2>&1 || true
-              echo "== ax tree after dismiss =="
-              TAP ui describe-all --json > /tmp/axtree2.json || true
-              head -c4000 /tmp/axtree2.json || true
-              echo ""
-              echo "== retry axbridge =="
-              TAP ui tap "Thank you" --api axbridge
-              sleep 1.5
-              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap1b.png >> ci/out/screenshot.txt 2>&1 || true
-              echo "== ax coords fallback =="
-              TAP ui tap 194 562 --api ax
-              sleep 1.5
-              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap2.png >> ci/out/screenshot.txt 2>&1 || true
-              echo "== feed: ax press =="
-              TAP ui tap 202 1160 --api ax || true
-              TAP ui tap 186 539 --api ax || true
-              sleep 6
+              echo "== dismiss dialog: AX label + HID, x5 rounds =="
+              for i in 1 2 3 4 5; do
+                TAP ui tap "Thank you" --api ax || true
+                TAP ui tap "Thank you" --api axbridge || true
+                TAP ui tap 194 562 || true
+                sleep 1.5
+              done
+              xcrun simctl io "$UDID" screenshot ci/out/screenshot-dismiss.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== feed navigation: HID + AX coords, x4 rounds =="
+              for i in 1 2 3 4; do
+                TAP ui tap 202 1160 --api ax || true
+                TAP ui tap 186 539 --api ax || true
+                TAP ui tap 194 562 || true
+                sleep 2
+              done
+              sleep 4
               xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-feed.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== locked-episode taps (unlock check), x3 rounds =="
+              for i in 1 2 3; do
+                TAP ui tap 213 296 --api ax || true
+                TAP ui tap 213 296 || true
+                sleep 2
+              done
+              sleep 4
+              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-episode.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== close episodes panel (X) =="
               TAP ui tap 350 433 || true
               sleep 3
