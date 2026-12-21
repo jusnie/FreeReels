@@ -125,13 +125,9 @@ jobs:
               xcrun simctl spawn "$UDID" defaults write com.storyreel.tv.ios "$K" -bool false >> ci/out/launch.txt 2>&1 || true
             done
             LRC=0
-            # cold-launch via deep link (no system "Open in?" confirmation when app is not running)
-            xcrun simctl openurl "$UDID" "storyreel://play?id=1" > ci/out/launch.txt 2>&1 || LRC=$?
-            sleep 3
-            if ! xcrun simctl spawn "$UDID" ps -ax 2>/dev/null | grep -q '[R]eel'; then
-              echo "openurl did not launch; fallback simctl launch" >> ci/out/launch.txt
-              xcrun simctl launch "$UDID" com.storyreel.tv.ios >> ci/out/launch.txt 2>&1 || LRC=$?
-            fi
+            # plain launch — NO openurl here (a queued URL raises the system
+            # "Open in?" alert whose dimming view swallows the cliclick below)
+            xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
             sleep 3
             SHOT ci/out/screenshot-early.png > ci/out/screenshot.txt 2>&1 || true
             # ATT prompt no longer exists (patched) — go straight to UI evidence + taps
