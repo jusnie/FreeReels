@@ -212,24 +212,25 @@ jobs:
             # ---- XCUITest: privileged XCTest-agent input (isolated subshell; never fails the step) ----
             (
               set +e
+              EV="$GITHUB_WORKSPACE/ci/out"
               echo "== xcodegen + xcodebuild XCUITest =="
-              rm -rf ci/out/UITests.xcresult
-              brew list xcodegen >/dev/null 2>&1 || brew install xcodegen > ci/out/xcodegen.txt 2>&1
-              (cd ci/xcuitest && xcodegen generate >> ci/out/xcodegen.txt 2>&1)
-              (cd ci/xcuitest && xcodebuild test -project UITests.xcodeproj -scheme UITests \
+              { pwd; ls -la "$GITHUB_WORKSPACE/ci/xcuitest"; which xcodegen xcodebuild; } >> "$EV/xcodegen.txt" 2>&1
+              rm -rf "$EV/UITests.xcresult"
+              brew list xcodegen >/dev/null 2>&1 || brew install xcodegen >> "$EV/xcodegen.txt" 2>&1
+              ( cd "$GITHUB_WORKSPACE/ci/xcuitest" && xcodegen generate ) >> "$EV/xcodegen.txt" 2>&1
+              ( cd "$GITHUB_WORKSPACE/ci/xcuitest" && xcodebuild test -project UITests.xcodeproj -scheme UITests \
                 -destination "platform=iOS Simulator,id=$UDID" \
-                -resultBundlePath "$GITHUB_WORKSPACE/ci/out/UITests.xcresult" \
-                > ci/out/xcodebuild.txt 2>&1) &
+                -resultBundlePath "$EV/UITests.xcresult" ) > "$EV/xcodebuild.txt" 2>&1 &
               XBPID=$!
               for i in $(seq 1 30); do
                 sleep 10
-                SHOT ci/out/frame-$(printf %02d $i).png >> ci/out/screenshot.txt 2>&1
+                SHOT "$EV/frame-$(printf %02d $i).png" >> "$EV/screenshot.txt" 2>&1
                 kill -0 $XBPID 2>/dev/null || break
               done
               XRC=0
               wait $XBPID || XRC=$?
-              echo "xcodebuild finished rc=$XRC" >> ci/out/xcodebuild.txt
-              SHOT ci/out/screenshot-after-xcui.png >> ci/out/screenshot.txt 2>&1
+              echo "xcodebuild finished rc=$XRC" >> "$EV/xcodebuild.txt"
+              SHOT "$EV/screenshot-after-xcui.png" >> "$EV/screenshot.txt" 2>&1
             ) || true
             xcrun simctl spawn "$UDID" ps -ax 2>/dev/null | grep -i 'reel' | grep -v grep > ci/out/running.txt || true
             if [ -s ci/out/running.txt ]; then
