@@ -140,11 +140,14 @@ jobs:
             {
               echo "== brew tap =="
               brew tap facebook/fb || true
+              echo "== brew trust =="
+              brew trust facebook/fb || brew trust --formula facebook/fb/idb-companion || true
               echo "== brew install idb-companion =="
               brew install idb-companion || true
-              echo "== pip fb-idb =="
-              pip3 install --user fb-idb || pip3 install fb-idb || true
-              export PATH="$HOME/Library/Python/3.9/bin:$HOME/Library/Python/3.11/bin:$HOME/Library/Python/3.12/bin:$PATH"
+              echo "== venv fb-idb =="
+              python3 -m venv /tmp/idbvenv || true
+              /tmp/idbvenv/bin/pip install --quiet fb-idb || true
+              export PATH="/tmp/idbvenv/bin:$PATH"
               echo "== companion =="
               (idb_companion --udid "$UDID" >/dev/null 2>&1 &) || true
               sleep 8
