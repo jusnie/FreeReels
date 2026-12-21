@@ -136,18 +136,29 @@ jobs:
             end tell
           AS
             sleep 4
-            # best-effort UI taps via idb (no accessibility needed): dismiss ATT if shown
+            # best-effort UI taps via idb (no accessibility needed): dismiss activation dialog, then tap feed
             {
-              brew tap facebook/fb >/dev/null 2>&1 || true
-              brew install --quiet idb-companion >/dev/null 2>&1 || true
-              pip3 install --quiet fb-idb >/dev/null 2>&1 || true
+              echo "== brew tap =="
+              brew tap facebook/fb || true
+              echo "== brew install idb-companion =="
+              brew install idb-companion || true
+              echo "== pip fb-idb =="
+              pip3 install --user fb-idb || pip3 install fb-idb || true
+              export PATH="$HOME/Library/Python/3.9/bin:$HOME/Library/Python/3.11/bin:$HOME/Library/Python/3.12/bin:$PATH"
+              echo "== companion =="
               (idb_companion --udid "$UDID" >/dev/null 2>&1 &) || true
-              sleep 6
-              # "Allow" button center on750x1624@2x -> (186,539)pt; empty wallpaper if no dialog
+              sleep 8
+              which idb || echo "idb still missing"
+              # "Thank you!" button on iOSGods activation dialog (iPhone17Pro 402x874pt): (194,562)
+              echo "== tap thank-you =="
+              idb ui tap 194 562 2>&1 || true
+              sleep 2
+              # feed tile mid-screen -> opens an episode
+              echo "== tap feed =="
               idb ui tap 186 539 2>&1 || true
-              sleep 3
+              sleep 5
             } > ci/out/idb.txt 2>&1 || true
-            tail -5 ci/out/idb.txt || true
+            tail -15 ci/out/idb.txt || true
             xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap.png >> ci/out/screenshot.txt 2>&1 || true
             xcrun simctl spawn "$UDID" ps -ax 2>/dev/null | grep -i 'reel' | grep -v grep > ci/out/running.txt || true
             if [ -s ci/out/running.txt ]; then
