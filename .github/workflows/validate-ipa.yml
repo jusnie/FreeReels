@@ -88,10 +88,18 @@ jobs:
           if [ -n "$UDID" ]; then
             xcrun simctl boot "$UDID" > ci/out/boot.txt 2>&1 || true
             xcrun simctl bootstatus "$UDID" -b >> ci/out/boot.txt 2>&1 || sleep 15
-            # pre-answer ATT if simctl supports the tracking service (no prompt -> UI reachable)
-            xcrun simctl privacy "$UDID" grant tracking com.storyreel.tv.ios > ci/out/privacy.txt 2>&1 || echo "privacy tracking unsupported" >> ci/out/privacy.txt
-            xcrun simctl privacy "$UDID" grant user-tracking com.storyreel.tv.ios >> ci/out/privacy.txt 2>&1 || true
-            cat ci/out/privacy.txt
+            # best-effort: pre-authorize tracking in the sim's TCC.db (ATT may be TCC-backed)
+            TCCDB="$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Preferences/com.apple.TCC/TCC.db"
+            {
+              echo "tccdb=$TCCDB"
+              ls -la "$TCCDB" 2>&1 || true
+              sqlite3 -cmd ".timeout 3000" "$TCCDB" "SELECT DISTINCT service FROM access" 2>&1 || true
+              for S in kTCCServiceUserTracking kTCCServiceATTracking kTCCServiceTracking; do
+                sqlite3 -cmd ".timeout 3000" "$TCCDB" "INSERT OR REPLACE INTO access (service, client, client_type, auth_value, auth_reason, flags) VALUES ('$S','com.storyreel.tv.ios',0,2,0,0)" 2>&1 || true
+              done
+              sqlite3 -cmd ".timeout 3000" "$TCCDB" "SELECT service,client,auth_value FROM access WHERE client LIKE '%storyreel%'" 2>&1 || true
+            } > ci/out/tcc.txt 2>&1 || true
+            cat ci/out/tcc.txt
             IRC=0
             xcrun simctl install "$UDID" simtest/Payload/Reel.app > ci/out/install.txt 2>&1 || IRC=$?
             LRC=0
@@ -128,6 +136,19 @@ jobs:
             end tell
           AS
             sleep 4
+            # best-effort UI taps via idb (no accessibility needed): dismiss ATT if shown
+            {
+              brew tap facebook/fb >/dev/null 2>&1 || true
+              brew install --quiet idb-companion >/dev/null 2>&1 || true
+              pip3 install --quiet fb-idb >/dev/null 2>&1 || true
+              (idb_companion --udid "$UDID" >/dev/null 2>&1 &) || true
+              sleep 6
+              # "Allow" button center on750x1624@2x -> (186,539)pt; empty wallpaper if no dialog
+              idb ui tap 186 539 2>&1 || true
+              sleep 3
+            } > ci/out/idb.txt 2>&1 || true
+            tail -5 ci/out/idb.txt || true
+            xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap.png >> ci/out/screenshot.txt 2>&1 || true
             xcrun simctl spawn "$UDID" ps -ax 2>/dev/null | grep -i 'reel' | grep -v grep > ci/out/running.txt || true
             if [ -s ci/out/running.txt ]; then
               echo "process_alive=yes" >> ci/out/running.txt
@@ -152,6 +173,13 @@ jobs:
                   head -c6000 "$f" >> ci/out/crashreports.txt
                   ;;
               esac
+            done
+            # sim-device-local crash reports (host path misses them)
+            SIMCRASH="$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Logs/CrashReporter"
+            ls -t "$SIMCRASH" 2>/dev/null | head -10 > ci/out/sim-crashreports.txt || true
+            for f in $(ls -t "$SIMCRASH"/*.ips 2>/dev/null | head -3); do
+              echo "== $f" >> ci/out/sim-crashreports.txt
+              head -c8000 "$f" >> ci/out/sim-crashreports.txt
             done
           else
             echo "simctl create failed" > ci/out/install.txt
