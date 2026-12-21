@@ -145,45 +145,43 @@ jobs:
               echo "companion_port=$PORT"
               which idb || echo "idb still missing"
               CID="localhost:${PORT:-10882}"
-              TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=10))" idb --companion "$CID" "$@" 2>&1 || true; }
+              TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=30))" idb --companion "$CID" "$@" 2>&1 || true; }
+              echo "== HID tap thank-you points (app alive now) =="
+              TAP ui tap 194 562
+              sleep 1.5
+              SHOT ci/out/screenshot-hid1.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== HID tap thank-you pixels =="
+              TAP ui tap 581 1685
+              sleep 1.5
+              SHOT ci/out/screenshot-hid2.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== ax tree =="
               TAP ui describe-all --json > /tmp/axtree.json || true
               head -c4000 /tmp/axtree.json || true
               echo ""
-              echo "== dismiss dialog: HID x3 rounds =="
-              for i in 1 2 3; do
-                TAP ui tap 194 562 || true
-                sleep 1
-                TAP ui tap 581 1685 || true
-                sleep 1
-              done
-              SHOT ci/out/screenshot-dismiss.png >> ci/out/screenshot.txt 2>&1 || true
-              echo "== re-show kill: axbridge + AX label Thank you =="
-              TAP ui tap "Thank you" --api axbridge || true
-              sleep 2
-              SHOT ci/out/screenshot-after-tap1b.png >> ci/out/screenshot.txt 2>&1 || true
-              TAP ui tap "Thank you" --api ax || true
-              sleep 2
+              echo "== tap thank-you by AX label =="
+              TAP ui tap "Thank you" --api ax
+              sleep 1.5
               SHOT ci/out/screenshot-after-tap1.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== ax tree after dismiss =="
               TAP ui describe-all --json > /tmp/axtree2.json || true
               head -c4000 /tmp/axtree2.json || true
               echo ""
-              echo "== feed navigation: HID + AX coords, x3 rounds =="
-              for i in 1 2 3; do
-                TAP ui tap 202 1160 --api ax || true
-                TAP ui tap 186 539 --api ax || true
-                TAP ui tap 200 400 || true
-                sleep 2
-              done
-              sleep 4
+              echo "== retry axbridge =="
+              TAP ui tap "Thank you" --api axbridge
+              sleep 1.5
+              SHOT ci/out/screenshot-after-tap1b.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== ax coords fallback =="
+              TAP ui tap 194 562 --api ax
+              sleep 1.5
+              SHOT ci/out/screenshot-after-tap2.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== feed: ax press =="
+              TAP ui tap 202 1160 --api ax || true
+              TAP ui tap 186 539 --api ax || true
+              sleep 6
               SHOT ci/out/screenshot-after-feed.png >> ci/out/screenshot.txt 2>&1 || true
-              echo "== locked-episode taps (unlock check), x2 rounds =="
-              for i in 1 2; do
-                TAP ui tap 213 296 --api ax || true
-                TAP ui tap 213 296 || true
-                sleep 2
-              done
+              echo "== locked-episode taps (unlock check) =="
+              TAP ui tap 213 296 --api ax || true
+              TAP ui tap 213 296 || true
               sleep 4
               SHOT ci/out/screenshot-after-episode.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== close episodes panel (X) =="
