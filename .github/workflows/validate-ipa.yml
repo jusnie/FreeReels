@@ -118,6 +118,8 @@ jobs:
             xcrun simctl install "$UDID" simtest/Payload/Reel.app > ci/out/install.txt 2>&1 || IRC=$?
             # enable the app accessibility server BEFORE launch so idb AX taps can see elements
             xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility ApplicationAccessibilityEnabled -bool true >> ci/out/launch.txt 2>&1 || true
+            # bounded screenshot helper (wedged simctl io caused the 15m hangs)
+            SHOT() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=20))" SHOT "$1" || true; }
             # seed likely login-guide/announcement suppression keys (wrong keys are harmless)
             for K in loginGuidePending hasShownLoginGuide loginGuideShown hasShowLoginGuide login_guide_pending firstLoginGuideShown showLoginGuide notiPopupShown hasShownNotiPopup announcementShown hasShownAnnouncement; do
               xcrun simctl spawn "$UDID" defaults write com.storyreel.tv.ios "$K" -bool false >> ci/out/launch.txt 2>&1 || true
@@ -125,9 +127,9 @@ jobs:
             LRC=0
             xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
             sleep 3
-            xcrun simctl io "$UDID" screenshot ci/out/screenshot-early.png > ci/out/screenshot.txt 2>&1 || true
+            SHOT ci/out/screenshot-early.png > ci/out/screenshot.txt 2>&1 || true
             # ATT prompt no longer exists (patched) — go straight to UI evidence + taps
-            xcrun simctl io "$UDID" screenshot ci/out/screenshot-ui.png >> ci/out/screenshot.txt 2>&1 || true
+            SHOT ci/out/screenshot-ui.png >> ci/out/screenshot.txt 2>&1 || true
             sleep 1
             # best-effort UI taps via idb: dismiss activation dialog, then tap feed
             {
@@ -155,7 +157,7 @@ jobs:
                 TAP ui tap 194 562 || true
                 sleep 1.5
               done
-              xcrun simctl io "$UDID" screenshot ci/out/screenshot-dismiss.png >> ci/out/screenshot.txt 2>&1 || true
+              SHOT ci/out/screenshot-dismiss.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== feed navigation: HID + AX coords, x4 rounds =="
               for i in 1 2; do
                 TAP ui tap 202 1160 --api ax || true
@@ -164,7 +166,7 @@ jobs:
                 sleep 2
               done
               sleep 4
-              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-feed.png >> ci/out/screenshot.txt 2>&1 || true
+              SHOT ci/out/screenshot-after-feed.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== locked-episode taps (unlock check), x2 rounds =="
               for i in 1 2; do
                 TAP ui tap 213 296 --api ax || true
@@ -172,21 +174,21 @@ jobs:
                 sleep 2
               done
               sleep 4
-              xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-episode.png >> ci/out/screenshot.txt 2>&1 || true
+              SHOT ci/out/screenshot-after-episode.png >> ci/out/screenshot.txt 2>&1 || true
               echo "== close episodes panel (X) =="
               TAP ui tap 350 433 || true
               sleep 3
-              xcrun simctl io "$UDID" screenshot ci/out/screenshot-video.png >> ci/out/screenshot.txt 2>&1 || true
+              SHOT ci/out/screenshot-video.png >> ci/out/screenshot.txt 2>&1 || true
             } > ci/out/idb.txt 2>&1 || true
             tail -15 ci/out/idb.txt || true
-            xcrun simctl io "$UDID" screenshot ci/out/screenshot-after-tap.png >> ci/out/screenshot.txt 2>&1 || true
+            SHOT ci/out/screenshot-after-tap.png >> ci/out/screenshot.txt 2>&1 || true
             xcrun simctl spawn "$UDID" ps -ax 2>/dev/null | grep -i 'reel' | grep -v grep > ci/out/running.txt || true
             if [ -s ci/out/running.txt ]; then
               echo "process_alive=yes" >> ci/out/running.txt
             else
               echo "process_alive=no" > ci/out/running.txt
             fi
-            xcrun simctl io "$UDID" screenshot ci/out/screenshot.png >> ci/out/screenshot.txt 2>&1 || true
+            SHOT ci/out/screenshot.png >> ci/out/screenshot.txt 2>&1 || true
             # app's own log output (NSLog/os_log) around the launch window
             xcrun simctl spawn "$UDID" log show --last 5m --predicate 'process == "Reel"' --style compact > ci/out/applog.txt 2>&1 || true
             tail -c 200000 ci/out/applog.txt > ci/out/applog.tail.txt || true
