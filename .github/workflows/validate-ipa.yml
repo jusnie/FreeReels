@@ -119,7 +119,7 @@ jobs:
             # enable the app accessibility server BEFORE launch so idb AX taps can see elements
             xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility ApplicationAccessibilityEnabled -bool true >> ci/out/launch.txt 2>&1 || true
             # bounded screenshot helper (wedged simctl io caused the 15m hangs)
-            SHOT() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=20))" SHOT "$1" || true; }
+            SHOT() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=20))" xcrun simctl io "$UDID" screenshot "$1" || true; }
             # seed likely login-guide/announcement suppression keys (wrong keys are harmless)
             for K in loginGuidePending hasShownLoginGuide loginGuideShown hasShowLoginGuide login_guide_pending firstLoginGuideShown showLoginGuide notiPopupShown hasShownNotiPopup announcementShown hasShownAnnouncement; do
               xcrun simctl spawn "$UDID" defaults write com.storyreel.tv.ios "$K" -bool false >> ci/out/launch.txt 2>&1 || true
