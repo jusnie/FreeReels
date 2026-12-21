@@ -1,0 +1,16 @@
+== brew tap ==
+[34m==>[0m [1mTapping facebook/fb[0m
+Cloning into '/opt/homebrew/Library/Taps/facebook/homebrew-fb'...
+Tapped 7 formulae (28 files, 5.9MB).
+== brew trust ==
+Trusted tap: facebook/fb
+== brew install idb-companion ==
+[32m==>[0m [1mFetching downloads for: [32midb-companion[39m[0m
+✔︎ Formula idb-companion (1.7.8)
+[34m==>[0m [1mInstalling idb-companion from facebook/fb[0m
+🍺  /opt/homebrew/Cellar/idb-companion/1.7.8: 37 files, 117.5MB, built in 19 seconds
+== venv fb-idb ==
+
+[notice] A new release of pip is available: 26.3 -> 26.3.1
+[notice] To update, run: /private/tmp/idbvenv/bin/python3.15 -m pip install --upgrade pip
+/tmp/idbvenv/bin/idb

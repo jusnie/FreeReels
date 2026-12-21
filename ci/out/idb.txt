@@ -1,0 +1,57 @@
+== activate Simulator window (frontmost) ==
+== companion ==
+2026-12-21 22:55:06.231+0000 IDB Companion Built at Nov 1 2026 15:33:23
+2026-12-21 22:55:06.253+0000 IDB Companion architecture arm64
+2026-12-21 22:55:06.254+0000 Invoked with args=[/opt/homebrew/bin/idb_companion, --udid, F63025E9-E5F4-44A8-AAB5-4E38A80503ED]
+2026-12-21 22:55:06.257+0000 Providing targets across Simulator and Device sets.
+2026-12-21 22:55:06.260+0000 CoreSimulator: Already loaded, skipping
+2026-12-21 22:55:06.263+0000 CoreSimulator: SimDevice has correct path of /Library/Developer
+2026-12-21 22:55:06.263+0000 Loaded All Private Frameworks [CoreSimulator]
+2026-12-21 22:55:06.867+0000 Starting swift server on tcp port 10882
+2026-12-21 22:55:06.879+0000 Swift server started on [ipv6]:::10882
+{"grpc_swift_port":10882,"grpc_port":10882}
+2026-12-21 22:55:06.879+0000 Companion will stay alive if target goes offline
+companion_port=10882
+/tmp/idbvenv/bin/idb
+== multi-strategy dialog dismiss (sys-events click + screen/window idb taps) ==
+window: '362,31,299,681' ''
+button screen pos: 511 472
+sys-events click rc 1 '36:55: execution error: System Events got an error: An error of type -25204 has occurred. (-25204)'
+idb tap (511,472) rc=0 out='' err=''
+idb tap (149,441) rc=0 out='' err=''
+installing cliclick...
+brew install rc 0 '\x1b[32m==>\x1b[0m \x1b[1mDownloading bottle manifests\x1b[0m\n✔︎ Bottle Manifest cliclick (5.1)\n\x1b[32m==>\x1b[0m \x1b[1mFetching downloads for: \x1b[32mcliclick\x1b[39m\x1b[0m\n✔︎ Bottle cliclick (5.1)'
+sudo cliclick rc 0 '' ''
+sudo cliclick2 rc 0 ''
+== ax-coresimulator dismiss Thank you ==
+The simulator's accessibility service named no frontmost application
+No accessibility element at (194.0, 562.0): the point may be off-screen or covered by a fullscreen dialog
+== HID tap thank-you points (app alive now) ==
+== HID tap thank-you pixels ==
+== ax tree ==
+The simulator's accessibility service named no frontmost application
+
+== tap thank-you by AX label (x6, catches AX flaps) ==
+The simulator's accessibility service named no frontmost application
+The simulator's accessibility service named no frontmost application
+The simulator's accessibility service named no frontmost application
+The simulator's accessibility service named no frontmost application
+The simulator's accessibility service named no frontmost application
+The simulator's accessibility service named no frontmost application
+== ax tree after dismiss ==
+The simulator's accessibility service named no frontmost application
+
+== retry axbridge ==
+axbridge could not resolve the frontmost application using the window-server strategy: window-server frontmost returned no application object
+== ax coords fallback ==
+No accessibility element at (194.0, 562.0): the point may be off-screen or covered by a fullscreen dialog
+== feed: ax press ==
+No accessibility element at (202.0, 1160.0): the point may be off-screen or covered by a fullscreen dialog
+No accessibility element at (186.0, 539.0): the point may be off-screen or covered by a fullscreen dialog
+No accessibility element at (202.0, 1160.0): the point may be off-screen or covered by a fullscreen dialog
+No accessibility element at (186.0, 539.0): the point may be off-screen or covered by a fullscreen dialog
+No accessibility element at (200.0, 400.0): the point may be off-screen or covered by a fullscreen dialog
+== locked-episode taps (unlock check) ==
+No accessibility element at (213.0, 296.0): the point may be off-screen or covered by a fullscreen dialog
+No accessibility element at (213.0, 296.0): the point may be off-screen or covered by a fullscreen dialog
+== close episodes panel (X) ==

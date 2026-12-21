@@ -1,0 +1,3 @@
+simtest/Payload/Reel.app: valid on disk
+simtest/Payload/Reel.app: satisfies its Designated Requirement
+csverify_rc=0

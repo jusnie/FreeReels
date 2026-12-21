@@ -1,0 +1,168 @@
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-early.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-ui.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-guiclick.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-axcs1.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-axcs2.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-hid1.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-hid2.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-after-tap1.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-after-tap1b.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-after-tap2.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-after-feed.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-after-episode.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-video.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-after-tap.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-01.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-02.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-03.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-04.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=20))
+                                    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 542, in call
+    return p.wait(timeout=timeout)
+           ~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 1475, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 2340, in _wait
+    if self._wait_pidfd(timeout) or self._wait_kqueue(timeout):
+                                    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 2316, in _wait_kqueue
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['xcrun', 'simctl', 'io', 'F63025E9-E5F4-44A8-AAB5-4E38A80503ED', 'screenshot', '/Users/runner/work/FreeReels/FreeReels/ci/out/frame-05.png']' timed out after 20 seconds
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=20))
+                                    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 542, in call
+    return p.wait(timeout=timeout)
+           ~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 1475, in wait
+    return self._wait(timeout=timeout)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 2340, in _wait
+    if self._wait_pidfd(timeout) or self._wait_kqueue(timeout):
+                                    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.15/3.15.3/Frameworks/Python.framework/Versions/3.15/lib/python3.15/subprocess.py", line 2316, in _wait_kqueue
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['xcrun', 'simctl', 'io', 'F63025E9-E5F4-44A8-AAB5-4E38A80503ED', 'screenshot', '/Users/runner/work/FreeReels/FreeReels/ci/out/frame-06.png']' timed out after 20 seconds
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-07.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-08.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-09.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-10.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-11.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-12.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-13.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-14.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-15.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-16.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-17.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-18.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-19.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-20.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-21.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-22.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-23.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-24.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-25.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-26.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-27.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-28.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-29.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/frame-30.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot-after-xcui.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 6AF98EB4-3AD1-4D67-B81D-000DEAA65CD8 (screenID: 1, name: LCD)
+Wrote screenshot to: /Users/runner/work/FreeReels/FreeReels/ci/out/screenshot.png

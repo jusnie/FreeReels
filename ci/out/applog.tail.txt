@@ -1,0 +1,459 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-21 23:02:17.578 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc4c0>
+2026-12-21 23:02:17.579 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:02:17.579 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:02:17.579 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd090>
+2026-12-21 23:02:17.583 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd090>
+2026-12-21 23:02:17.583 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bc700>: taskID = 18, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0).
+2026-12-21 23:02:17.585 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 18
+2026-12-21 23:02:17.585 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bce00>
+2026-12-21 23:02:17.585 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x6000022cd090>
+2026-12-21 23:02:17.585 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd090>
+2026-12-21 23:02:17.585 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Ending task with identifier 18 and description: <_UIBackgroundTaskInfo: 0x6000018bc700>: taskID = 18, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bc180>
+2026-12-21 23:02:17.585 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd090> (used by background task with identifier 18: <_UIBackgroundTaskInfo: 0x6000018bc700>: taskID = 18, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0))
+2026-12-21 23:02:17.585 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bf240>: taskID = 19, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0).
+2026-12-21 23:02:17.586 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 19
+2026-12-21 23:02:17.586 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Ending task with identifier 19 and description: <_UIBackgroundTaskInfo: 0x6000018bf240>: taskID = 19, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bcd80>
+2026-12-21 23:02:17.586 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd090> (used by background task with identifier 19: <_UIBackgroundTaskInfo: 0x6000018bf240>: taskID = 19, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0))
+2026-12-21 23:02:17.586 Df Reel[16639:f450] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd090> for task identifier: 19
+2026-12-21 23:02:17.586 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc4c0>
+2026-12-21 23:02:17.586 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:02:17.586 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:02:17.586 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd090>
+2026-12-21 23:02:17.587 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd090>
+2026-12-21 23:02:17.587 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e4940>: taskID = 20, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0).
+2026-12-21 23:02:17.588 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 20
+2026-12-21 23:02:17.588 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Ending task with identifier 20 and description: <_UIBackgroundTaskInfo: 0x6000018e4940>: taskID = 20, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e4880>
+2026-12-21 23:02:17.588 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd090> (used by background task with identifier 20: <_UIBackgroundTaskInfo: 0x6000018e4940>: taskID = 20, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0))
+2026-12-21 23:02:17.588 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd090> for task identifier: 20
+2026-12-21 23:02:17.588 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018e59c0>
+2026-12-21 23:02:17.588 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:02:17.588 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:02:17.589 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d1cc0>
+2026-12-21 23:02:17.591 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1cc0>
+2026-12-21 23:02:17.591 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e4880>: taskID = 21, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0).
+2026-12-21 23:02:17.592 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 21
+2026-12-21 23:02:17.592 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Ending task with identifier 21 and description: <_UIBackgroundTaskInfo: 0x6000018e4880>: taskID = 21, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e4600>
+2026-12-21 23:02:17.592 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1cc0> (used by background task with identifier 21: <_UIBackgroundTaskInfo: 0x6000018e4880>: taskID = 21, taskName = GDTCCTUploader-upload, creationTime = 858 (elapsed = 0))
+2026-12-21 23:02:17.592 Df Reel[16639:f151] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d1cc0> for task identifier: 21
+2026-12-21 23:02:26.690 Df Reel[16639:f453] [com.apple.dt.xctest:Default] Received request to fetch matches for query:
+2026-12-21 23:02:26.691 Df Reel[16639:f151] [com.apple.dt.xctest:Default] Evaluating query:
+2026-12-21 23:02:26.691 Df Reel[16639:f151] [com.apple.dt.xctest:Default] Getting root element snapshot
+2026-12-21 23:02:26.691 Df Reel[16639:f151] [com.apple.dt.xctest:Default] Getting snapshot for App element pid: 16639 for query
+2026-12-21 23:02:26.693 Df Reel[16639:f151] [com.apple.dt.xctest:Default] Query requires iOS snapshot attributes .
+2026-12-21 23:02:26.694 Df Reel[16639:f151] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-21 23:02:26.694 Df Reel[16639:f151] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-21 23:02:28.309 Df Reel[16639:f453] [com.apple.network:connection] nw_socket_handle_socket_event [C2.1.1.1:3] Socket received READ_CLOSE event
+2026-12-21 23:02:28.309 Df Reel[16639:f453] [com.apple.CFNetwork:Default] Connection 2: final read 0:0, complete[Y], final[N]
+2026-12-21 23:02:28.311 Df Reel[16639:f453] [com.apple.CFNetwork:Default] Connection 2: cleaning up
+2026-12-21 23:02:28.311 Df Reel[16639:f453] [com.apple.network:connection] [C2 28E8A5F2-8613-40EA-90F4-DBF1EC2E7299 Hostname#50bd774a:443 quic-connection, url: https://vod-settings.ap-southeast-1.volcvod.com/vod/settings/v1, definite, attribution: developer] cancel
+2026-12-21 23:02:28.312 Df Reel[16639:f453] [com.apple.network:connection] [C2 28E8A5F2-8613-40EA-90F4-DBF1EC2E7299 Hostname#50bd774a:443 quic-connection, url: https://vod-settings.ap-southeast-1.volcvod.com/vod/settings/v1, definite, attribution: developer] cancelled
+	[C2.1.1.1 668663AA-F661-41CB-A7C3-DEDCBFCE3EDF 192.168.64.18:54071<->IPv4#d45156ab:443]
+	Connected Path: satisfied (Path is satisfied), interface: en0
+	Privacy Stance: Not Eligible
+	Duration: 124.592s, DNS @0.252s took 0.174s, TCP @0.623s took 0.084s, TLS 1.3 took 1.948s
+	bytes in/out: 8504/2245, packets in/out: 8/5, rtt: 0.076s, retransmitted bytes: 0, out-of-order bytes: 0
+	ecn packets sent/acked/marked/lost: 5/5/0/0
+2026-12-21 23:02:28.319 Df Reel[16639:f453] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C2] reporting state cancelled
+2026-12-21 23:02:28.319 Df Reel[16639:f453] [com.apple.CFNetwork:Default] Connection 2: done
+2026-12-21 23:02:30.401 Df Reel[16639:f453] [com.apple.network:connection] nw_socket_handle_socket_event [C7.1.1.1:3] Socket received READ_CLOSE event
+2026-12-21 23:02:30.401 Df Reel[16639:f453] [com.apple.CFNetwork:Default] Connection 7: final read 0:0, complete[Y], final[N]
+2026-12-21 23:02:30.403 Df Reel[16639:f453] [com.apple.CFNetwork:Default] Connection 7: cleaning up
+2026-12-21 23:02:30.404 Df Reel[16639:f453] [com.apple.network:connection] [C7 AA172182-931D-4199-8D34-77F3827000FD Hostname#16241c55:443 quic-connection, url: https://toblog.tobsnssdk.com/service/2/device_register/, definite, attribution: developer] cancel
+2026-12-21 23:02:30.404 Df Reel[16639:f453] [com.apple.network:connection] [C7 AA172182-931D-4199-8D34-77F3827000FD Hostname#16241c55:443 quic-connection, url: https://toblog.tobsnssdk.com/service/2/device_register/, definite, attribution: developer] cancelled
+	[C7.1.1.1 B46C0054-ED49-48F2-B313-15FE195CAE35 192.168.64.18:54082<->IPv4#2ec86bd7:443]
+	Connected Path: satisfied (Path is satisfied), interface: en0
+	Privacy Stance: Not Eligible
+	Duration: 121.926s, DNS @0.004s took 0.235s, TCP @0.246s took 0.137s, TLS 1.3 took 0.329s
+	bytes in/out: 10110/5748, packets in/out: 12/10, rtt: 0.072s, retransmitted bytes: 0, out-of-order bytes: 0
+	ecn packets sent/acked/marked/lost: 10/10/0/0
+2026-12-21 23:02:30.408 Df Reel[16639:f453] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C7] reporting state cancelled
+2026-12-21 23:02:30.409 Df Reel[16639:f453] [com.apple.CFNetwork:Default] Connection 7: done
+2026-12-21 23:02:47.556 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018e5380>
+2026-12-21 23:02:47.557 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:02:47.557 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:02:47.558 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd2c0>
+2026-12-21 23:02:47.571 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd2c0>
+2026-12-21 23:02:47.572 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bc6c0>: taskID = 22, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0).
+2026-12-21 23:02:47.576 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 22
+2026-12-21 23:02:47.576 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018e5380>
+2026-12-21 23:02:47.576 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Ending task with identifier 22 and description: <_UIBackgroundTaskInfo: 0x6000018bc6c0>: taskID = 22, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bc740>
+2026-12-21 23:02:47.576 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x6000022cd2c0>
+2026-12-21 23:02:47.576 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd2c0>
+2026-12-21 23:02:47.576 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e4940>: taskID = 23, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0).
+2026-12-21 23:02:47.576 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd2c0> (used by background task with identifier 22: <_UIBackgroundTaskInfo: 0x6000018bc6c0>: taskID = 22, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0))
+2026-12-21 23:02:47.576 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 23
+2026-12-21 23:02:47.576 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018e4680>
+2026-12-21 23:02:47.576 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Ending task with identifier 23 and description: <_UIBackgroundTaskInfo: 0x6000018e4940>: taskID = 23, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e5740>
+2026-12-21 23:02:47.577 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x6000022cd2c0>
+2026-12-21 23:02:47.577 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd2c0>
+2026-12-21 23:02:47.577 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd2c0> (used by background task with identifier 23: <_UIBackgroundTaskInfo: 0x6000018e4940>: taskID = 23, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0))
+2026-12-21 23:02:47.577 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e7900>: taskID = 24, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0).
+2026-12-21 23:02:47.577 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 24
+2026-12-21 23:02:47.577 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018e78c0>
+2026-12-21 23:02:47.577 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Ending task with identifier 24 and description: <_UIBackgroundTaskInfo: 0x6000018e7900>: taskID = 24, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e49c0>
+2026-12-21 23:02:47.577 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x6000022cd2c0>
+2026-12-21 23:02:47.577 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd2c0>
+2026-12-21 23:02:47.577 Df Reel[16639:ff11] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd2c0> (used by background task with identifier 24: <_UIBackgroundTaskInfo: 0x6000018e7900>: taskID = 24, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0))
+2026-12-21 23:02:47.577 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e4680>: taskID = 25, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0).
+2026-12-21 23:02:47.578 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 25
+2026-12-21 23:02:47.578 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Ending task with identifier 25 and description: <_UIBackgroundTaskInfo: 0x6000018e4680>: taskID = 25, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e5740>
+2026-12-21 23:02:47.578 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd2c0> (used by background task with identifier 25: <_UIBackgroundTaskInfo: 0x6000018e4680>: taskID = 25, taskName = GDTCCTUploader-upload, creationTime = 888 (elapsed = 0))
+2026-12-21 23:02:47.578 Df Reel[16639:f453] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd2c0> for task identifier: 25
+2026-12-21 23:02:56.702 Df Reel[16639:f151] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: MT did not respond in time (lost the race to the busy flag)
+2026-12-21 23:02:56.705 E  Reel[16639:f151] [com.apple.dt.xctest:Default] XCTAS Error: Error Domain=com.apple.dt.xctest.automation-support.error Code=6 "Unable to perform work on main run loop, process main thread busy for 30.0s" UserInfo={NSLocalizedDescription=Unable to perform work on main run loop, process main thread busy for 30.0s}
+2026-12-21 23:02:56.705 Df Reel[16639:f151] [com.apple.dt.xctest:Default] Query  found matching snapshots: (null) (error: Error Domain=com.apple.dt.xctest.automation-support.error Code=6 "Unable to perform work on main run loop, process main thread busy for 30.0s" UserInfo={NSLocalizedDescription=Unable to perform work on main run loop, process main thread busy for 30.0s})
+2026-12-21 23:02:56.706 Df Reel[16639:f151] [com.apple.dt.xctest:Default] Replying to query  with results: (null) (error: Error Domain=com.apple.dt.xctest.automation-support.error Code=6 "Unable to perform work on main run loop, process main thread busy for 30.0s" UserInfo={NSLocalizedDescription=Unable to perform work on main run loop, process main thread busy for 30.0s})
+2026-12-21 23:02:57.702 Df Reel[16639:ff11] [com.apple.dt.xctest:Default] Received request to fetch matches for query:
+2026-12-21 23:02:57.702 Df Reel[16639:f453] [com.apple.dt.xctest:Default] Evaluating query:
+2026-12-21 23:02:57.702 Df Reel[16639:f453] [com.apple.dt.xctest:Default] Getting root element snapshot
+2026-12-21 23:02:57.702 Df Reel[16639:f453] [com.apple.dt.xctest:Default] Getting snapshot for App element pid: 16639 for query
+2026-12-21 23:02:57.702 Df Reel[16639:f453] [com.apple.dt.xctest:Default] Query requires iOS snapshot attributes .
+2026-12-21 23:02:57.702 Df Reel[16639:f453] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-21 23:02:57.702 Df Reel[16639:f453] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-21 23:03:17.573 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018e7bc0>
+2026-12-21 23:03:17.573 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:03:17.573 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:03:17.573 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d1b30>
+2026-12-21 23:03:17.576 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1b30>
+2026-12-21 23:03:17.576 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e7900>: taskID = 26, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0).
+2026-12-21 23:03:17.577 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 26
+2026-12-21 23:03:17.577 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Ending task with identifier 26 and description: <_UIBackgroundTaskInfo: 0x6000018e7900>: taskID = 26, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e78c0>
+2026-12-21 23:03:17.577 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1b30> (used by background task with identifier 26: <_UIBackgroundTaskInfo: 0x6000018e7900>: taskID = 26, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0))
+2026-12-21 23:03:17.577 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d1b30> for task identifier: 26
+2026-12-21 23:03:17.578 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987e80>
+2026-12-21 23:03:17.578 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:03:17.578 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:03:17.578 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d6670>
+2026-12-21 23:03:17.584 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d6670>
+2026-12-21 23:03:17.585 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e7900>: taskID = 27, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0).
+2026-12-21 23:03:17.585 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 27
+2026-12-21 23:03:17.585 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Ending task with identifier 27 and description: <_UIBackgroundTaskInfo: 0x6000018e7900>: taskID = 27, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e78c0>
+2026-12-21 23:03:17.585 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d6670> (used by background task with identifier 27: <_UIBackgroundTaskInfo: 0x6000018e7900>: taskID = 27, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0))
+2026-12-21 23:03:17.585 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d6670> for task identifier: 27
+2026-12-21 23:03:17.585 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018e4480>
+2026-12-21 23:03:17.588 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:03:17.588 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:03:17.588 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d1c20>
+2026-12-21 23:03:17.592 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1c20>
+2026-12-21 23:03:17.592 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987ac0>: taskID = 28, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0).
+2026-12-21 23:03:17.593 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 28
+2026-12-21 23:03:17.593 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Ending task with identifier 28 and description: <_UIBackgroundTaskInfo: 0x600001987ac0>: taskID = 28, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000019877c0>
+2026-12-21 23:03:17.593 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1c20> (used by background task with identifier 28: <_UIBackgroundTaskInfo: 0x600001987ac0>: taskID = 28, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0))
+2026-12-21 23:03:17.593 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d1c20> for task identifier: 28
+2026-12-21 23:03:17.593 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987b40>
+2026-12-21 23:03:17.594 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:03:17.594 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:03:17.594 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d1b30>
+2026-12-21 23:03:17.596 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1b30>
+2026-12-21 23:03:17.596 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001985d00>: taskID = 29, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0).
+2026-12-21 23:03:17.598 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 29
+2026-12-21 23:03:17.598 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Ending task with identifier 29 and description: <_UIBackgroundTaskInfo: 0x600001985d00>: taskID = 29, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001987880>
+2026-12-21 23:03:17.598 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1b30> (used by background task with identifier 29: <_UIBackgroundTaskInfo: 0x600001985d00>: taskID = 29, taskName = GDTCCTUploader-upload, creationTime = 918 (elapsed = 0))
+2026-12-21 23:03:17.598 Df Reel[16639:10cf6] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d1b30> for task identifier: 29
+2026-12-21 23:03:27.711 Df Reel[16639:f453] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: MT did not respond in time (lost the race to the busy flag)
+2026-12-21 23:03:27.711 E  Reel[16639:f453] [com.apple.dt.xctest:Default] XCTAS Error: Error Domain=com.apple.dt.xctest.automation-support.error Code=6 "Unable to perform work on main run loop, process main thread busy for 30.0s" UserInfo={NSLocalizedDescription=Unable to perform work on main run loop, process main thread busy for 30.0s}
+2026-12-21 23:03:27.712 Df Reel[16639:f453] [com.apple.dt.xctest:Default] Query  found matching snapshots: (null) (error: Error Domain=com.apple.dt.xctest.automation-support.error Code=6 "Unable to perform work on main run loop, process main thread busy for 30.0s" UserInfo={NSLocalizedDescription=Unable to perform work on main run loop, process main thread busy for 30.0s})
+2026-12-21 23:03:27.712 Df Reel[16639:f453] [com.apple.dt.xctest:Default] Replying to query  with results: (null) (error: Error Domain=com.apple.dt.xctest.automation-support.error Code=6 "Unable to perform work on main run loop, process main thread busy for 30.0s" UserInfo={NSLocalizedDescription=Unable to perform work on main run loop, process main thread busy for 30.0s})
+2026-12-21 23:03:28.734 Df Reel[16639:10cf6] [com.apple.dt.xctest:Default] Received request to fetch matches for query:
+2026-12-21 23:03:28.735 Df Reel[16639:1106c] [com.apple.dt.xctest:Default] Evaluating query:
+2026-12-21 23:03:28.735 Df Reel[16639:1106c] [com.apple.dt.xctest:Default] Getting root element snapshot
+2026-12-21 23:03:28.735 Df Reel[16639:1106c] [com.apple.dt.xctest:Default] Getting snapshot for App element pid: 16639 for query
+2026-12-21 23:03:28.735 Df Reel[16639:1106c] [com.apple.dt.xctest:Default] Query requires iOS snapshot attributes .
+2026-12-21 23:03:28.735 Df Reel[16639:1106c] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+2026-12-21 23:03:28.735 Df Reel[16639:1106c] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+2026-12-21 23:03:47.573 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018e4300>
+2026-12-21 23:03:47.574 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:03:47.574 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:03:47.574 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d65d0>
+2026-12-21 23:03:47.579 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d65d0>
+2026-12-21 23:03:47.579 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 30, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0).
+2026-12-21 23:03:47.581 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 30
+2026-12-21 23:03:47.581 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Ending task with identifier 30 and description: <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 30, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001987840>
+2026-12-21 23:03:47.581 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d65d0> (used by background task with identifier 30: <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 30, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0))
+2026-12-21 23:03:47.581 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d65d0> for task identifier: 30
+2026-12-21 23:03:47.581 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987740>
+2026-12-21 23:03:47.581 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:03:47.581 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:03:47.581 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d65d0>
+2026-12-21 23:03:47.583 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d65d0>
+2026-12-21 23:03:47.583 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 31, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0).
+2026-12-21 23:03:47.583 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 31
+2026-12-21 23:03:47.584 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Ending task with identifier 31 and description: <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 31, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001985200>
+2026-12-21 23:03:47.584 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d65d0> (used by background task with identifier 31: <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 31, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0))
+2026-12-21 23:03:47.584 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d65d0> for task identifier: 31
+2026-12-21 23:03:47.584 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987740>
+2026-12-21 23:03:47.584 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:03:47.584 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:03:47.584 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d1e00>
+2026-12-21 23:03:47.585 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1e00>
+2026-12-21 23:03:47.585 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987740>: taskID = 32, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0).
+2026-12-21 23:03:47.585 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 32
+2026-12-21 23:03:47.585 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Ending task with identifier 32 and description: <_UIBackgroundTaskInfo: 0x600001987740>: taskID = 32, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001986e40>
+2026-12-21 23:03:47.585 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1e00> (used by background task with identifier 32: <_UIBackgroundTaskInfo: 0x600001987740>: taskID = 32, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0))
+2026-12-21 23:03:47.585 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d1e00> for task identifier: 32
+2026-12-21 23:03:47.586 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001985200>
+2026-12-21 23:03:47.586 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:03:47.586 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:03:47.586 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d65d0>
+2026-12-21 23:03:47.587 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d65d0>
+2026-12-21 23:03:47.588 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e78c0>: taskID = 33, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0).
+2026-12-21 23:03:47.588 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 33
+2026-12-21 23:03:47.588 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Ending task with identifier 33 and description: <_UIBackgroundTaskInfo: 0x6000018e78c0>: taskID = 33, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e4700>
+2026-12-21 23:03:47.588 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d65d0> (used by background task with identifier 33: <_UIBackgroundTaskInfo: 0x6000018e78c0>: taskID = 33, taskName = GDTCCTUploader-upload, creationTime = 948 (elapsed = 0))
+2026-12-21 23:03:47.588 Df Reel[16639:117c9] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d65d0> for task identifier: 33
+2026-12-21 23:03:58.746 Df Reel[16639:1106c] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: MT did not respond in time (lost the race to the busy flag)
+2026-12-21 23:03:58.747 E  Reel[16639:1106c] [com.apple.dt.xctest:Default] XCTAS Error: Error Domain=com.apple.dt.xctest.automation-support.error Code=6 "Unable to perform work on main run loop, process main thread busy for 30.0s" UserInfo={NSLocalizedDescription=Unable to perform work on main run loop, process main thread busy for 30.0s}
+2026-12-21 23:03:58.747 Df Reel[16639:1106c] [com.apple.dt.xctest:Default] Query  found matching snapshots: (null) (error: Error Domain=com.apple.dt.xctest.automation-support.error Code=6 "Unable to perform work on main run loop, process main thread busy for 30.0s" UserInfo={NSLocalizedDescription=Unable to perform work on main run loop, process main thread busy for 30.0s})
+2026-12-21 23:03:58.747 Df Reel[16639:1106c] [com.apple.dt.xctest:Default] Replying to query  with results: (null) (error: Error Domain=com.apple.dt.xctest.automation-support.error Code=6 "Unable to perform work on main run loop, process main thread busy for 30.0s" UserInfo={NSLocalizedDescription=Unable to perform work on main run loop, process main thread busy for 30.0s})
+2026-12-21 23:04:17.573 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bcf40>
+2026-12-21 23:04:17.574 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:04:17.574 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:04:17.575 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd040>
+2026-12-21 23:04:17.581 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd040>
+2026-12-21 23:04:17.581 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 34, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0).
+2026-12-21 23:04:17.582 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 34
+2026-12-21 23:04:17.583 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Ending task with identifier 34 and description: <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 34, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bcdc0>
+2026-12-21 23:04:17.583 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd040> (used by background task with identifier 34: <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 34, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0))
+2026-12-21 23:04:17.583 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd040> for task identifier: 34
+2026-12-21 23:04:17.583 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987d00>
+2026-12-21 23:04:17.583 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:04:17.583 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:04:17.583 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d6710>
+2026-12-21 23:04:17.584 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d6710>
+2026-12-21 23:04:17.584 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 35, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0).
+2026-12-21 23:04:17.584 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 35
+2026-12-21 23:04:17.584 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001985e00>
+2026-12-21 23:04:17.584 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 35 and description: <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 35, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bcdc0>
+2026-12-21 23:04:17.585 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x6000022d6710>
+2026-12-21 23:04:17.585 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d6710>
+2026-12-21 23:04:17.585 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d6710> (used by background task with identifier 35: <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 35, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0))
+2026-12-21 23:04:17.585 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bd040>: taskID = 36, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0).
+2026-12-21 23:04:17.585 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 36
+2026-12-21 23:04:17.585 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001985140>
+2026-12-21 23:04:17.585 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Ending task with identifier 36 and description: <_UIBackgroundTaskInfo: 0x6000018bd040>: taskID = 36, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bcc80>
+2026-12-21 23:04:17.585 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x6000022d6710>
+2026-12-21 23:04:17.585 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d6710>
+2026-12-21 23:04:17.585 Df Reel[16639:1222a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001985e00>: taskID = 37, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0).
+2026-12-21 23:04:17.585 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d6710> (used by background task with identifier 36: <_UIBackgroundTaskInfo: 0x6000018bd040>: taskID = 36, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0))
+2026-12-21 23:04:17.586 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 37
+2026-12-21 23:04:17.586 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Ending task with identifier 37 and description: <_UIBackgroundTaskInfo: 0x600001985e00>: taskID = 37, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001986e40>
+2026-12-21 23:04:17.586 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d6710> (used by background task with identifier 37: <_UIBackgroundTaskInfo: 0x600001985e00>: taskID = 37, taskName = GDTCCTUploader-upload, creationTime = 978 (elapsed = 0))
+2026-12-21 23:04:17.586 Df Reel[16639:12564] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d6710> for task identifier: 37
+2026-12-21 23:04:29.292 Df Reel[16639:12931] [com.apple.CFNetwork:Default] Connection 6: cleaning up
+2026-12-21 23:04:29.298 Df Reel[16639:12931] [com.apple.network:connection] [C6 CE978A14-21AA-4E62-A409-06688FEEC431 Hostname#5c7871d6:443 quic-connection, url: https://prod-api.storyreel.life/prod-event/16/app/eventController/appEventReportV1, definite, attribution: developer] cancel
+2026-12-21 23:04:29.300 Df Reel[16639:12931] [com.apple.network:connection] [C6 CE978A14-21AA-4E62-A409-06688FEEC431 Hostname#5c7871d6:443 quic-connection, url: https://prod-api.storyreel.life/prod-event/16/app/eventController/appEventReportV1, definite, attribution: developer] cancelled
+	[C6.1.2.1 82AF6499-4196-4992-B94D-816FA4830CD2 192.168.64.18:54081<->IPv4#4130ffae:443]
+	Connected Path: satisfied (Path is satisfied), interface: en0
+	Privacy Stance: Not Eligible
+	Duration: 242.398s, DNS @1.516s took 0.298s, TCP @1.817s took 0.056s, TLS 1.3 took 0.340s
+	bytes in/out: 8018/7916, packets in/out: 6/12, rtt: 0.005s, retransmitted bytes: 1388, out-of-order bytes: 0
+	ecn packets sent/acked/marked/lost: 11/6/0/1
+2026-12-21 23:04:29.310 Df Reel[16639:12931] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C6] reporting state cancelled
+2026-12-21 23:04:29.311 Df Reel[16639:12931] [com.apple.CFNetwork:Default] Connection 6: done
+2026-12-21 23:04:47.580 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987d00>
+2026-12-21 23:04:47.581 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:04:47.581 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:04:47.581 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d64e0>
+2026-12-21 23:04:47.583 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d64e0>
+2026-12-21 23:04:47.583 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bcd00>: taskID = 38, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0).
+2026-12-21 23:04:47.587 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 38
+2026-12-21 23:04:47.587 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Ending task with identifier 38 and description: <_UIBackgroundTaskInfo: 0x6000018bcd00>: taskID = 38, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bd080>
+2026-12-21 23:04:47.587 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d64e0> (used by background task with identifier 38: <_UIBackgroundTaskInfo: 0x6000018bcd00>: taskID = 38, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0))
+2026-12-21 23:04:47.588 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d64e0> for task identifier: 38
+2026-12-21 23:04:47.588 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987d00>
+2026-12-21 23:04:47.588 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:04:47.594 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:04:47.595 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d64e0>
+2026-12-21 23:04:47.603 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d64e0>
+2026-12-21 23:04:47.604 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987e80>: taskID = 39, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0).
+2026-12-21 23:04:47.605 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 39
+2026-12-21 23:04:47.606 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Ending task with identifier 39 and description: <_UIBackgroundTaskInfo: 0x600001987e80>: taskID = 39, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001987f40>
+2026-12-21 23:04:47.606 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d64e0> (used by background task with identifier 39: <_UIBackgroundTaskInfo: 0x600001987e80>: taskID = 39, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0))
+2026-12-21 23:04:47.606 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d64e0> for task identifier: 39
+2026-12-21 23:04:47.606 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc880>
+2026-12-21 23:04:47.606 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:04:47.606 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:04:47.606 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:04:47.609 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:04:47.609 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 40, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0).
+2026-12-21 23:04:47.610 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 40
+2026-12-21 23:04:47.610 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Ending task with identifier 40 and description: <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 40, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bf9c0>
+2026-12-21 23:04:47.610 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd270> (used by background task with identifier 40: <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 40, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0))
+2026-12-21 23:04:47.610 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd270> for task identifier: 40
+2026-12-21 23:04:47.610 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc880>
+2026-12-21 23:04:47.610 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:04:47.610 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:04:47.610 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:04:47.612 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:04:47.612 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 41, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0).
+2026-12-21 23:04:47.612 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 41
+2026-12-21 23:04:47.612 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Ending task with identifier 41 and description: <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 41, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bca00>
+2026-12-21 23:04:47.612 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd270> (used by background task with identifier 41: <_UIBackgroundTaskInfo: 0x6000018bcd80>: taskID = 41, taskName = GDTCCTUploader-upload, creationTime = 1008 (elapsed = 0))
+2026-12-21 23:04:47.612 Df Reel[16639:13188] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd270> for task identifier: 41
+2026-12-21 23:05:17.557 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000019878c0>
+2026-12-21 23:05:17.558 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:05:17.558 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:05:17.559 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d1bd0>
+2026-12-21 23:05:17.563 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1bd0>
+2026-12-21 23:05:17.563 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987f40>: taskID = 42, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0).
+2026-12-21 23:05:17.565 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 42
+2026-12-21 23:05:17.566 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Ending task with identifier 42 and description: <_UIBackgroundTaskInfo: 0x600001987f40>: taskID = 42, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001987e40>
+2026-12-21 23:05:17.566 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1bd0> (used by background task with identifier 42: <_UIBackgroundTaskInfo: 0x600001987f40>: taskID = 42, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0))
+2026-12-21 23:05:17.566 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d1bd0> for task identifier: 42
+2026-12-21 23:05:17.566 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987e80>
+2026-12-21 23:05:17.566 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:05:17.566 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:05:17.566 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d67b0>
+2026-12-21 23:05:17.569 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d67b0>
+2026-12-21 23:05:17.569 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 43, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0).
+2026-12-21 23:05:17.570 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 43
+2026-12-21 23:05:17.570 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Ending task with identifier 43 and description: <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 43, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001985140>
+2026-12-21 23:05:17.570 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d67b0> (used by background task with identifier 43: <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 43, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0))
+2026-12-21 23:05:17.570 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d67b0> for task identifier: 43
+2026-12-21 23:05:17.570 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987e80>
+2026-12-21 23:05:17.570 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:05:17.570 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:05:17.571 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d67b0>
+2026-12-21 23:05:17.573 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d67b0>
+2026-12-21 23:05:17.573 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e5b40>: taskID = 44, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0).
+2026-12-21 23:05:17.574 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 44
+2026-12-21 23:05:17.575 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Ending task with identifier 44 and description: <_UIBackgroundTaskInfo: 0x6000018e5b40>: taskID = 44, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e4940>
+2026-12-21 23:05:17.575 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d67b0> (used by background task with identifier 44: <_UIBackgroundTaskInfo: 0x6000018e5b40>: taskID = 44, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0))
+2026-12-21 23:05:17.575 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d67b0> for task identifier: 44
+2026-12-21 23:05:17.575 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987e80>
+2026-12-21 23:05:17.575 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:05:17.575 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:05:17.576 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d1c20>
+2026-12-21 23:05:17.577 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1c20>
+2026-12-21 23:05:17.577 Df Reel[16639:13aea] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001985e00>: taskID = 45, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0).
+2026-12-21 23:05:17.586 Df Reel[16639:138ea] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 45
+2026-12-21 23:05:17.586 Df Reel[16639:138ea] [com.apple.UIKit:BackgroundTask] Ending task with identifier 45 and description: <_UIBackgroundTaskInfo: 0x600001985e00>: taskID = 45, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001987a80>
+2026-12-21 23:05:17.586 Df Reel[16639:138ea] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1c20> (used by background task with identifier 45: <_UIBackgroundTaskInfo: 0x600001985e00>: taskID = 45, taskName = GDTCCTUploader-upload, creationTime = 1038 (elapsed = 0))
+2026-12-21 23:05:17.586 Df Reel[16639:138ea] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d1c20> for task identifier: 45
+2026-12-21 23:05:47.557 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc4c0>
+2026-12-21 23:05:47.559 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:05:47.560 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:05:47.560 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:05:47.580 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:05:47.580 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001986e40>: taskID = 46, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0).
+2026-12-21 23:05:47.582 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 46
+2026-12-21 23:05:47.582 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Ending task with identifier 46 and description: <_UIBackgroundTaskInfo: 0x600001986e40>: taskID = 46, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001987b00>
+2026-12-21 23:05:47.583 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd270> (used by background task with identifier 46: <_UIBackgroundTaskInfo: 0x600001986e40>: taskID = 46, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0))
+2026-12-21 23:05:47.583 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd270> for task identifier: 46
+2026-12-21 23:05:47.583 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc4c0>
+2026-12-21 23:05:47.583 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:05:47.583 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:05:47.583 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:05:47.586 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:05:47.586 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bc680>: taskID = 47, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0).
+2026-12-21 23:05:47.587 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 47
+2026-12-21 23:05:47.587 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Ending task with identifier 47 and description: <_UIBackgroundTaskInfo: 0x6000018bc680>: taskID = 47, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bc2c0>
+2026-12-21 23:05:47.588 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd270> (used by background task with identifier 47: <_UIBackgroundTaskInfo: 0x6000018bc680>: taskID = 47, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0))
+2026-12-21 23:05:47.588 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd270> for task identifier: 47
+2026-12-21 23:05:47.588 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc4c0>
+2026-12-21 23:05:47.588 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:05:47.588 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:05:47.588 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:05:47.590 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:05:47.590 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018bc680>: taskID = 48, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0).
+2026-12-21 23:05:47.590 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 48
+2026-12-21 23:05:47.591 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Ending task with identifier 48 and description: <_UIBackgroundTaskInfo: 0x6000018bc680>: taskID = 48, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018bd040>
+2026-12-21 23:05:47.591 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd270> (used by background task with identifier 48: <_UIBackgroundTaskInfo: 0x6000018bc680>: taskID = 48, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0))
+2026-12-21 23:05:47.591 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd270> for task identifier: 48
+2026-12-21 23:05:47.591 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc4c0>
+2026-12-21 23:05:47.592 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:05:47.592 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:05:47.593 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:05:47.595 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd270>
+2026-12-21 23:05:47.595 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 49, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0).
+2026-12-21 23:05:47.597 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 49
+2026-12-21 23:05:47.597 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Ending task with identifier 49 and description: <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 49, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001985200>
+2026-12-21 23:05:47.597 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd270> (used by background task with identifier 49: <_UIBackgroundTaskInfo: 0x600001987e40>: taskID = 49, taskName = GDTCCTUploader-upload, creationTime = 1068 (elapsed = 0))
+2026-12-21 23:05:47.597 Df Reel[16639:14add] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd270> for task identifier: 49
+2026-12-21 23:06:01.220 Df Reel[16639:14add] [com.apple.xpc:connection] [0x1098a4e00] invalidated because the client process (pid 16388) either cancelled the connection or exited
+2026-12-21 23:06:01.224 Df Reel[16639:14add] [com.apple.dt.xctest:Default] Connection from client with pid 16388 was invalidated.
+2026-12-21 23:06:01.360 Df Reel[16639:14add] [com.apple.dt.automationmode:Default] Handling posted change notification (com.apple.dt.automationmode.state-changed)
+2026-12-21 23:06:01.521 Df Reel[16639:14add] [com.apple.dt.automationmode:Default] XAM shared observer connecting to com.apple.dt.automationmode.reader
+2026-12-21 23:06:01.526 Df Reel[16639:14add] [com.apple.xpc:connection] [0x10e51e4c0] activating connection: mach=true listener=false peer=false name=com.apple.dt.automationmode.reader
+2026-12-21 23:06:01.527 Df Reel[16639:14add] [com.apple.xpc:connection] [0x10e51e4c0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-21 23:06:01.528 Df Reel[16639:14add] [com.apple.dt.automationmode:Default] Comparing previous enabled state (1) to current enabled state (0)
+2026-12-21 23:06:01.532 Df Reel[16639:14add] [com.apple.dt.xctest:Default] Automation Mode has been disabled, existing connections will be invalidated.
+2026-12-21 23:06:17.574 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018e4940>
+2026-12-21 23:06:17.576 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:06:17.577 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:06:17.578 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d1c20>
+2026-12-21 23:06:17.587 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1c20>
+2026-12-21 23:06:17.587 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e47c0>: taskID = 50, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0).
+2026-12-21 23:06:17.590 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 50
+2026-12-21 23:06:17.590 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987940>
+2026-12-21 23:06:17.590 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Ending task with identifier 50 and description: <_UIBackgroundTaskInfo: 0x6000018e47c0>: taskID = 50, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e5d80>
+2026-12-21 23:06:17.590 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x6000022d1c20>
+2026-12-21 23:06:17.590 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1c20>
+2026-12-21 23:06:17.590 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001985d00>: taskID = 51, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0).
+2026-12-21 23:06:17.590 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1c20> (used by background task with identifier 50: <_UIBackgroundTaskInfo: 0x6000018e47c0>: taskID = 50, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0))
+2026-12-21 23:06:17.591 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 51
+2026-12-21 23:06:17.591 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Ending task with identifier 51 and description: <_UIBackgroundTaskInfo: 0x600001985d00>: taskID = 51, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001985140>
+2026-12-21 23:06:17.591 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000019877c0>
+2026-12-21 23:06:17.591 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1c20> (used by background task with identifier 51: <_UIBackgroundTaskInfo: 0x600001985d00>: taskID = 51, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0))
+2026-12-21 23:06:17.591 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d1c20> for task identifier: 51
+2026-12-21 23:06:17.591 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:06:17.591 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:06:17.591 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d1b30>
+2026-12-21 23:06:17.592 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d1b30>
+2026-12-21 23:06:17.592 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000018e47c0>: taskID = 52, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0).
+2026-12-21 23:06:17.592 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 52
+2026-12-21 23:06:17.592 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Ending task with identifier 52 and description: <_UIBackgroundTaskInfo: 0x6000018e47c0>: taskID = 52, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x6000018e4480>
+2026-12-21 23:06:17.592 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987ec0>
+2026-12-21 23:06:17.592 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d1b30> (used by background task with identifier 52: <_UIBackgroundTaskInfo: 0x6000018e47c0>: taskID = 52, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0))
+2026-12-21 23:06:17.592 Df Reel[16639:153a1] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d1b30> for task identifier: 52
+2026-12-21 23:06:17.593 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:06:17.593 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:06:17.593 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d64e0>
+2026-12-21 23:06:17.593 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d64e0>
+2026-12-21 23:06:17.593 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987d40>: taskID = 53, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0).
+2026-12-21 23:06:17.594 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 53
+2026-12-21 23:06:17.594 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Ending task with identifier 53 and description: <_UIBackgroundTaskInfo: 0x600001987d40>: taskID = 53, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001987940>
+2026-12-21 23:06:17.594 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d64e0> (used by background task with identifier 53: <_UIBackgroundTaskInfo: 0x600001987d40>: taskID = 53, taskName = GDTCCTUploader-upload, creationTime = 1098 (elapsed = 0))
+2026-12-21 23:06:17.594 Df Reel[16639:15979] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d64e0> for task identifier: 53
+2026-12-21 23:06:47.577 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc180>
+2026-12-21 23:06:47.579 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:06:47.580 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:06:47.580 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd220>
+2026-12-21 23:06:47.590 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd220>
+2026-12-21 23:06:47.591 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987940>: taskID = 54, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0).
+2026-12-21 23:06:47.601 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 54
+2026-12-21 23:06:47.601 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 54 and description: <_UIBackgroundTaskInfo: 0x600001987940>: taskID = 54, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001986e40>
+2026-12-21 23:06:47.601 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd220> (used by background task with identifier 54: <_UIBackgroundTaskInfo: 0x600001987940>: taskID = 54, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0))
+2026-12-21 23:06:47.602 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd220> for task identifier: 54
+2026-12-21 23:06:47.602 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x6000018bc180>
+2026-12-21 23:06:47.602 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:06:47.602 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:06:47.604 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022d65d0>
+2026-12-21 23:06:47.609 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022d65d0>
+2026-12-21 23:06:47.609 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987940>: taskID = 55, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0).
+2026-12-21 23:06:47.610 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 55
+2026-12-21 23:06:47.610 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 55 and description: <_UIBackgroundTaskInfo: 0x600001987940>: taskID = 55, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001987780>
+2026-12-21 23:06:47.610 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022d65d0> (used by background task with identifier 55: <_UIBackgroundTaskInfo: 0x600001987940>: taskID = 55, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0))
+2026-12-21 23:06:47.610 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022d65d0> for task identifier: 55
+2026-12-21 23:06:47.610 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001985d00>
+2026-12-21 23:06:47.614 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:06:47.614 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:06:47.614 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022cd180>
+2026-12-21 23:06:47.619 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022cd180>
+2026-12-21 23:06:47.619 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987c80>: taskID = 56, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0).
+2026-12-21 23:06:47.620 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 56
+2026-12-21 23:06:47.620 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 56 and description: <_UIBackgroundTaskInfo: 0x600001987c80>: taskID = 56, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001985140>
+2026-12-21 23:06:47.620 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022cd180> (used by background task with identifier 56: <_UIBackgroundTaskInfo: 0x600001987c80>: taskID = 56, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0))
+2026-12-21 23:06:47.620 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022cd180> for task identifier: 56
+2026-12-21 23:06:47.620 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: GDTCCTUploader-upload, expirationHandler: <__NSMallocBlock__: 0x600001987780>
+2026-12-21 23:06:47.624 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-21 23:06:47.624 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-21 23:06:47.624 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000022ccff0>
+2026-12-21 23:06:47.627 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000022ccff0>
+2026-12-21 23:06:47.627 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001987840>: taskID = 57, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0).
+2026-12-21 23:06:47.628 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 57
+2026-12-21 23:06:47.628 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 57 and description: <_UIBackgroundTaskInfo: 0x600001987840>: taskID = 57, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0), _expireHandler: <__NSMallocBlock__: 0x600001987a40>
+2026-12-21 23:06:47.628 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000022ccff0> (used by background task with identifier 57: <_UIBackgroundTaskInfo: 0x600001987840>: taskID = 57, taskName = GDTCCTUploader-upload, creationTime = 1128 (elapsed = 0))
+2026-12-21 23:06:47.628 Df Reel[16639:15c9a] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000022ccff0> for task identifier: 57

@@ -1,0 +1,2 @@
+machos=72 build_platform_2to7=66 min_expand=6 verify_bad=0 patch_failed=0
+simbuild_rc=0

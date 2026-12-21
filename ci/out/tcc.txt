@@ -1,0 +1,7 @@
+tccdb=/Users/runner/Library/Developer/CoreSimulator/Devices/F63025E9-E5F4-44A8-AAB5-4E38A80503ED/data/Library/Preferences/com.apple.TCC/TCC.db
+ls: /Users/runner/Library/Developer/CoreSimulator/Devices/F63025E9-E5F4-44A8-AAB5-4E38A80503ED/data/Library/Preferences/com.apple.TCC/TCC.db: No such file or directory
+Error: unable to open database "/Users/runner/Library/Developer/CoreSimulator/Devices/F63025E9-E5F4-44A8-AAB5-4E38A80503ED/data/Library/Preferences/com.apple.TCC/TCC.db": unable to open database file
+Error: unable to open database "/Users/runner/Library/Developer/CoreSimulator/Devices/F63025E9-E5F4-44A8-AAB5-4E38A80503ED/data/Library/Preferences/com.apple.TCC/TCC.db": unable to open database file
+Error: unable to open database "/Users/runner/Library/Developer/CoreSimulator/Devices/F63025E9-E5F4-44A8-AAB5-4E38A80503ED/data/Library/Preferences/com.apple.TCC/TCC.db": unable to open database file
+Error: unable to open database "/Users/runner/Library/Developer/CoreSimulator/Devices/F63025E9-E5F4-44A8-AAB5-4E38A80503ED/data/Library/Preferences/com.apple.TCC/TCC.db": unable to open database file
+Error: unable to open database "/Users/runner/Library/Developer/CoreSimulator/Devices/F63025E9-E5F4-44A8-AAB5-4E38A80503ED/data/Library/Preferences/com.apple.TCC/TCC.db": unable to open database file

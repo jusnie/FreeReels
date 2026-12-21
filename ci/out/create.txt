@@ -1,0 +1,2 @@
+device_type=com.apple.CoreSimulator.SimDeviceType.iPhone-17-Pro runtime=com.apple.CoreSimulator.SimRuntime.iOS-26-2
+F63025E9-E5F4-44A8-AAB5-4E38A80503ED
