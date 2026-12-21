@@ -149,16 +149,17 @@ jobs:
               /tmp/idbvenv/bin/pip install --quiet fb-idb || true
               export PATH="/tmp/idbvenv/bin:$PATH"
               echo "== companion =="
-              (idb_companion --udid "$UDID" >/dev/null 2>&1 &) || true
+              (idb_companion --udid "$UDID" > /tmp/idbcomp.log 2>&1 &) || true
               sleep 8
+              cat /tmp/idbcomp.log || true
               which idb || echo "idb still missing"
               # "Thank you!" button on iOSGods activation dialog (iPhone17Pro 402x874pt): (194,562)
               echo "== tap thank-you =="
-              idb ui tap 194 562 2>&1 || true
+              idb --udid "$UDID" ui tap 194 562 2>&1 || idb ui tap --udid "$UDID" 194 562 2>&1 || true
               sleep 2
               # feed tile mid-screen -> opens an episode
               echo "== tap feed =="
-              idb ui tap 186 539 2>&1 || true
+              idb --udid "$UDID" ui tap 186 539 2>&1 || idb ui tap --udid "$UDID" 186 539 2>&1 || true
               sleep 5
             } > ci/out/idb.txt 2>&1 || true
             tail -15 ci/out/idb.txt || true
