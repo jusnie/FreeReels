@@ -1,0 +1,317 @@
+name: validate-ipa
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/73579097-freereels]
+    paths:
+      - .github/workflows/validate-ipa.yml
+      - ci/**
+
+concurrency:
+  group: validate-ipa-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  ios-simulator-attempt:
+    name: iOS simulator attempt (install + launch + screenshot)
+    runs-on: macos-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Structural checks + simulator run of platform-patched copy
+        run: |
+          set -u
+          mkdir -p ci/out
+          unzip -t StoryReel-Yasuda.ipa > ci/out/zipcheck.txt 2>&1
+          echo "zip_rc=$?" >> ci/out/zipcheck.txt
+          tail -1 ci/out/zipcheck.txt
+
+          uname -m > ci/out/host-arch.txt
+          sw_vers > ci/out/host-os.txt || true
+          echo "host=$(uname -m)"
+
+          python3 - > ci/out/binary-platform.txt << 'PY'
+          import struct, zipfile
+          b = zipfile.ZipFile('StoryReel-Yasuda.ipa').read('Payload/Reel.app/Reel')
+          off, ncmds = 32, struct.unpack_from('<I', b, 16)[0]
+          for _ in range(ncmds):
+              cmd, size = struct.unpack_from('<II', b, off)
+              if cmd == 0x32:
+                  plat = struct.unpack_from('<I', b, off + 8)[0]
+                  names = {1: 'macOS', 2: 'iOS-device', 7: 'iOS-Simulator'}
+                  print('platform=%d (%s)' % (plat, names.get(plat, '?')))
+              off += size
+          PY
+          cat ci/out/binary-platform.txt
+
+          # --- simulator-test COPY: patch platform 2->7 in every Mach-O (shipped IPA untouched) ---
+          python3 ci/make_sim_test.py StoryReel-Yasuda.ipa simtest > ci/out/simbuild.txt 2>&1
+          echo "simbuild_rc=$?" >> ci/out/simbuild.txt
+          cat ci/out/simbuild.txt
+
+          # ad-hoc sign the copy: inner-first (deep is deprecated/buggy and left
+          # stale signatures on patched frameworks -> dyld "code signature invalid")
+          : > ci/out/codesign.txt
+          for fw in simtest/Payload/Reel.app/Frameworks/*.framework; do
+            [ -e "$fw" ] && codesign --force --sign - "$fw" >> ci/out/codesign.txt 2>&1 || true
+          done
+          for dylib in simtest/Payload/Reel.app/Frameworks/*.dylib simtest/Payload/Reel.app/*.dylib; do
+            [ -e "$dylib" ] && codesign --force --sign - "$dylib" >> ci/out/codesign.txt 2>&1 || true
+          done
+          for appex in simtest/Payload/Reel.app/PlugIns/*.appex; do
+            [ -e "$appex" ] && codesign --force --sign - "$appex" >> ci/out/codesign.txt 2>&1 || true
+          done
+          codesign --force --sign - simtest/Payload/Reel.app >> ci/out/codesign.txt 2>&1 || true
+          echo "codesign_mode=manual-inner-first" >> ci/out/codesign.txt
+          codesign --verify --deep --strict --verbose=2 simtest/Payload/Reel.app > ci/out/csverify.txt 2>&1
+          echo "csverify_rc=$?" >> ci/out/csverify.txt
+          head -6 ci/out/csverify.txt
+          head -6 ci/out/codesign.txt
+
+          xcrun simctl list runtimes > ci/out/runtimes.txt 2>&1 || true
+          xcrun simctl list devicetypes > ci/out/devicetypes.txt 2>&1 || true
+          DT=$(grep -E 'iPhone [0-9]' ci/out/devicetypes.txt | head -1 | grep -oE 'com\.apple\.CoreSimulator\.SimDeviceType\.[A-Za-z0-9-]+' || true)
+          RT=$(grep -E '^iOS ' ci/out/runtimes.txt | head -1 | grep -oE 'com\.apple\.CoreSimulator\.SimRuntime\.[A-Za-z0-9.-]+' || true)
+          echo "device_type=$DT runtime=$RT" > ci/out/create.txt
+          UDID=""
+          if [ -n "$DT" ] && [ -n "$RT" ]; then
+            UDID=$(xcrun simctl create CI-iPhone "$DT" "$RT" 2>&1 | tee -a ci/out/create.txt | grep -E '[0-9A-F]{8}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{4}-[0-9A-F]{12}' | head -1 || true)
+          fi
+          echo "udid=$UDID" > ci/out/udid.txt
+          IRC=99
+          LRC=99
+          if [ -n "$UDID" ]; then
+            xcrun simctl boot "$UDID" > ci/out/boot.txt 2>&1 || true
+            xcrun simctl bootstatus "$UDID" -b >> ci/out/boot.txt 2>&1 || sleep 15
+            # best-effort: pre-authorize tracking in the sim's TCC.db (ATT may be TCC-backed)
+            TCCDB="$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Preferences/com.apple.TCC/TCC.db"
+            {
+              echo "tccdb=$TCCDB"
+              ls -la "$TCCDB" 2>&1 || true
+              sqlite3 -cmd ".timeout 3000" "$TCCDB" "SELECT DISTINCT service FROM access" 2>&1 || true
+              for S in kTCCServiceUserTracking kTCCServiceATTracking kTCCServiceTracking; do
+                sqlite3 -cmd ".timeout 3000" "$TCCDB" "INSERT OR REPLACE INTO access (service, client, client_type, auth_value, auth_reason, flags) VALUES ('$S','com.storyreel.tv.ios',0,2,0,0)" 2>&1 || true
+              done
+              sqlite3 -cmd ".timeout 3000" "$TCCDB" "SELECT service,client,auth_value FROM access WHERE client LIKE '%storyreel%'" 2>&1 || true
+            } > ci/out/tcc.txt 2>&1 || true
+            cat ci/out/tcc.txt
+            IRC=0
+            # pre-install idb BEFORE launch (post-launch brew eats the app's dialog-dismiss window)
+            {
+              echo "== brew tap =="
+              brew tap facebook/fb || true
+              echo "== brew trust =="
+              brew trust facebook/fb || brew trust --formula facebook/fb/idb-companion || true
+              echo "== brew install idb-companion =="
+              brew install idb-companion || true
+              echo "== venv fb-idb =="
+              python3 -m venv /tmp/idbvenv || true
+              /tmp/idbvenv/bin/pip install --quiet fb-idb || true
+              export PATH="/tmp/idbvenv/bin:$PATH"
+              which idb || echo "idb still missing"
+            } > ci/out/idbinstall.txt 2>&1 || true
+            xcrun simctl install "$UDID" simtest/Payload/Reel.app > ci/out/install.txt 2>&1 || IRC=$?
+            # enable the app accessibility server BEFORE launch so idb AX taps can see elements
+            xcrun simctl spawn "$UDID" defaults write com.apple.Accessibility ApplicationAccessibilityEnabled -bool true >> ci/out/launch.txt 2>&1 || true
+            # bounded screenshot helper (wedged simctl io caused the 15m hangs)
+            SHOT() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=20))" xcrun simctl io "$UDID" screenshot "$1" || true; }
+            # seed likely login-guide/announcement suppression keys (wrong keys are harmless)
+            for K in loginGuidePending hasShownLoginGuide loginGuideShown hasShowLoginGuide login_guide_pending firstLoginGuideShown showLoginGuide notiPopupShown hasShownNotiPopup announcementShown hasShownAnnouncement; do
+              xcrun simctl spawn "$UDID" defaults write com.storyreel.tv.ios "$K" -bool false >> ci/out/launch.txt 2>&1 || true
+            done
+            LRC=0
+            # plain launch — NO openurl here (a queued URL raises the system
+            # "Open in?" alert whose dimming view swallows the cliclick below)
+            xcrun simctl launch "$UDID" com.storyreel.tv.ios > ci/out/launch.txt 2>&1 || LRC=$?
+            sleep 3
+            SHOT ci/out/screenshot-early.png > ci/out/screenshot.txt 2>&1 || true
+            # ATT prompt no longer exists (patched) — go straight to UI evidence + taps
+            SHOT ci/out/screenshot-ui.png >> ci/out/screenshot.txt 2>&1 || true
+            sleep 1
+            # best-effort UI taps via idb: dismiss activation dialog, then tap feed
+            {
+              export PATH="/tmp/idbvenv/bin:$PATH"
+              echo "== activate Simulator window (frontmost) =="
+              python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=15))" osascript -e 'tell application "Simulator" to activate' || open -a Simulator || true
+              sleep 2
+              echo "== companion =="
+              (idb_companion --udid "$UDID" > /tmp/idbcomp.log 2>&1 &) || true
+              for i in $(seq 1 30); do grep -q grpc_port /tmp/idbcomp.log 2>/dev/null && break; sleep 1; done
+              cat /tmp/idbcomp.log || true
+              PORT=$(grep -o '"grpc_port":[0-9]*' /tmp/idbcomp.log | head -1 | grep -o '[0-9]*$' || true)
+              echo "companion_port=$PORT"
+              which idb || echo "idb still missing"
+              CID="localhost:${PORT:-10882}"
+              TAP() { python3 -c "import subprocess,sys; sys.exit(subprocess.call(sys.argv[1:], timeout=30))" idb --companion "$CID" "$@" 2>&1 || true; }
+              echo "== multi-strategy dialog dismiss (sys-events click + screen/window idb taps) =="
+              IDB_COMPANION="$CID" python3 ci/gui_click.py || true
+              SHOT ci/out/screenshot-guiclick.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== ax-coresimulator dismiss Thank you =="
+              TAP ui tap "Thank you" --api ax-coresimulator || true
+              sleep 1.5
+              SHOT ci/out/screenshot-axcs1.png >> ci/out/screenshot.txt 2>&1 || true
+              TAP ui tap 194 562 --api ax-coresimulator || true
+              sleep 1.5
+              SHOT ci/out/screenshot-axcs2.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== HID tap thank-you points (app alive now) =="
+              TAP ui tap 194 562
+              sleep 1.5
+              SHOT ci/out/screenshot-hid1.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== HID tap thank-you pixels =="
+              TAP ui tap 581 1685
+              sleep 1.5
+              SHOT ci/out/screenshot-hid2.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== ax tree =="
+              TAP ui describe-all --json > /tmp/axtree.json || true
+              head -c4000 /tmp/axtree.json || true
+              echo ""
+              echo "== tap thank-you by AX label (x6, catches AX flaps) =="
+              for i in 1 2 3 4 5 6; do
+                TAP ui tap "Thank you" --api ax
+                sleep 1.5
+              done
+              SHOT ci/out/screenshot-after-tap1.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== ax tree after dismiss =="
+              TAP ui describe-all --json > /tmp/axtree2.json || true
+              head -c4000 /tmp/axtree2.json || true
+              echo ""
+              echo "== retry axbridge =="
+              TAP ui tap "Thank you" --api axbridge
+              sleep 1.5
+              SHOT ci/out/screenshot-after-tap1b.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== ax coords fallback =="
+              TAP ui tap 194 562 --api ax
+              sleep 1.5
+              SHOT ci/out/screenshot-after-tap2.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== feed: ax press =="
+              TAP ui tap 202 1160 --api ax || true
+              TAP ui tap 186 539 --api ax || true
+              TAP ui tap 202 1160 --api ax-coresimulator || true
+              TAP ui tap 186 539 --api ax-coresimulator || true
+              TAP ui tap 200 400 --api ax-coresimulator || true
+              sleep 6
+              SHOT ci/out/screenshot-after-feed.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== locked-episode taps (unlock check) =="
+              TAP ui tap 213 296 --api ax || true
+              TAP ui tap 213 296 --api ax-coresimulator || true
+              TAP ui tap 213 296 || true
+              sleep 4
+              SHOT ci/out/screenshot-after-episode.png >> ci/out/screenshot.txt 2>&1 || true
+              echo "== close episodes panel (X) =="
+              TAP ui tap 350 433 || true
+              sleep 3
+              SHOT ci/out/screenshot-video.png >> ci/out/screenshot.txt 2>&1 || true
+            } > ci/out/idb.txt 2>&1 || true
+            tail -15 ci/out/idb.txt || true
+            SHOT ci/out/screenshot-after-tap.png >> ci/out/screenshot.txt 2>&1 || true
+            # ---- XCUITest: privileged XCTest-agent input (isolated subshell; never fails the step) ----
+            (
+              set +e
+              EV="$GITHUB_WORKSPACE/ci/out"
+              echo "== xcodegen + xcodebuild XCUITest =="
+              { pwd; ls -la "$GITHUB_WORKSPACE/ci/xcuitest"; which xcodegen xcodebuild; } >> "$EV/xcodegen.txt" 2>&1
+              rm -rf "$EV/UITests.xcresult"
+              brew list xcodegen >/dev/null 2>&1 || brew install xcodegen >> "$EV/xcodegen.txt" 2>&1
+              ( cd "$GITHUB_WORKSPACE/ci/xcuitest" && xcodegen generate ) >> "$EV/xcodegen.txt" 2>&1
+              ( cd "$GITHUB_WORKSPACE/ci/xcuitest" && xcodebuild test -project UITests.xcodeproj -scheme UITests \
+                -destination "platform=iOS Simulator,id=$UDID" \
+                -resultBundlePath "$EV/UITests.xcresult" ) > "$EV/xcodebuild.txt" 2>&1 &
+              XBPID=$!
+              for i in $(seq 1 30); do
+                sleep 10
+                SHOT "$EV/frame-$(printf %02d $i).png" >> "$EV/screenshot.txt" 2>&1
+                kill -0 $XBPID 2>/dev/null || break
+              done
+              XRC=0
+              wait $XBPID || XRC=$?
+              echo "xcodebuild finished rc=$XRC" >> "$EV/xcodebuild.txt"
+              SHOT "$EV/screenshot-after-xcui.png" >> "$EV/screenshot.txt" 2>&1
+            ) || true
+            xcrun simctl spawn "$UDID" ps -ax 2>/dev/null | grep -i 'reel' | grep -v grep > ci/out/running.txt || true
+            if [ -s ci/out/running.txt ]; then
+              echo "process_alive=yes" >> ci/out/running.txt
+            else
+              echo "process_alive=no" > ci/out/running.txt
+            fi
+            SHOT ci/out/screenshot.png >> ci/out/screenshot.txt 2>&1 || true
+            # app's own log output (NSLog/os_log) around the launch window
+            xcrun simctl spawn "$UDID" log show --last 5m --predicate 'process == "Reel"' --style compact > ci/out/applog.txt 2>&1 || true
+            tail -c 200000 ci/out/applog.txt > ci/out/applog.tail.txt || true
+            # give crash reports time to flush, then capture (main app first)
+            sleep 12
+            ls -t ~/Library/Logs/DiagnosticReports/ 2>/dev/null | head -10 > ci/out/crashreports.txt || true
+            for f in $(ls -t ~/Library/Logs/DiagnosticReports/Reel-*.ips 2>/dev/null | head -2); do
+              echo "== $f" >> ci/out/crashreports.txt
+              head -c14000 "$f" >> ci/out/crashreports.txt
+            done
+            for f in $(ls -t ~/Library/Logs/DiagnosticReports/*.ips 2>/dev/null | head -4); do
+              case "$f" in
+                *[Rr]eel*)
+                  echo "== $f" >> ci/out/crashreports.txt
+                  head -c6000 "$f" >> ci/out/crashreports.txt
+                  ;;
+              esac
+            done
+            # sim-device-local crash reports (host path misses them)
+            SIMCRASH="$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Logs/CrashReporter"
+            ls -t "$SIMCRASH" 2>/dev/null | head -10 > ci/out/sim-crashreports.txt || true
+            for f in $(ls -t "$SIMCRASH"/*.ips 2>/dev/null | head -3); do
+              echo "== $f" >> ci/out/sim-crashreports.txt
+              head -c8000 "$f" >> ci/out/sim-crashreports.txt
+            done
+          else
+            echo "simctl create failed" > ci/out/install.txt
+          fi
+          echo "install_rc=$IRC launch_rc=$LRC" > ci/out/verdict.txt
+          exit 0
+
+      - name: Publish evidence (annotations + summary + branch)
+        if: always()
+        env:
+          GH_RUN: ${{ github.run_id }}
+        run: |
+          mkdir -p ci/out
+          if [ -f ci/out/host-arch.txt ]; then echo "::notice title=Host arch::$(cat ci/out/host-arch.txt)"; fi
+          if [ -f ci/out/binary-platform.txt ]; then echo "::notice title=Shipped IPA platform::$(cat ci/out/binary-platform.txt)"; fi
+          if [ -f ci/out/simbuild.txt ]; then echo "::notice title=Sim copy build::$(head -c 300 ci/out/simbuild.txt | tr '\n' ' ')"; fi
+          if [ -f ci/out/verdict.txt ]; then echo "::notice title=iOS sim verdict::$(cat ci/out/verdict.txt)"; fi
+          if [ -f ci/out/running.txt ]; then echo "::notice title=Process check::$(tail -1 ci/out/running.txt)"; fi
+          if [ -f ci/out/csverify.txt ]; then echo "::notice title=Codesign verify::$(head -3 ci/out/csverify.txt | tr '\n' ' ')"; fi
+          if [ -f ci/out/applog.tail.txt ]; then echo "::notice title=App log tail::$(tail -c 600 ci/out/applog.tail.txt | tr '\n' ' ')"; fi
+          if [ -f ci/out/crashreports.txt ]; then echo "::notice title=Crash reports::$(head -c 400 ci/out/crashreports.txt | tr '\n' ' ')"; fi
+          if [ -f ci/out/install.txt ]; then
+            echo "::notice title=simctl install output::$(head -c 500 ci/out/install.txt | tr '\n' ' ')"
+          fi
+          if [ -f ci/out/launch.txt ]; then
+            echo "::notice title=simctl launch output::$(head -c 500 ci/out/launch.txt | tr '\n' ' ')"
+          fi
+          {
+            echo "## IPA simulator run (platform-patched test copy)"
+            echo "- host: $(cat ci/out/host-arch.txt 2>/dev/null || echo '?') / $(head -1 ci/out/host-os.txt 2>/dev/null || echo '?')"
+            echo "- shipped IPA: $(cat ci/out/binary-platform.txt 2>/dev/null || echo 'platform unknown')"
+            echo "- sim copy: $(head -1 ci/out/simbuild.txt 2>/dev/null || echo 'not built')"
+            echo "- $(cat ci/out/verdict.txt 2>/dev/null || echo 'no verdict')"
+            echo "- alive: $(tail -1 ci/out/running.txt 2>/dev/null || echo '?')"
+            echo "- install output: $(head -c 300 ci/out/install.txt 2>/dev/null | tr '\n' ' ')"
+            echo "- launch output: $(head -c 300 ci/out/launch.txt 2>/dev/null | tr '\n' ' ')"
+            echo "- screenshot: ci/out/screenshot.png, crash reports: ci/out/crashreports.txt"
+          } >> "$GITHUB_STEP_SUMMARY"
+          git config user.name "ci-evidence"
+          git config user.email "ci-evidence@users.noreply.github.com"
+          git checkout -B ci/ios-evidence
+          git add -f ci/out
+          git commit -m "ios evidence run $GH_RUN" || true
+          git push --force origin ci/ios-evidence
+
+      - name: Upload evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ipa-simulator-evidence
+          path: ci/out/
+          if-no-files-found: warn

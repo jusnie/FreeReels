@@ -1,0 +1,2 @@
+com.dramawave.shared.injector.BindingWrapperProcessors
+com.google.auto.service.processor.AutoServiceProcessor
