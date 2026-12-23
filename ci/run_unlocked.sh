@@ -6,7 +6,7 @@ PKG=com.freereels.app
 OUT=ci/out
 mkdir -p "$OUT"
 exec > >(tee -a "$OUT/run.log") 2>&1
-echo "=== run $* $(date -u) ==="
+echo "=== run $(date -u) ==="
 
 echo "=== install ==="
 adb install -r FreeReels-Yasuda-unlocked.apk > "$OUT/install.txt" 2>&1
@@ -20,7 +20,7 @@ echo "=== launch ==="
 adb shell am force-stop "$PKG" || true
 adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS 2>/dev/null || true
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 > "$OUT/launch.txt" 2>&1 || true
-sleep 20
+sleep 22
 adb shell dumpsys activity activities | grep -E 'topResumedActivity|mResumedActivity' | head -3 | tee "$OUT/activity-launch.txt"
 
 python3 - <<'PY'
@@ -28,54 +28,77 @@ import sys, time
 sys.path.insert(0, 'ci')
 from ui import *          # noqa: F401,F403
 
+STEPS = f'{OUT}/steps.txt'
+
 def note(msg):
-    print(f'--- {msg} | activity={current_activity()}')
-    with open(f'{OUT}/steps.txt', 'a') as f:
-        f.write(f'{msg} | activity={current_activity()}\n')
+    act = current_activity()
+    print(f'--- {msg} | activity={act}')
+    with open(STEPS, 'a') as f:
+        f.write(f'{msg} | activity={act}\n')
+
+def labels(nodes):
+    return [n['text'] or n['desc'] for n in nodes if n['text'] or n['desc']]
 
 screenshot('01-launch')
 note('launched')
 dismiss_dialogs(rounds=8)
 screenshot('02-after-dismiss')
 note('dialogs dismissed')
-nodes = dump('03-feed')
 
-# --- open an episode list -------------------------------------------------
-opened = False
-for pat in (r'episode', r'all episodes', r'全集', r'选集', r'全部', r'list'):
-    n = find(nodes, pat, clickable_only=True) or find(nodes, pat)
-    if n:
-        tap_node(n, f'episode-entry {pat}')
-        opened = True
+for attempt in range(3):
+    nodes = dump(f'03-feed-{attempt}')
+    note(f'feed dump {attempt}: {" | ".join(labels(nodes))[:400]}')
+
+    # 1) explicit "episodes" affordance
+    target = None
+    for pat in (r'episode', r'all episodes', r'选集', r'全集', r'全部', r'\blist\b'):
+        target = find(nodes, pat, clickable_only=True) or find(nodes, pat)
+        if target:
+            break
+    if target:
+        tap_node(target, f'episodes affordance ({attempt})')
+    else:
+        _, size, _ = adb('shell', 'wm', 'size')
+        m = re.search(r'(\d+)x(\d+)', size or '')
+        w, h = (int(m.group(1)), int(m.group(2))) if m else (1080, 2340)
+        print('[wm]', w, h)
+        # the title / series-info block sits bottom-left above the progress bar
+        tap(int(w * 0.25), h - 320, f'bottom-left info block ({attempt})')
+    time.sleep(6)
+    screenshot(f'04-after-entry-{attempt}')
+    nodes = dump(f'05-sheet-{attempt}')
+    note(f'sheet dump {attempt}: {" | ".join(labels(nodes))[:400]}')
+
+    digits = [n for n in nodes if n['text'].isdigit()]
+    if digits:
+        note(f'episode grid visible: {len(digits)} numeric tiles')
         break
-if not opened:
-    _, size, _ = adb('shell', 'wm', 'size')
-    m = re.search(r'(\d+)x(\d+)', size or '')
-    w, h = (int(m.group(1)), int(m.group(2))) if m else (1080, 2340)
-    print('[wm]', w, h)
-    tap(w // 4, h - 260, 'bottom-left title area')
-time.sleep(6)
-screenshot('04-episode-sheet')
-note('after episode entry tap')
-nodes = dump('05-episode-sheet')
+    # scroll the feed and retry
+    adb('shell', 'input', 'swipe', 540, 1700, 540, 600, 300)
+    time.sleep(4)
 
-# --- pick a non-free episode (index >= 3) ---------------------------------
+# --- pick a non-free episode (3 or 4, else the highest visible digit) ------
 picked = None
-for want in ('3', '4', '2'):
+for want in ('3', '4', '5', '2'):
     cands = [n for n in nodes if n['text'] == want]
     if cands:
         picked = sorted(cands, key=lambda n: -n['center'][1])[0]
         break
+if picked is None:
+    digits = [n for n in nodes if n['text'].isdigit()]
+    if digits:
+        picked = sorted(digits, key=lambda n: int(n['text']))[-1]
 if picked:
-    tap_node(picked, f'episode {picked["text"]}')
-    note(f'tapped episode {picked["text"]}')
+    tap_node(picked, f'episode "{picked["text"]}"')
+    note(f'tapped episode "{picked["text"]}"')
 else:
     tap(540, 1400, 'sheet fallback tap')
     note('sheet fallback tap')
-time.sleep(12)
+
+time.sleep(14)
 screenshot('06-after-episode-tap')
-dump('07-after-episode-tap')
-note('after episode tap, waiting for player')
+nodes = dump('07-after-episode-tap')
+note(f'after tap: {" | ".join(labels(nodes))[:400]}')
 
 playing = player_evidence()
 screenshot('08-player')

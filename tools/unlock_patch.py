@@ -42,6 +42,8 @@ PATCHES = [
      'PlayUnlockLayer.b0: neutralise orphaned move-result in dead code'),
     ('classes9.dex', 6946748, 192, '34420300', '28030000',
      'episode list padlock -> GONE (goto 195)'),
+    ('classes11.dex', 8027300, 0, '1a0078c3', '0e000000',
+     'EmulatorNoticeDialog.F4 -> return-void (no "use a real device" block/exit)'),
     ('classes12.dex', 8122312, 79, 'd80303ff', '280a0000',
      'PlayContentDetailFragment.L0: skip "watch earlier episodes" guard (goto 89)'),
     ('classes12.dex', 8122312, 99, '34310400', '28040000',
@@ -138,7 +140,8 @@ def rebuild(src, dst, patched):
 def main():
     if not os.path.exists(BASE):
         raise SystemExit(f'base apk not found: {BASE}')
-    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    if os.path.dirname(OUT):
+        os.makedirs(os.path.dirname(OUT), exist_ok=True)
     zin = zipfile.ZipFile(BASE)
     names = [n for n in zin.namelist() if n.startswith('classes') and n.endswith('.dex')]
     patched = {}
