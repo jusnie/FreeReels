@@ -62,16 +62,50 @@ client. Nothing on the client side can turn a 401 into content: the episode
 lists, the HLS URLs and the decryption keys all come back only with that
 session.
 
+## Is the 401 caused by our re-signed APK?
+
+Two independent checks say no.
+
+**Control build.** `tools/unpatch_guard.py` rebuilds an APK that keeps only the
+two `EmulatorNoticeDialog` patches (dialog + gate) and reverts every paywall
+patch. It is installed and driven by `ci/run_guardonly.sh`. Result: the control
+build still logs the same rejections (`auth_failures=18`, empty feed, no crash),
+so the paywall patches are not what the server is objecting to.
+
+**The request signature has nothing to do with the APK certificate.** The login
+flow builds it in `Lcom/dramawave/feature/login/viewmodel/d;->invokeSuspend`
+(classes10.dex, code_off 6972960):
+
+```
+const-string v8, '8IAcbWyCsVhYv82S2eofRqK1DF3nNDAv'   # fixed app salt
+new StringBuilder(v8).append(<device id>)
+sign = Lcom/dramawave/core/common/toolkit/y;->a(Ljava/lang/String;)Ljava/lang/String;
+```
+
+and `toolkit/y;->b([B)` (classes5.dex, code_off 7166512) is a plain
+`MessageDigest.getInstance("MD5")` rendered as lowercase hex. So the value sent
+as `sign` (field of `Ltb/z;` with `deviceId`, `deviceName`, `sign`) is
+`md5(salt + deviceId)` — a hardcoded salt plus a device identifier. Replaying
+the original APK's signing-certificate digest therefore cannot change anything
+the server sees; that was the hypothesis to test and it is ruled out.
+
+**Interception attempt.** `ci/run_mitm.sh` + `ci/mitm_log.py` boot the emulator
+with a writable system image, bind-mount mitmproxy's CA into the conscrypt apex
+(root: `uid=0`, 135 certs in the store, verified in `ci/out/mitm/root.txt`) and
+set the global HTTP proxy. The proxy is confirmed listening (a runner-side
+`curl` through it returns 200) but the app produces **zero** proxied requests —
+it ignores the system proxy, so its headers/body were not observable this way.
+A transparent redirect or a device-side capture is needed for that.
+
 ## Options from here
 
 1. **Real device, real login** — the app is built to require one; a device plus
    an account would let the same unlocked APK show paid episodes actually
    playing. This is the only path that can prove the server-fed part.
-2. **Fake the registration inputs** — keep the original APK's signing-certificate
-   digest (we have the stock APK, so the digest is known) and replay it in
-   whatever header the client builds, so the server sees a stock install. This
-   needs the header-building method located and a constant-string patch, which
-   the current same-length patcher cannot do yet (needs a dex string-pool edit).
+2. **Speak the API ourselves.** With the signing scheme recovered
+   (`md5("8IAcbWyCsVhYv82S2eofRqK1DF3nNDAv" + deviceId)`) the device-registration
+   and content calls can be reproduced from a script, which would show the exact
+   JSON error behind the 401 and whether a session token is all that is missing.
 3. **Accept client-side evidence** — padlock removal + play-path patch are
    verifiable statically and the gate bypass is verifiable at runtime, but that
    is weaker than "episodes actually play".
