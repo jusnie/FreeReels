@@ -155,6 +155,17 @@ def diagnostics(tag):
         lines.append(f'$ adb shell {" ".join(cmd)} -> {first[:2]}')
     _, pid, _ = adb('shell', 'pidof', 'com.freereels.app')
     lines.append(f'pid={pid}')
+    _, apppid, _ = adb('shell', 'pidof', 'com.freereels.app')
+    pids = apppid.strip().split()
+    if pids:
+        _, applog, _ = adb('shell', 'logcat', '-d', '-v', 'threadtime', '--pid', pids[0],
+                           timeout=120)
+        with open(f'{OUT}/applog-{tag}.txt', 'w') as f:
+            f.write(applog)
+    for cmd in (['dumpsys', 'activity', 'top'],
+                ['dumpsys', 'gfxinfo', 'com.freereels.app']):
+        _, out, err = adb('shell', *cmd, timeout=90)
+        lines.append(f'$ adb shell {" ".join(cmd)}\n{(out or err)[:4000]}')
     _, logcat, _ = adb('shell', 'logcat', '-d', '-v', 'brief', timeout=90)
     keep = [l for l in logcat.splitlines()
             if re.search(r'(freereels|dramawave|okhttp|SSL|Exception|FATAL|sign|'
@@ -170,6 +181,17 @@ def player_evidence():
     ev = {}
     _, ev['media_session'], _ = adb('shell', 'dumpsys', 'media_session', timeout=60)
     _, ev['surface_list'], _ = adb('shell', 'dumpsys', 'SurfaceFlinger', '--list', timeout=60)
+    _, apppid, _ = adb('shell', 'pidof', 'com.freereels.app')
+    pids = apppid.strip().split()
+    if pids:
+        _, applog, _ = adb('shell', 'logcat', '-d', '-v', 'threadtime', '--pid', pids[0],
+                           timeout=120)
+        with open(f'{OUT}/applog-{tag}.txt', 'w') as f:
+            f.write(applog)
+    for cmd in (['dumpsys', 'activity', 'top'],
+                ['dumpsys', 'gfxinfo', 'com.freereels.app']):
+        _, out, err = adb('shell', *cmd, timeout=90)
+        lines.append(f'$ adb shell {" ".join(cmd)}\n{(out or err)[:4000]}')
     _, logcat, _ = adb('shell', 'logcat', '-d', '-v', 'brief', timeout=90)
     keep = [l for l in logcat.splitlines()
             if re.search(r'(ThumbPlayer|TXVodPlayer|ExoPlayer|MediaCodec|dramawave\.player|VideoEvent|PlayCore)', l, re.I)]
