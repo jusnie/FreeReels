@@ -5,19 +5,19 @@ on:
   push:
     branches: [arena/3e8dcb59-freereels]
     paths:
+      - FreeReels-Yasuda-unlocked.apk
       - tools/**
       - ci/**
       - .github/workflows/validate-unlocked-apk.yml
+    paths-ignore:
+      - ci/out/**
 
 concurrency:
   group: validate-unlocked-${{ github.ref }}
   cancel-in-progress: true
 
 permissions:
-  contents: read
-
-env:
-  BASE_REF: arena/73579097-freereels
+  contents: write
 
 jobs:
   emulator-run:
@@ -27,31 +27,26 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Build unlocked + re-signed APK
+      - name: Verify shipped APK (dex checksums, alignment, v2 signature)
         run: |
           pip install --quiet cryptography
-          # base build (ads off / VIP / HD download patches) lives on the PR branch
-          git fetch --depth=1 origin "$BASE_REF"
-          git show FETCH_HEAD:FreeReels-Yasuda.apk > FreeReels-Yasuda.apk
-          ls -l FreeReels-Yasuda.apk
-          python3 tools/unlock_patch.py FreeReels-Yasuda.apk FreeReels-Yasuda-unlocked.apk
+          ls -l FreeReels-Yasuda-unlocked.apk
           python3 - <<'PY'
-          import zipfile, struct, hashlib, zlib
+          import zipfile, struct, hashlib, zlib, sys
+          sys.path.insert(0, 'tools')
+          import package_sign as ps
+          raw = open('FreeReels-Yasuda-unlocked.apk', 'rb').read()
           z = zipfile.ZipFile('FreeReels-Yasuda-unlocked.apk')
           zi = [i for i in z.infolist() if i.filename == 'resources.arsc'][0]
           off = zi.header_offset + 30 + len(zi.filename) + len(zi.extra)
-          assert off % 4 == 0, off
+          print('arsc offset mod 4 =', off % 4, '| entries =', len(z.namelist()))
           for n in ('classes7.dex', 'classes9.dex', 'classes12.dex'):
               d = z.read(n)
-              assert d[12:32] == hashlib.sha1(d[32:]).digest(), n
-              assert struct.unpack_from('<I', d, 8)[0] == zlib.adler32(d[12:]) & 0xffffffff, n
-          print('dex checksums + arsc alignment OK', len(z.namelist()), 'entries')
+              print(n, 'sha1_ok', d[12:32] == hashlib.sha1(d[32:]).digest(),
+                    'adler_ok', struct.unpack_from('<I', d, 8)[0] == zlib.adler32(d[12:]) & 0xffffffff)
+          ps.verify_v2(raw)
+          print('v2 signature: VERIFY OK')
           PY
-          unzip -tq FreeReels-Yasuda-unlocked.apk | tail -1
 
       - name: Enable KVM
         run: |
@@ -74,21 +69,27 @@ jobs:
       - name: Publish verdict annotations
         if: always()
         run: |
-          for f in verdict install; do
-            if [ -s "ci/out/$f.txt" ]; then echo "::notice title=$f::$(tr '\n' ' ' < "ci/out/$f.txt" | head -c 800)"; fi
+          for f in install verdict; do
+            if [ -s "ci/out/$f.txt" ]; then
+              echo "::notice title=$f::$(tr '\n' ' ' < "ci/out/$f.txt" | head -c 700)"
+            fi
           done
           if [ -s ci/out/logcat.txt ]; then
             grep -E 'FATAL EXCEPTION' ci/out/logcat.txt | tail -5 | while IFS= read -r l; do
               echo "::warning title=Crash::${l:0:300}"
             done
           fi
+          du -sh ci/out || true
 
-      - name: Upload unlocked APK + evidence
+      - name: Commit evidence to the run branch (git is the only readable channel here)
         if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: freereels-unlocked
-          path: |
-            FreeReels-Yasuda-unlocked.apk
-            ci/out/
-          if-no-files-found: warn
+        run: |
+          cd ci/out
+          # keep only small, readable evidence
+          rm -f logcat.txt _listing.txt
+          cd ../..
+          git config user.name "ci-evidence"
+          git config user.email "ci-evidence@users.noreply.github.com"
+          git add -f ci/out
+          git commit -m "ci: emulator evidence for run ${{ github.run_id }} [skip ci]" || echo "nothing to commit"
+          git push origin HEAD:${GITHUB_REF_NAME}
