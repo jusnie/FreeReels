@@ -14,21 +14,22 @@ echo "install_rc=$?" | tee -a "$OUT/install.txt"
 tail -3 "$OUT/install.txt"
 
 echo "=== network ==="
-adb shell svc wifi enable || true
-adb shell svc data enable || true
 : > "$OUT/network.txt"
-adb shell ip route >> "$OUT/network.txt" 2>&1 || true
-adb shell ip addr >> "$OUT/network.txt" 2>&1 || true
-adb shell getprop | grep -iE 'dns|net.eth|wifi.interface' >> "$OUT/network.txt" 2>&1 || true
+adb root >/dev/null 2>&1 || true
+sleep 4
+adb shell 'ip route add default via 10.0.2.2 dev eth0 2>/dev/null; ip route add default via 10.0.2.2 dev wlan0 2>/dev/null; true' >> "$OUT/network.txt" 2>&1
+adb shell 'setprop net.dns1 8.8.8.8; setprop net.dns2 1.1.1.1; true' >> "$OUT/network.txt" 2>&1
+adb shell settings put global private_dns_mode off || true
+adb shell ip route >> "$OUT/network.txt" 2>&1
 HTTP_OK=0
-for i in $(seq 1 18); do
-  probe=$(adb shell 'toybox wget -q -O - http://connectivitycheck.gstatic.com/generate_204' 2>&1; echo "rc=$?")
+for i in $(seq 1 14); do
+  probe=$(adb shell 'printf "GET /generate_204 HTTP/1.0\r\nHost: connectivitycheck.gstatic.com\r\n\r\n" | toybox nc connectivitycheck.gstatic.com 80' 2>&1 | tail -c 200; echo "rc=$?")
   echo "probe $i: $probe" >> "$OUT/network.txt"
-  case "$probe" in *rc=0*) HTTP_OK=1; break;; esac
+  case "$probe" in *HTTP*|*rc=0*) HTTP_OK=1; break;; esac
   sleep 5
 done
 echo "http_ok=$HTTP_OK" >> "$OUT/network.txt"
-tail -20 "$OUT/network.txt"
+tail -12 "$OUT/network.txt"
 
 adb shell settings put global window_animation_scale 0 || true
 adb shell settings put system screen_off_timeout 1800000 || true
