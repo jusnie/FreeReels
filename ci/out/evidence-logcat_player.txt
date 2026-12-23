@@ -1,37 +1,34 @@
-D/MediaCodecList(  474): Allowing only non-surface-encoder OMX codecs
-D/MediaCodecList(  474): ignored failed builder
-D/MediaCodecsXmlParser(  474): parsing /apex/com.android.media.swcodec/etc/media_codecs.xml...
-D/MediaCodecsXmlParser(  474): disabling c2.android.gsm.decoder
-D/MediaCodecsXmlParser(  474): disabling c2.android.mpeg2.decoder
-D/MediaCodecsXmlParser(  474): disabling c2.android.av1.encoder
-I/MediaCodecsXmlParser(  474): codec c2.android.av1.encoder enabled, device sdk 35 >= required 34
-I/MediaCodecsXmlParser(  474): Did not find media_codecs_performance.xml in search path
-I/MediaCodecsXmlParser(  474): Did not find media_codecs_c2.xml in search path
-D/MediaCodecsXmlParser(  474): parsing /vendor/etc/media_codecs_performance_c2.xml...
-D/MediaCodecsXmlParser(  474): parsing /vendor/etc/media_codecs.xml...
-D/MediaCodecsXmlParser(  474): Ignoring unrecognized tag <MediaCodec> at line 85 of /vendor/etc/media_codecs.xml
-D/MediaCodecsXmlParser(  474): Ignoring unrecognized tag <MediaCodec> at line 88 of /vendor/etc/media_codecs.xml
-D/MediaCodecsXmlParser(  474): Ignoring unrecognized tag <MediaCodec> at line 91 of /vendor/etc/media_codecs.xml
-D/MediaCodecsXmlParser(  474): Ignoring unrecognized tag <MediaCodec> at line 95 of /vendor/etc/media_codecs.xml
-D/MediaCodecsXmlParser(  474): Ignoring unrecognized tag <MediaCodec> at line 98 of /vendor/etc/media_codecs.xml
-D/MediaCodecsXmlParser(  474): Ignoring unrecognized tag <MediaCodec> at line 101 of /vendor/etc/media_codecs.xml
-D/MediaCodecsXmlParser(  474): Ignoring unrecognized tag <MediaCodec> at line 104 of /vendor/etc/media_codecs.xml
-D/MediaCodecsXmlParser(  474): parsing /vendor/etc/media_codecs_google_tv.xml...
-D/MediaCodecsXmlParser(  474): unable to open media codecs configuration xml file: /vendor/etc/media_codecs_google_tv.xml
-D/MediaCodecsXmlParser(  474): parsing /vendor/etc/media_codecs_google_audio.xml...
-D/MediaCodecsXmlParser(  474): parsing /vendor/etc/media_codecs_google_telephony.xml...
-D/MediaCodecsXmlParser(  474): parsing /vendor/etc/media_codecs_google_video.xml...
-D/MediaCodecsXmlParser(  474): parsing /vendor/etc/media_codecs_performance.xml...
-I/MediaCodecsXmlParser(  474): Did not find media_codecs_shaping.xml in search path
-I/MediaCodecsXmlParser(  474): Did not find media_codecs_shaping.xml in search path
+D/MediaCodecList(  477): Allowing only non-surface-encoder OMX codecs
+D/MediaCodecList(  477): ignored failed builder
+D/MediaCodecsXmlParser(  477): parsing /apex/com.android.media.swcodec/etc/media_codecs.xml...
+D/MediaCodecsXmlParser(  477): disabling c2.android.gsm.decoder
+D/MediaCodecsXmlParser(  477): disabling c2.android.mpeg2.decoder
+D/MediaCodecsXmlParser(  477): disabling c2.android.av1.encoder
+I/MediaCodecsXmlParser(  477): codec c2.android.av1.encoder enabled, device sdk 35 >= required 34
+I/MediaCodecsXmlParser(  477): Did not find media_codecs_performance.xml in search path
+I/MediaCodecsXmlParser(  477): Did not find media_codecs_c2.xml in search path
+D/MediaCodecsXmlParser(  477): parsing /vendor/etc/media_codecs_performance_c2.xml...
+D/MediaCodecsXmlParser(  477): parsing /vendor/etc/media_codecs.xml...
+D/MediaCodecsXmlParser(  477): Ignoring unrecognized tag <MediaCodec> at line 85 of /vendor/etc/media_codecs.xml
+D/MediaCodecsXmlParser(  477): Ignoring unrecognized tag <MediaCodec> at line 88 of /vendor/etc/media_codecs.xml
+D/MediaCodecsXmlParser(  477): Ignoring unrecognized tag <MediaCodec> at line 91 of /vendor/etc/media_codecs.xml
+D/MediaCodecsXmlParser(  477): Ignoring unrecognized tag <MediaCodec> at line 95 of /vendor/etc/media_codecs.xml
+D/MediaCodecsXmlParser(  477): Ignoring unrecognized tag <MediaCodec> at line 98 of /vendor/etc/media_codecs.xml
+D/MediaCodecsXmlParser(  477): Ignoring unrecognized tag <MediaCodec> at line 101 of /vendor/etc/media_codecs.xml
+D/MediaCodecsXmlParser(  477): Ignoring unrecognized tag <MediaCodec> at line 104 of /vendor/etc/media_codecs.xml
+D/MediaCodecsXmlParser(  477): parsing /vendor/etc/media_codecs_google_tv.xml...
+D/MediaCodecsXmlParser(  477): unable to open media codecs configuration xml file: /vendor/etc/media_codecs_google_tv.xml
+D/MediaCodecsXmlParser(  477): parsing /vendor/etc/media_codecs_google_audio.xml...
+D/MediaCodecsXmlParser(  477): parsing /vendor/etc/media_codecs_google_telephony.xml...
+D/MediaCodecsXmlParser(  477): parsing /vendor/etc/media_codecs_google_video.xml...
+D/MediaCodecsXmlParser(  477): parsing /vendor/etc/media_codecs_performance.xml...
+I/MediaCodecsXmlParser(  477): Did not find media_codecs_shaping.xml in search path
+I/MediaCodecsXmlParser(  477): Did not find media_codecs_shaping.xml in search path
 D/MediaCodecList(  521): codecHandlesFormat: no format, so no extra checks
 D/MediaCodec(  521): flushMediametrics
-D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#106] MediaCodec discarded an unknown buffer
-D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#106] MediaCodec discarded an unknown buffer
-D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#106] MediaCodec discarded an unknown buffer
-D/MediaCodec(  521): flushMediametrics
-D/MediaCodecList(  521): codecHandlesFormat: no format, so no extra checks
-D/MediaCodec(  521): flushMediametrics
+D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#201] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#201] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#201] MediaCodec discarded an unknown buffer
 D/MediaCodec(  521): flushMediametrics
 D/MediaCodecList(  521): codecHandlesFormat: no format, so no extra checks
 D/MediaCodec(  521): flushMediametrics
@@ -41,33 +38,43 @@ D/MediaCodec(  521): flushMediametrics
 D/MediaCodec(  521): flushMediametrics
 D/MediaCodecList(  521): codecHandlesFormat: no format, so no extra checks
 D/MediaCodec(  521): flushMediametrics
-D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#745] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#837] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#837] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#837] MediaCodec discarded an unknown buffer
+D/MediaCodec(  521): flushMediametrics
+D/MediaCodecList(  521): codecHandlesFormat: no format, so no extra checks
+D/MediaCodec(  521): flushMediametrics
+D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#76] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#76] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  521): [c2.android.vorbis.decoder#76] MediaCodec discarded an unknown buffer
 D/MediaCodec(  521): flushMediametrics
 D/MediaCodecList(  521): codecHandlesFormat: no format, so no extra checks
 D/MediaCodec(  521): flushMediametrics
 D/MediaCodec(  521): flushMediametrics
-D/MediaCodecList(  836): codecHandlesFormat: no format, so no extra checks
-D/MediaCodec(  836): flushMediametrics
-D/MediaCodec(  836): flushMediametrics
-D/MediaCodecList(  836): codecHandlesFormat: no format, so no extra checks
-D/MediaCodec(  836): flushMediametrics
-D/MediaCodec(  836): flushMediametrics
-D/MediaCodecList(  836): codecHandlesFormat: no format, so no extra checks
-D/MediaCodec(  836): flushMediametrics
-D/CCodecBufferChannel(  836): [c2.android.vorbis.decoder#306] MediaCodec discarded an unknown buffer
-D/CCodecBufferChannel(  836): [c2.android.vorbis.decoder#306] MediaCodec discarded an unknown buffer
-D/CCodecBufferChannel(  836): [c2.android.vorbis.decoder#306] MediaCodec discarded an unknown buffer
-D/MediaCodec(  836): flushMediametrics
-D/MediaCodecList( 1600): codecHandlesFormat: no format, so no extra checks
-D/MediaCodecList( 1600): codecHandlesFormat: no format, so no extra checks
-D/MediaCodec( 1600): flushMediametrics
-D/MediaCodec( 1600): flushMediametrics
-D/MediaCodec( 1600): flushMediametrics
-W/MediaCodec( 1600): no metrics handle found
-I/ExoPlayerImpl( 1720): Init 664dd8c [AndroidXMedia3/1.0.0-alpha03] [emu64xa, sdk_gphone64_x86_64, Google, 34]
-I/PlayCore( 4120): UID: [10192]  PID: [4120] IntegrityService : requestIntegrityToken(IntegrityTokenRequest{nonce=OWVkZTBlMjI0NDE0NDEzMzdkMGI0OTkzMTRlYWNiMTkyMzUxZTQ0YjBmNDJjOWU1ODUwYzEwMTQ0ZWIyZWE5ZA==, cloudProjectNumber=676451317595, network=null})
-I/PlayCore( 4120): UID: [10192]  PID: [4120] IntegrityService : Initiate binding to the service.
-I/PlayCore( 4120): UID: [10192]  PID: [4120] IntegrityService : Failed to bind to the service.
-I/PlayCore( 1509): UID: [10145]  PID: [1509] SplitInstallService : deferredInstall([tenoranimation_feature_split])
-I/PlayCore( 1509): UID: [10145]  PID: [1509] SplitInstallService : Initiate binding to the service.
-I/PlayCore( 1509): UID: [10145]  PID: [1509] SplitInstallService : Failed to bind to the service.
+D/MediaCodecList(  833): codecHandlesFormat: no format, so no extra checks
+D/MediaCodec(  833): flushMediametrics
+D/MediaCodec(  833): flushMediametrics
+D/MediaCodecList(  833): codecHandlesFormat: no format, so no extra checks
+D/MediaCodec(  833): flushMediametrics
+D/CCodecBufferChannel(  833): [c2.android.vorbis.decoder#386] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  833): [c2.android.vorbis.decoder#386] MediaCodec discarded an unknown buffer
+D/MediaCodec(  833): flushMediametrics
+D/MediaCodecList(  833): codecHandlesFormat: no format, so no extra checks
+D/MediaCodec(  833): flushMediametrics
+D/CCodecBufferChannel(  833): [c2.android.vorbis.decoder#623] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  833): [c2.android.vorbis.decoder#623] MediaCodec discarded an unknown buffer
+D/CCodecBufferChannel(  833): [c2.android.vorbis.decoder#623] MediaCodec discarded an unknown buffer
+D/MediaCodec(  833): flushMediametrics
+D/MediaCodecList( 1549): codecHandlesFormat: no format, so no extra checks
+D/MediaCodecList( 1549): codecHandlesFormat: no format, so no extra checks
+D/MediaCodec( 1549): flushMediametrics
+D/MediaCodec( 1549): flushMediametrics
+D/MediaCodec( 1549): flushMediametrics
+W/MediaCodec( 1549): no metrics handle found
+I/ExoPlayerImpl( 1667): Init ff6bcc7 [AndroidXMedia3/1.0.0-alpha03] [emu64xa, sdk_gphone64_x86_64, Google, 34]
+I/PlayCore( 4349): UID: [10192]  PID: [4349] IntegrityService : requestIntegrityToken(IntegrityTokenRequest{nonce=MDE1NTYzOWI4ZjVlMTZkOTM3NTBjNjZjMTM5MjEzZjBhYTdhNjdkYWFiZDFhOGMxNDNkOTU3NGM2MzQxNmNhYg==, cloudProjectNumber=676451317595, network=null})
+I/PlayCore( 4349): UID: [10192]  PID: [4349] IntegrityService : Initiate binding to the service.
+I/PlayCore( 4349): UID: [10192]  PID: [4349] IntegrityService : Failed to bind to the service.
+I/PlayCore( 1483): UID: [10143]  PID: [1483] SplitInstallService : deferredInstall([tenoranimation_feature_split])
+I/PlayCore( 1483): UID: [10143]  PID: [1483] SplitInstallService : Initiate binding to the service.
+I/PlayCore( 1483): UID: [10143]  PID: [1483] SplitInstallService : Failed to bind to the service.

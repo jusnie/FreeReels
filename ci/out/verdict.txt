@@ -1,2 +1,2 @@
-activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
 playing_hint=False
