@@ -18,15 +18,30 @@ PROXY=10.0.2.2:8080
 echo "=== start mitmproxy ==="
 export MITM_LOG="$PWD/$OUT/flows.txt"
 : > "$MITM_LOG"
-nohup mitmdump --set block_global=false --listen-host 0.0.0.0 --listen-port 8080 \
-  -s ci/mitm_log.py > "$OUT/mitmdump.log" 2>&1 &
-sleep 8
-tail -3 "$OUT/mitmdump.log"
-if [ -f "$HOME/.mitmproxy/mitmproxy-ca-cert.pem" ]; then
-  echo "ca: present"
-else
-  echo "ca: MISSING"; exit 1
-fi
+: > "$OUT/mitmdump.log"
+start_proxy() {
+  PYTHONUNBUFFERED=1 nohup mitmdump --set block_global=false --set connection_strategy=lazy \
+    --listen-host 0.0.0.0 --listen-port 8080 -s ci/mitm_log.py \
+    >> "$OUT/mitmdump.log" 2>&1 &
+  echo $! > "$OUT/mitm.pid"
+}
+PROXY_OK=0
+for attempt in 1 2 3; do
+  start_proxy
+  sleep 8
+  PID=$(cat "$OUT/mitm.pid")
+  alive=$(kill -0 "$PID" 2>/dev/null && echo yes || echo no)
+  code=$(curl -s -m 15 -x http://127.0.0.1:8080 http://example.com -o /dev/null -w '%{http_code}' || true)
+  echo "attempt $attempt pid=$PID alive=$alive proxy_http=$code" | tee -a "$OUT/proxy.txt"
+  if [ "$code" = "200" ]; then PROXY_OK=1; break; fi
+  kill "$PID" 2>/dev/null || true
+  sleep 3
+done
+echo "proxy_ok=$PROXY_OK" | tee -a "$OUT/proxy.txt"
+pgrep -af mitmdump | tee -a "$OUT/proxy.txt" || true
+tail -6 "$OUT/mitmdump.log"
+[ -f "$HOME/.mitmproxy/mitmproxy-ca-cert.pem" ] || { echo "ca: MISSING"; exit 1; }
+echo "ca: present"
 
 echo "=== trust CA (Android 14 keeps the store in the conscrypt apex) ==="
 HASH=$(openssl x509 -inform PEM -subject_hash_old -in "$HOME/.mitmproxy/mitmproxy-ca-cert.pem" | head -1)
