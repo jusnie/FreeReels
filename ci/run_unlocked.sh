@@ -15,15 +15,20 @@ tail -3 "$OUT/install.txt"
 
 echo "=== network ==="
 adb shell svc wifi enable || true
-for i in $(seq 1 12); do
-  if adb shell 'ping -c 1 -W 2 8.8.8.8' 2>&1 | grep -q '1 received'; then
-    echo "network: up after $((i*5))s" | tee -a "$OUT/network.txt"
-    break
-  fi
+adb shell svc data enable || true
+: > "$OUT/network.txt"
+adb shell ip route >> "$OUT/network.txt" 2>&1 || true
+adb shell ip addr >> "$OUT/network.txt" 2>&1 || true
+adb shell getprop | grep -iE 'dns|net.eth|wifi.interface' >> "$OUT/network.txt" 2>&1 || true
+HTTP_OK=0
+for i in $(seq 1 18); do
+  probe=$(adb shell 'toybox wget -q -O - http://connectivitycheck.gstatic.com/generate_204' 2>&1; echo "rc=$?")
+  echo "probe $i: $probe" >> "$OUT/network.txt"
+  case "$probe" in *rc=0*) HTTP_OK=1; break;; esac
   sleep 5
 done
-adb shell 'ping -c 2 -W 2 8.8.8.8' > "$OUT/network.txt" 2>&1 || true
-cat "$OUT/network.txt"
+echo "http_ok=$HTTP_OK" >> "$OUT/network.txt"
+tail -20 "$OUT/network.txt"
 
 adb shell settings put global window_animation_scale 0 || true
 adb shell settings put system screen_off_timeout 1800000 || true
@@ -32,7 +37,7 @@ echo "=== launch ==="
 adb shell am force-stop "$PKG" || true
 adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS 2>/dev/null || true
 adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 > "$OUT/launch.txt" 2>&1 || true
-sleep 22
+sleep 40
 adb shell dumpsys activity activities | grep -E 'topResumedActivity|mResumedActivity' | head -3 | tee "$OUT/activity-launch.txt"
 
 python3 - <<'PY'
