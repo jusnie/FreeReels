@@ -41,9 +41,11 @@ def labels(nodes):
 
 screenshot('01-launch')
 note('launched')
+diagnostics('launch')
 dismiss_dialogs(rounds=8)
 screenshot('02-after-dismiss')
 note('dialogs dismissed')
+diagnostics('after-dismiss')
 
 for attempt in range(3):
     nodes = dump(f'03-feed-{attempt}')
@@ -64,7 +66,7 @@ for attempt in range(3):
         print('[wm]', w, h)
         # the title / series-info block sits bottom-left above the progress bar
         tap(int(w * 0.25), h - 320, f'bottom-left info block ({attempt})')
-    time.sleep(6)
+    time.sleep(10)
     screenshot(f'04-after-entry-{attempt}')
     nodes = dump(f'05-sheet-{attempt}')
     note(f'sheet dump {attempt}: {" | ".join(labels(nodes))[:400]}')

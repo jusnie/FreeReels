@@ -143,6 +143,28 @@ def dismiss_dialogs(rounds=5):
         return
 
 
+def diagnostics(tag):
+    """Network + app-log snapshot, so a black screen can be explained."""
+    lines = []
+    for cmd in (['ping', '-c', '2', '-W', '3', '8.8.8.8'],
+                ['getprop', 'net.dns1'],
+                ['settings', 'get', 'global', 'airplane_mode_on'],
+                ['dumpsys', 'connectivity']):
+        _, out, err = adb('shell', *cmd, timeout=45)
+        first = (out or err or '').strip().splitlines()
+        lines.append(f'$ adb shell {" ".join(cmd)} -> {first[:2]}')
+    _, pid, _ = adb('shell', 'pidof', 'com.freereels.app')
+    lines.append(f'pid={pid}')
+    _, logcat, _ = adb('shell', 'logcat', '-d', '-v', 'brief', timeout=90)
+    keep = [l for l in logcat.splitlines()
+            if re.search(r'(freereels|dramawave|okhttp|SSL|Exception|FATAL|sign|'
+                         r'ability|login|feed|retrofit|Connect)', l, re.I)]
+    lines.extend(keep[-250:])
+    with open(f'{OUT}/diag-{tag}.txt', 'w') as f:
+        f.write('\n'.join(lines))
+    print(f'[diag] {tag}: {len(lines)} lines -> ci/out/diag-{tag}.txt')
+
+
 def player_evidence():
     """Collect the bits of device state that prove a video decoder is running."""
     ev = {}
