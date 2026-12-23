@@ -4,45 +4,45 @@ HideDisplayCutout:0:14#3
 OneHanded:0:14#4
 FullscreenMagnification:0:12#5
 Leaf:0:1#6
-WallpaperWindowToken{518b47b token=android.os.Binder@3c6c40a}#63
-8bbb26b com.android.systemui.wallpapers.ImageWallpaper#64
-com.android.systemui.wallpapers.ImageWallpaper#65
-Wallpaper BBQ wrapper#66
+WallpaperWindowToken{4131a82 token=android.os.Binder@54871cd}#62
+505f03e com.android.systemui.wallpapers.ImageWallpaper#63
+com.android.systemui.wallpapers.ImageWallpaper#64
+Wallpaper BBQ wrapper#65
 DefaultTaskDisplayArea#7
 Task=1#44
 Task=7#90
-4922311 ActivityRecordInputSink com.google.android.apps.nexuslauncher/.NexusLauncherActivity#100
-ActivityRecord{90e4c76 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity#91
-2e0cc04 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#92
-5c9831b com.google.android.googlequicksearchbox/android.app.ContextImpl#116
+6c18bc3 ActivityRecordInputSink com.google.android.apps.nexuslauncher/.NexusLauncherActivity#100
+ActivityRecord{4d01c40 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity#91
+3dce6a9 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#148
+2e8b974 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#149
 Task=2#45
 Task=3#46
 Dim layer#50
 Task=4#47
 Dim layer#51
 Task=8#102
-352001b ActivityRecordInputSink com.freereels.app/com.dramawave.app.MainActivity#138
-ActivityRecord{5d475b8 u0 com.freereels.app/com.dramawave.app.MainActivity#132
-8061cdf com.freereels.app/com.dramawave.app.MainActivity#133
-e48af2e PopupWindow:4ed002f#146
-264f143 ActivityRecordInputSink com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity#156
-ActivityRecord{34f53c0 u0 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity#148
-ce27c6d com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity#149
-com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity#150
+206d969 ActivityRecordInputSink com.freereels.app/com.dramawave.app.MainActivity#137
+ActivityRecord{35ebfee u0 com.freereels.app/com.dramawave.app.MainActivity#131
+8a59c56 com.freereels.app/com.dramawave.app.MainActivity#132
+7d861ae PopupWindow:bd1c0cb#145
+bbf92ff ActivityRecordInputSink com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity#154
+ActivityRecord{f9578cc u0 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity#147
+eb4c4b5 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity#150
+com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity#151
 ImeContainer#10
-WindowToken{b1b7b52 type=2011 android.os.Binder@2c593dd}#83
-Surface(name=1a29326 InputMethod)/@0x61b4d14 - animation-leash of insets_animation#160
-1a29326 InputMethod#84
+WindowToken{1bf10ea type=2011 android.os.Binder@67a20d5}#83
+Surface(name=e988980 InputMethod)/@0x1575f5f - animation-leash of insets_animation#161
+e988980 InputMethod#86
 Leaf:3:12#8
-WindowToken{c860866 type=2038 android.os.BinderProxy@4c0c89e}#48
-268bc9a ShellDropTarget#49
+WindowToken{cac78be type=2038 android.os.BinderProxy@d740781}#48
+6f45772 ShellDropTarget#49
 ImePlaceholder:13:14#9
 OneHanded:15:15#11
 FullscreenMagnification:15:15#12
 Leaf:15:15#13
-WindowToken{b570e8b type=2000 android.os.BinderProxy@b17d405}#69
-Surface(name=501bb68 StatusBar)/@0xef4085b - animation-leash of insets_animation#151
-501bb68 StatusBar#70
+WindowToken{ce8c13b type=2000 android.os.BinderProxy@ed8bb35}#69
+Surface(name=89c7058 StatusBar)/@0x8d268d0 - animation-leash of insets_animation#152
+89c7058 StatusBar#70
 StatusBar#80
 HideDisplayCutout:16:16#14
 OneHanded:16:16#15
@@ -51,8 +51,8 @@ Leaf:16:16#17
 OneHanded:17:17#18
 FullscreenMagnification:17:17#19
 Leaf:17:17#20
-WindowToken{594d438 type=2040 android.os.BinderProxy@e7e14aa}#67
-4579c11 NotificationShade#68
+WindowToken{c2091be type=2040 android.os.BinderProxy@5edb527}#67
+d3a221f NotificationShade#68
 HideDisplayCutout:18:23#21
 OneHanded:18:23#22
 FullscreenMagnification:18:23#23
@@ -78,7 +78,7 @@ Accessibility Overlays#43
 Display Overlays#42
 [Gesture Monitor] swipe-up#73
 Input Consumer recents_animation_input_consumer#89
-WindowToken{a07ef98 type=2024 android.os.BinderProxy@e3c5afe}#54
-7f183f1 ScreenDecorOverlay#55
-WindowToken{fd3af74 type=2024 android.os.BinderProxy@fdf5b47}#56
-8a2d512 ScreenDecorOverlayBottom#57
+WindowToken{3c06663 type=2024 android.os.BinderProxy@ce7ec92}#54
+baff260 ScreenDecorOverlay#55
+WindowToken{aeeac8d type=2024 android.os.BinderProxy@cec2924}#56
+2409e42 ScreenDecorOverlayBottom#57

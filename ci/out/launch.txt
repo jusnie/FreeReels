@@ -12,4 +12,4 @@ args: [-p, com.freereels.app, -c, android.intent.category.LAUNCHER, 1]
 data="com.freereels.app"
 data="android.intent.category.LAUNCHER"
 Events injected: 1
-## Network stats: elapsed time=54ms (0ms mobile, 0ms wifi, 54ms not connected)
+## Network stats: elapsed time=88ms (0ms mobile, 0ms wifi, 88ms not connected)

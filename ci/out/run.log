@@ -463,3 +463,109 @@ drwxr-xr-x 4 runner runner   4096 Dec 23 15:16 ..
 -rw-r--r-- 1 runner runner  23296 Dec 23 15:17 run.log
 -rw-r--r-- 1 runner runner   4908 Dec 23 15:17 steps.txt
 -rw-r--r-- 1 runner runner    100 Dec 23 15:17 verdict.txt
+=== run Wed Dec 23 15:20:23 UTC 2026 ===
+=== install ===
+install_rc=0
+Performing Streamed Install
+Success
+install_rc=0
+=== network ===
+default via 10.0.2.2 dev eth0 
+10.0.0.0/8 dev eth0 proto kernel scope link src 10.0.2.15 
+10.0.2.0/24 dev wlan0 proto kernel scope link src 10.0.2.16 
+probe 1: HTTP/1.0 204 No Content
+Content-Length: 0
+Cross-Origin-Resource-Policy: cross-origin
+Date: Wed, 23 Dec 2026 15:20:50 GMT
+
+rc=0
+http_ok=1
+=== launch ===
+    topResumedActivity=ActivityRecord{f9578cc u0 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity t8}
+[shot] 01-launch rc=0 bytes=4064 
+--- launched | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[diag] launch: 255 lines -> ci/out/diag-launch.txt
+[dump] dismiss-0: 6 nodes; labels=[]
+[shot] 02-after-dismiss rc=0 bytes=4064 
+--- dialogs dismissed | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[diag] after-dismiss: 255 lines -> ci/out/diag-after-dismiss.txt
+[dump] 03-feed-0: 6 nodes; labels=[]
+--- feed dump 0:  | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[wm] 320 640
+[tap] bottom-left info block (0) (80,320)
+[shot] 04-after-entry-0 rc=0 bytes=4005 
+[dump] 05-sheet-0: 6 nodes; labels=[]
+--- sheet dump 0:  | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[dump] 03-feed-1: 6 nodes; labels=[]
+--- feed dump 1:  | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[wm] 320 640
+[tap] bottom-left info block (1) (80,320)
+[shot] 04-after-entry-1 rc=0 bytes=3971 
+[dump] 05-sheet-1: 6 nodes; labels=[]
+--- sheet dump 1:  | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[dump] 03-feed-2: 6 nodes; labels=[]
+--- feed dump 2:  | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[wm] 320 640
+[tap] bottom-left info block (2) (80,320)
+[shot] 04-after-entry-2 rc=0 bytes=3971 
+[dump] 05-sheet-2: 6 nodes; labels=[]
+--- sheet dump 2:  | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[tap] sheet fallback tap (540,1400)
+--- sheet fallback tap | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[shot] 06-after-episode-tap rc=0 bytes=3971 
+[dump] 07-after-episode-tap: 6 nodes; labels=[]
+--- after tap:  | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[player] playing_hint=False surfaces=84
+[shot] 08-player rc=0 bytes=3961 
+--- player evidence captured | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+playing_hint=False
+
+=== artifacts ===
+total 484
+drwxr-xr-x 2 runner runner   4096 Dec 23 15:23 .
+drwxr-xr-x 4 runner runner   4096 Dec 23 15:21 ..
+-rw-r--r-- 1 runner runner   4064 Dec 23 15:21 01-launch.png
+-rw-r--r-- 1 runner runner   4064 Dec 23 15:21 02-after-dismiss.png
+-rw-r--r-- 1 runner runner      0 Dec 23 15:21 03-feed-0.txt
+-rw-r--r-- 1 runner runner   2129 Dec 23 15:21 03-feed-0.xml
+-rw-r--r-- 1 runner runner      0 Dec 23 15:22 03-feed-1.txt
+-rw-r--r-- 1 runner runner   2129 Dec 23 15:22 03-feed-1.xml
+-rw-r--r-- 1 runner runner      0 Dec 23 15:22 03-feed-2.txt
+-rw-r--r-- 1 runner runner   2129 Dec 23 15:22 03-feed-2.xml
+-rw-r--r-- 1 runner runner   1138 Dec 23 15:18 03-feed.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 15:18 03-feed.xml
+-rw-r--r-- 1 runner runner   4005 Dec 23 15:21 04-after-entry-0.png
+-rw-r--r-- 1 runner runner   3971 Dec 23 15:22 04-after-entry-1.png
+-rw-r--r-- 1 runner runner   3971 Dec 23 15:22 04-after-entry-2.png
+-rw-r--r-- 1 runner runner 206856 Dec 23 15:18 04-episode-sheet.png
+-rw-r--r-- 1 runner runner   1138 Dec 23 15:18 05-episode-sheet.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 15:18 05-episode-sheet.xml
+-rw-r--r-- 1 runner runner      0 Dec 23 15:22 05-sheet-0.txt
+-rw-r--r-- 1 runner runner   2129 Dec 23 15:22 05-sheet-0.xml
+-rw-r--r-- 1 runner runner      0 Dec 23 15:22 05-sheet-1.txt
+-rw-r--r-- 1 runner runner   2129 Dec 23 15:22 05-sheet-1.xml
+-rw-r--r-- 1 runner runner      0 Dec 23 15:22 05-sheet-2.txt
+-rw-r--r-- 1 runner runner   2129 Dec 23 15:22 05-sheet-2.xml
+-rw-r--r-- 1 runner runner   3971 Dec 23 15:22 06-after-episode-tap.png
+-rw-r--r-- 1 runner runner      0 Dec 23 15:23 07-after-episode-tap.txt
+-rw-r--r-- 1 runner runner   2129 Dec 23 15:23 07-after-episode-tap.xml
+-rw-r--r-- 1 runner runner   3961 Dec 23 15:23 08-player.png
+-rw-r--r-- 1 runner runner    125 Dec 23 15:21 activity-launch.txt
+-rw-r--r-- 1 runner runner  37209 Dec 23 15:21 diag-after-dismiss.txt
+-rw-r--r-- 1 runner runner  36547 Dec 23 15:21 diag-launch.txt
+-rw-r--r-- 1 runner runner      0 Dec 23 15:21 dismiss-0.txt
+-rw-r--r-- 1 runner runner   2129 Dec 23 15:21 dismiss-0.xml
+-rw-r--r-- 1 runner runner    446 Dec 23 15:18 dismiss-1.txt
+-rw-r--r-- 1 runner runner   4061 Dec 23 15:18 dismiss-1.xml
+-rw-r--r-- 1 runner runner   1138 Dec 23 15:18 dismiss-2.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 15:18 dismiss-2.xml
+-rw-r--r-- 1 runner runner   6703 Dec 23 15:23 evidence-logcat_player.txt
+-rw-r--r-- 1 runner runner   7538 Dec 23 15:23 evidence-media_session.txt
+-rw-r--r-- 1 runner runner   3078 Dec 23 15:23 evidence-surface_list.txt
+-rw-r--r-- 1 runner runner     49 Dec 23 15:20 install.txt
+-rw-r--r-- 1 runner runner    452 Dec 23 15:20 launch.txt
+-rw-r--r-- 1 runner runner    302 Dec 23 15:20 network.txt
+-rw-r--r-- 1 runner runner  28976 Dec 23 15:23 run.log
+-rw-r--r-- 1 runner runner   5991 Dec 23 15:23 steps.txt
+-rw-r--r-- 1 runner runner    100 Dec 23 15:23 verdict.txt
