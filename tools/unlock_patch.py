@@ -42,7 +42,7 @@ PATCHES = [
      'PlayUnlockLayer.b0: neutralise orphaned move-result in dead code'),
     ('classes9.dex', 6946748, 192, '34420300', '28030000',
      'episode list padlock -> GONE (goto 195)'),
-    ('classes11.dex', 8026616, 0, '20c0f921', '62009b7d',
+    ('classes11.dex', 8026616, 0, '20c0f921', '6200997d',
      'EmulatorNoticeDialog.B0 (security/emulator check) -> Boolean.FALSE (not blocked)'),
     ('classes11.dex', 8026616, 2, '38001100', '11000000',
      'EmulatorNoticeDialog.B0 -> return-object (chained with the sget-object above)'),

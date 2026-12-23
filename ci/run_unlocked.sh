@@ -34,15 +34,15 @@ echo "api_probe: $API_PROBE" >> "$OUT/network.txt"
 adb shell wm size >> "$OUT/network.txt" 2>&1
 tail -12 "$OUT/network.txt"
 
-adb shell wm size 1080x1920 || true
-adb shell wm density 440 || true
 adb shell settings put global window_animation_scale 0 || true
 adb shell settings put system screen_off_timeout 1800000 || true
 
 echo "=== launch ==="
 adb shell am force-stop "$PKG" || true
 adb shell pm grant "$PKG" android.permission.POST_NOTIFICATIONS 2>/dev/null || true
-adb shell monkey -p "$PKG" -c android.intent.category.LAUNCHER 1 > "$OUT/launch.txt" 2>&1 || true
+adb shell logcat -b crash -c || true
+adb shell am start -W -n "$PKG/com.dramawave.app.MainActivity" > "$OUT/launch.txt" 2>&1 || true
+adb shell logcat -d -b crash > "$OUT/crash.txt" 2>&1 || true
 sleep 40
 adb shell dumpsys activity activities | grep -E 'topResumedActivity|mResumedActivity' | head -3 | tee "$OUT/activity-launch.txt"
 

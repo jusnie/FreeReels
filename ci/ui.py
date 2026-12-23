@@ -166,6 +166,8 @@ def diagnostics(tag):
                 ['dumpsys', 'gfxinfo', 'com.freereels.app']):
         _, out, err = adb('shell', *cmd, timeout=90)
         lines.append(f'$ adb shell {" ".join(cmd)}\n{(out or err)[:4000]}')
+    _, crash, _ = adb('shell', 'logcat', '-d', '-b', 'crash', '-v', 'brief', timeout=60)
+    lines.append(f'$ adb shell logcat -b crash\n{crash[-4000:]}')
     _, logcat, _ = adb('shell', 'logcat', '-d', '-v', 'brief', timeout=90)
     keep = [l for l in logcat.splitlines()
             if re.search(r'(freereels|dramawave|okhttp|SSL|Exception|FATAL|sign|'
@@ -192,6 +194,8 @@ def player_evidence():
                 ['dumpsys', 'gfxinfo', 'com.freereels.app']):
         _, out, err = adb('shell', *cmd, timeout=90)
         lines.append(f'$ adb shell {" ".join(cmd)}\n{(out or err)[:4000]}')
+    _, crash, _ = adb('shell', 'logcat', '-d', '-b', 'crash', '-v', 'brief', timeout=60)
+    lines.append(f'$ adb shell logcat -b crash\n{crash[-4000:]}')
     _, logcat, _ = adb('shell', 'logcat', '-d', '-v', 'brief', timeout=90)
     keep = [l for l in logcat.splitlines()
             if re.search(r'(ThumbPlayer|TXVodPlayer|ExoPlayer|MediaCodec|dramawave\.player|VideoEvent|PlayCore)', l, re.I)]
