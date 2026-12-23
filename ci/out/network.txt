@@ -4,9 +4,12 @@ default via 10.0.2.2 dev eth0
 probe 1: HTTP/1.0 204 No Content
 Content-Length: 0
 Cross-Origin-Resource-Policy: cross-origin
-Date: Wed, 23 Dec 2026 15:38:29 GMT
+Date: Wed, 23 Dec 2026 15:44:48 GMT
 
 rc=0
 http_ok=1
-api_probe: 
+api_tcp: tcp_rc=0
+api_dns: /system/bin/sh: getent: inaccessible or not found
+toybox: Unknown command nslookup (see "toybox --help")
+api_probe: tcp_rc=0
 Physical size: 320x640
