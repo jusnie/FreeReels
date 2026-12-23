@@ -1,0 +1,255 @@
+$ adb shell ping -c 2 -W 3 8.8.8.8 -> ['PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.', '']
+$ adb shell getprop net.dns1 -> []
+$ adb shell settings get global airplane_mode_on -> ['0']
+$ adb shell dumpsys connectivity -> ['NetworkProviders for:', '  1: VcnNetworkProvider']
+pid=4079 4524
+W/PhenotypeFlagCommitter( 1393): java.util.concurrent.ExecutionException: aard: 29501: Stale snapshot for com.google.android.gms(change count changed - expected 2  but was 1)
+W/PhenotypeCommitHelper( 1393): java.util.concurrent.ExecutionException: aard: 29501: Stale snapshot for com.google.android.gms(change count changed - expected 2  but was 1)
+W/AsyncOperation( 1393): OperationException[Status{statusCode=Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 3  but was 2), resolution=null}]
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+E/GmsConnectionFactory( 1393): UID for network attribution might be misset for tag 805307399 [CONTEXT service_id=39 ]
+E/GmsConnectionFactory( 1393): dhwp: FULL
+E/GmsConnectionFactory( 1393): 	at d.N(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+E/GmsConnectionFactory( 1393): 	at aobf.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+E/GmsConnectionFactory( 1393): 	at aqzt.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+E/GmsConnectionFactory( 1393): 	at aqzk.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+E/GmsConnectionFactory( 1393): 	at aqzp.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+E/GmsConnectionFactory( 1393): 	at aqzk.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
+E/GmsConnectionFactory( 1393): 	at aqzk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+E/GmsConnectionFactory( 1393): 	at aqzk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+E/GmsConnectionFactory( 1393): 	at apiy.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):51)
+E/GmsConnectionFactory( 1393): 	at apit.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+E/GmsConnectionFactory( 1393): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+E/GmsConnectionFactory( 1393): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+E/GmsConnectionFactory( 1393): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+E/GmsConnectionFactory( 1393): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+E/GmsConnectionFactory( 1393): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+E/GmsConnectionFactory( 1393): 	at java.lang.Thread.run(Thread.java:1012)
+I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+W/Conscrypt( 1393): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/Conscrypt( 1393): Could not set socket write timeout: java.net.SocketException: Socket closed
+I/ExplicitHealthCheckController(  515): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+E/AppOps  (  515): java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+E/AppOps  (  515): java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+E/AppOps  (  515): java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+E/AppOps  (  515): java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+I/ExplicitHealthCheckController(  515): Not binding to service, service already connecting
+I/ExplicitHealthCheckController(  515): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+W/AsyncOperation( 1393): OperationException[Status{statusCode=Stale snapshot for com.google.android.libraries.user.profile.photopicker#com.google.android.apps.youtube.music(change count changed - expected 2  but was 1), resolution=null}]
+W/AsyncOperation( 1393): OperationException[Status{statusCode=Stale snapshot for com.google.android.dialershared.directboot#com.google.android.dialer(change count changed - expected 4  but was 3), resolution=null}]
+D/ConnectivityService(  515): requestNetwork for uid/pid:1000/515 asUid: 10129 activeRequest: null callbackRequest: 119 [NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+D/ConnectivityService(  515): NetReassign [120 : null → 100] [c 0] [a 1] [i 1]
+W/thread_watchdog( 4079): type=1400 audit(0.0:64): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/ModuleSetMgr( 1433): Download of container feature cameraconnectivity_impl is disabled.
+I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/RegistrationProxy(  515): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+I/RkpdRegistrationBinder( 3745): Key successfully assigned to client
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 1000ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 11000ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 21000ms for connection
+I/Zygote  (  334): Process 4940 exited due to signal 9 (Killed)
+W/Role    (  831): Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+I/Process ( 1433): Sending signal. PID: 1433 SIG: 9
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Zygote  (  334): Process 1433 exited due to signal 9 (Killed)
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.gass.chimera.SchedulePeriodicTasksService in 30732ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 40732ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.WakeUpService in 50732ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.measurement.service.MeasurementBrokerService in 70732ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.ads.identifier.service.AdvertisingIdService in 80732ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 90732ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 100732ms for connection
+W/GmsClient( 1781): android.os.DeadObjectException
+W/GmsClient( 1781): mServiceBroker is null, client disconnected
+E/Search.IcingConnection( 1781): Could not connect to Icing. Error code 8.
+I/Process ( 1393): Sending signal. PID: 1393 SIG: 9
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 130607ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 150607ms for start-requested
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 190607ms for start-requested
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 210607ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 230606ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 270606ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 290606ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 320606ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 330606ms for connection
+W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 350606ms for connection
+E/A       ( 1781): com.google.android.libraries.phenotype.client.a.h: 20: 20: The connection to Google Play services was lost due to service disconnection.
+E/A       ( 1781): Caused by: com.google.android.gms.common.api.n: 20: The connection to Google Play services was lost due to service disconnection.
+I/Zygote  (  334): Process 1393 exited due to signal 9 (Killed)
+D/PackageManager(  515): Disconnected from instant app resolver
+D/ConnectivityService(  515): releasing NetworkRequest [ REQUEST id=106, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10131 RequestorUid: 10131 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ] (release request)
+E/ClientLoggingReceiver( 1781): com.google.android.gms.common.api.n: 20: The connection to Google Play services was lost due to service disconnection.
+I/ServiceWatcher(  515): [network] disconnected from 10131/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
+I/ServiceWatcher(  515): [RealLocationTimeZoneProviderProxy] disconnected from 10131/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
+I/ServiceWatcher(  515): [HardwareActivityRecognitionProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
+I/ServiceWatcher(  515): [GeocoderProxy] disconnected from 10131/com.google.android.gms/.location.geocode.GeocodeService@2
+I/ServiceWatcher(  515): [fused] disconnected from 10131/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
+I/ServiceWatcher(  515): [GeofenceProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService@1
+E/A       ( 1781): Failed to commit flags to Phenotype. The connection to Google Play services was lost (8)
+D/nativeloader( 5075): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+I/ProviderInstaller( 5075): Installed default security provider GmsCore_OpenSSL
+D/PackageManager(  515): Connected to instant app resolver
+W/.gms.persistent( 5075): Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (max-target-p, reflection, denied)
+D/ConnectivityService(  515): NetReassign [no changes] [c 0] [a 0] [i 1]
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/ServiceWatcher(  515): [fused] connected to {com.google.android.gms/com.google.android.location.fused.FusedLocationService}
+D/nativeloader( 5136): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+I/ProviderInstaller( 5136): Installed default security provider GmsCore_OpenSSL
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+I/ServiceWatcher(  515): [GeofenceProxy] connected to {com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService}
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/ServiceWatcher(  515): [GeocoderProxy] connected to {com.google.android.gms/com.google.android.gms.location.geocode.GeocodeService}
+I/ServiceWatcher(  515): [HardwareActivityRecognitionProxy] connected to {com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService}
+I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+D/nativeloader( 5191): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
+I/ServiceWatcher(  515): [RealLocationTimeZoneProviderProxy] connected to {com.google.android.gms/com.google.android.gms.geotimezone.GeoTimeZoneService}
+I/ServiceWatcher(  515): [network] connected to {com.google.android.gms/com.google.android.location.network.NetworkLocationService}
+W/WifiService(  515): Permission violation - getConfiguredNetworks not allowed for uid=10118, packageName=com.google.android.settings.intelligence, reason=java.lang.SecurityException: UID 10118 has no location permission
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/ConfigFileUtils( 5136): Failed to read asset ChimeraModuleSetList.pb: java.io.FileNotFoundException: ChimeraModuleSetList.pb
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+W/thread_watchdog( 4079): type=1400 audit(0.0:67): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.trustlet_onbody(change count changed - expected 1  but was 0), resolution=null}]
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+W/GmsPipelineLogger( 5075): java.lang.NullPointerException
+D/BoundBrokerSvc( 5136): onBind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+D/BoundBrokerSvc( 5136): Loading bound service for intent: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+I/RegistrationProxy(  515): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+I/RkpdRegistrationBinder( 3745): Key successfully assigned to client
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
+W/gle.android.gms( 5136): Long monitor contention with owner GoogleApiHandler (5178) at boolean abnp.d(abno, android.content.ServiceConnection, java.lang.String, java.util.concurrent.Executor)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):15) waiters=0 in void abnq.onServiceConnected(android.content.ComponentName, android.os.IBinder) for 147ms
+W/GoogleHttpServiceClient( 5075): Timeout on service connection
+D/BluetoothAdapter( 5075): registerBluetoothConnectionCallback()
+W/thread_watchdog( 4079): type=1400 audit(0.0:71): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/NearbyShared( 5075): BTConnStateMgr: BluetoothConnectionCallback registered.
+W/app_process( 5354): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+W/app_process( 5354): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+D/UiAutomationConnection( 5354): Created on user UserHandle{0}
+W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+D/NetworkStatsObservers(  515): Unregistering RequestInfo from pid/uid:515/1000(android) for DataUsageRequest [ requestId=9, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3448870 ] accessLevel:3
+D/NetworkStatsObservers(  515): Registering observer for RequestInfo from pid/uid:515/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3446356 ] accessLevel:3
+W/ActivityManager(  515): Unbind failed: could not find connection for android.os.BinderProxy@221560c
+W/GmsClient( 5075): unable to connect to service: com.google.android.gms.home.service.START on com.google.android.gms
+E/ChimeraUPLUtils( 5136): Failed to invoke updateComplete: android.os.DeadObjectException
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
+W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
+E/ChimeraUPLUtils( 5136): Failed to invoke updateComplete: android.os.DeadObjectException
+E/ChimeraUPLUtils( 5136): Failed to invoke updateComplete: android.os.DeadObjectException
+E/NetworkScheduler.ATC( 5075): Called cancelTask for already completed task com.google.android.gms/.measurement.PackageMeasurementTaskService{u=0 tag="Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG" trigger=window{start=0s,end=2s,earliest=-22s,latest=-20s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=-22s last_run=-1s exec_window_multiplier=1.0000 jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} :1 [CONTEXT service_id=218 ]
+I/GCoreUlr( 5075): Unbound from all signal providers.
+I/GCoreUlr( 5075): Unbound from all signal providers.
+I/GCoreUlr( 5075): Unbound from all signal providers.
+W/DG      ( 3311): [flow devicekey] DroidGuardRunner.newVmProcessForFastSignalCollection(): Fast program not found [CONTEXT service_id=25 ]
+I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+I/gle.android.gms( 5136): Waiting for a blocking GC ClassLinker
+I/gle.android.gms( 5136): WaitForGcToComplete blocked ClassLinker on Background for 67.853ms
+W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+I/NgaEntryPointEventSendr( 1706): setupConnection
+I/RegistrationProxy(  515): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+I/NgaEntryPointEventSendr( 1706): State changed: Disconnected => Connecting
+I/NgaEntryPointEventSendr( 1706): onServiceConnected
+I/NgaEntryPointEventSendr( 1706): State changed: Connecting => Ready
+I/RkpdRegistrationBinder( 3745): Key successfully assigned to client
+I/NgaEntryPointEventSendr( 1706): State changed: Ready => Disconnected (onOpaDisconnected)
+E/NetworkScheduler.ATC( 5075): Called cancelTask for already completed task com.google.android.gms/.measurement.PackageMeasurementTaskService{u=0 tag="Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG" trigger=window{start=0s,end=2s,earliest=-23s,latest=-21s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=-23s last_run=-2s exec_window_multiplier=1.0000 jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} :1 [CONTEXT service_id=218 ]
+E/NetworkScheduler.ATC( 5075): Called cancelTask for already completed task com.google.android.gms/.measurement.PackageMeasurementTaskService{u=0 tag="Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG" trigger=window{start=0s,end=2s,earliest=-23s,latest=-21s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=-23s last_run=-2s exec_window_multiplier=1.0000 jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} :1 [CONTEXT service_id=218 ]
+W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
+D/ConnectivityService(  515): requestNetwork for uid/pid:10131/5075 activeRequest: null callbackRequest: 122 [NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10131 RequestorUid: 10131 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+D/ConnectivityService(  515): NetReassign [123 : null → 100] [c 0] [a 0] [i 0]
+D/ConnectivityService(  515): NetReassign [no changes] [c 0] [a 0] [i 1]
+W/thread_watchdog( 4079): type=1400 audit(0.0:77): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/init    (    0): Sending signal 9 to service 'idmap2d' (pid 4921) process group...
+I/init    (    0): Service 'idmap2d' (pid 4921) received signal 9
+W/GLSUser ( 5075): [AppCertManager] Exception while requesting key: 
+W/GLSUser ( 5075): java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+W/GLSUser ( 5075): Caused by: avvw: Parse Proto Exception.
+W/Conscrypt( 5075): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/Conscrypt( 5075): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/thread_watchdog( 4079): type=1400 audit(0.0:78): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+E/bwel    ( 5075): java.util.concurrent.TimeoutException: Timed out waiting for Task
+W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.tron.metrics(change count changed - expected 1  but was 0), resolution=null}]
+W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.tron.metrics(change count changed - expected 1  but was 0), resolution=null}]
+E/RecoverySnapshotStorage(  515): java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10131.xml: open failed: ENOENT (No such file or directory)
+E/RecoverySnapshotStorage(  515): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+W/RecoverableKeyStoreGms( 5136): [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+W/RecoverableKeyStoreGms( 5136): android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+W/RecoverableKeyStoreGms( 5136): 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+W/RecoverableKeyStoreGms( 5136): Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+W/RecoverableKeyStoreGms( 5136): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+W/RecoverableKeyStoreGms( 5136): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/RecoverableKeyStoreGms( 5136): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/RecoverableKeyStoreGms( 5136): 	at android.os.Parcel.readException(Parcel.java:2966)
+W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.auth.easyunlock(change count changed - expected 1  but was 0), resolution=null}]
+E/dlpn    ( 5075): RuntimeException while executing runnable dlqc{qze@da4345} with executor MoreExecutors.directExecutor()
+E/dlpn    ( 5075): java.lang.NullPointerException: Attempt to get length of null array
+W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+W/gle.android.gms( 5136): Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (max-target-p, reflection, denied)
+W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 1  but was 0), resolution=null}]
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+I/RegistrationProxy(  515): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+I/RkpdRegistrationBinder( 3745): Key successfully assigned to client
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/ExplicitHealthCheckController(  515): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
+W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.maps#com.google.android.gms(change count changed - expected 1  but was 0), resolution=null}]
+W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
+I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+W/PeoplePU( 5136): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+W/PeoplePU( 5136): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5136): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5136): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5136): 	at android.os.Parcel.readException(Parcel.java:2966)
+W/PeoplePU( 5136): android.content.pm.PackageManager$NameNotFoundException: ComponentInfo{com.google.android.gms/com.google.android.gms.people.sync.focus.ContactsSyncAdapterService}
+I/MagicTether( 5075): [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+W/thread_watchdog( 4079): type=1400 audit(0.0:81): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/MagicTether( 5075): [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+I/PeopleInitIntentOp( 5136): Not initializing debuggability [CONTEXT service_id=5 ]
+I/SemanticLocation( 5075): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+I/SemanticLocation( 5075): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+I/GCoreUlr( 5075): Unbound from all signal providers.
+I/GCoreUlr( 5075): Unbound from all signal providers.
+I/SemanticLocation( 5075): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+I/SemanticLocation( 5075): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
