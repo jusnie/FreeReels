@@ -1,0 +1,60 @@
+name: probe-auth
+
+# One-off diagnostic: capture the app's real API traffic through mitmproxy to
+# find out why every content request is answered with
+# "Authentication failed or unauthorized".
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/3e8dcb59-freereels]
+    paths:
+      - ci/run_mitm.sh
+      - ci/mitm_log.py
+      - .github/workflows/probe-auth.yml
+
+concurrency:
+  group: probe-auth-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+
+jobs:
+  mitm:
+    name: Capture app API traffic
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install mitmproxy
+        run: |
+          python3 -m pip install --quiet --break-system-packages mitmproxy
+          mitmdump --version | head -2
+
+      - name: Enable KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          ls -l /dev/kvm
+
+      - name: Boot emulator with writable system and capture traffic
+        uses: ReactiveCircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          emulator-boot-timeout: 900
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -writable-system -dns-server 8.8.8.8,1.1.1.1
+          disable-animations: true
+          script: bash ci/run_mitm.sh
+
+      - name: Commit capture
+        if: always()
+        run: |
+          git config user.name "ci-evidence"
+          git config user.email "ci-evidence@users.noreply.github.com"
+          git add -f ci/out/mitm
+          git commit -m "ci: mitm capture for run ${{ github.run_id }} [skip ci]" || echo "nothing to commit"
+          git push origin HEAD:${GITHUB_REF_NAME}
