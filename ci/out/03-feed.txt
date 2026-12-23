@@ -1,0 +1,12 @@
+(31, 24, 305, 98) click=1 cls=ViewGroup text='' desc='' id=
+(31, 43, 305, 60) click=1 cls=TextView text='Wed, Dec 23' desc='Wed, Dec 23' id=com.google.android.apps.nexuslauncher:id/date
+(0, 24, 320, 616) click=0 cls=View text='' desc='Home' id=
+(18, 453, 70, 512) click=1 cls=TextView text='Phone' desc='Phone' id=
+(76, 453, 128, 512) click=1 cls=TextView text='Messages' desc='Messages' id=
+(134, 453, 186, 512) click=1 cls=TextView text='FreeReels' desc='Predicted app: FreeReels' id=
+(192, 453, 244, 512) click=1 cls=TextView text='Chrome' desc='Chrome' id=
+(250, 453, 302, 512) click=1 cls=TextView text='Camera' desc='Camera' id=
+(18, 535, 302, 598) click=1 cls=FrameLayout text='' desc='Search' id=com.google.android.apps.nexuslauncher:id/search_container_hotseat
+(22, 542, 70, 590) click=1 cls=ImageView text='' desc='Google app' id=com.google.android.apps.nexuslauncher:id/g_icon
+(202, 535, 250, 598) click=1 cls=ImageView text='' desc='Voice search' id=com.google.android.apps.nexuslauncher:id/mic_icon
+(250, 535, 298, 598) click=1 cls=ImageButton text='' desc='Google Lens' id=com.google.android.apps.nexuslauncher:id/lens_icon

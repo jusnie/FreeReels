@@ -1,0 +1,2 @@
+activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+playing_hint=False

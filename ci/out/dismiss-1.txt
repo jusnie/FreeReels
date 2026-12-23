@@ -1,0 +1,3 @@
+(0, 419, 320, 452) click=0 cls=TextView text='Notice' desc='' id=com.freereels.app:id/common_dialog_title
+(0, 462, 320, 559) click=1 cls=TextView text='Dear user, for your account security and better experience, please use a real device to log in. Thank you for your understanding' desc='' id=com.freereels.app:id/common_dialog_content
+(17, 586, 303, 630) click=1 cls=TextView text='OK' desc='' id=com.freereels.app:id/common_dialog_btn_positive

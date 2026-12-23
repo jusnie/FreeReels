@@ -1,0 +1,64 @@
+=== run  Wed Dec 23 14:48:36 UTC 2026 ===
+=== install ===
+install_rc=0
+Performing Streamed Install
+Success
+install_rc=0
+=== launch ===
+    topResumedActivity=ActivityRecord{a2f7e05 u0 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity t8}
+[shot] 01-launch rc=0 bytes=15320 
+--- launched | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+[dump] dismiss-0: 11 nodes; labels=['Notice', 'Dear user, for your account security and better experience, please use a real device to log in. Thank you for your understanding', 'OK']
+[tap] dismiss round 0 [com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity] (160,608)
+[dump] dismiss-1: 11 nodes; labels=['Notice', 'Dear user, for your account security and better experience, please use a real device to log in. Thank you for your understanding', 'OK']
+[tap] dismiss round 1 [com.freereels.app/com.dramawave.app.MainActivity] (160,608)
+[dump] dismiss-2: 31 nodes; labels=['Wed, Dec 23', 'Home', 'Phone', 'Messages', 'FreeReels', 'Chrome', 'Camera', 'Search', 'Google app', 'Voice search', 'Google Lens']
+[shot] 02-after-dismiss rc=0 bytes=206856 
+--- dialogs dismissed | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+[dump] 03-feed: 31 nodes; labels=['Wed, Dec 23', 'Home', 'Phone', 'Messages', 'FreeReels', 'Chrome', 'Camera', 'Search', 'Google app', 'Voice search', 'Google Lens']
+[wm] 320 640
+[tap] bottom-left title area (80,380)
+[shot] 04-episode-sheet rc=0 bytes=206856 
+--- after episode entry tap | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+[dump] 05-episode-sheet: 31 nodes; labels=['Wed, Dec 23', 'Home', 'Phone', 'Messages', 'FreeReels', 'Chrome', 'Camera', 'Search', 'Google app', 'Voice search', 'Google Lens']
+[tap] sheet fallback tap (540,1400)
+--- sheet fallback tap | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+[shot] 06-after-episode-tap rc=0 bytes=206843 
+[dump] 07-after-episode-tap: 31 nodes; labels=['Wed, Dec 23', 'Home', 'Phone', 'Messages', 'FreeReels', 'Chrome', 'Camera', 'Search', 'Google app', 'Voice search', 'Google Lens']
+--- after episode tap, waiting for player | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+[player] playing_hint=False surfaces=73
+[shot] 08-player rc=0 bytes=206843 
+--- player evidence captured | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+playing_hint=False
+
+=== artifacts ===
+total 964
+drwxr-xr-x 2 runner runner   4096 Dec 23 14:50 .
+drwxr-xr-x 4 runner runner   4096 Dec 23 14:49 ..
+-rw-r--r-- 1 runner runner  15320 Dec 23 14:49 01-launch.png
+-rw-r--r-- 1 runner runner 206856 Dec 23 14:49 02-after-dismiss.png
+-rw-r--r-- 1 runner runner   1138 Dec 23 14:49 03-feed.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 14:49 03-feed.xml
+-rw-r--r-- 1 runner runner 206856 Dec 23 14:49 04-episode-sheet.png
+-rw-r--r-- 1 runner runner   1138 Dec 23 14:49 05-episode-sheet.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 14:49 05-episode-sheet.xml
+-rw-r--r-- 1 runner runner 206843 Dec 23 14:50 06-after-episode-tap.png
+-rw-r--r-- 1 runner runner   1138 Dec 23 14:50 07-after-episode-tap.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 14:50 07-after-episode-tap.xml
+-rw-r--r-- 1 runner runner 206843 Dec 23 14:50 08-player.png
+-rw-r--r-- 1 runner runner    125 Dec 23 14:49 activity-launch.txt
+-rw-r--r-- 1 runner runner    446 Dec 23 14:49 dismiss-0.txt
+-rw-r--r-- 1 runner runner   4061 Dec 23 14:49 dismiss-0.xml
+-rw-r--r-- 1 runner runner    446 Dec 23 14:49 dismiss-1.txt
+-rw-r--r-- 1 runner runner   4061 Dec 23 14:49 dismiss-1.xml
+-rw-r--r-- 1 runner runner   1138 Dec 23 14:49 dismiss-2.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 14:49 dismiss-2.xml
+-rw-r--r-- 1 runner runner   5595 Dec 23 14:50 evidence-logcat_player.txt
+-rw-r--r-- 1 runner runner   7538 Dec 23 14:50 evidence-media_session.txt
+-rw-r--r-- 1 runner runner   2415 Dec 23 14:50 evidence-surface_list.txt
+-rw-r--r-- 1 runner runner     49 Dec 23 14:48 install.txt
+-rw-r--r-- 1 runner runner    452 Dec 23 14:48 launch.txt
+-rw-r--r-- 1 runner runner   2544 Dec 23 14:50 run.log
+-rw-r--r-- 1 runner runner    576 Dec 23 14:50 steps.txt
+-rw-r--r-- 1 runner runner     89 Dec 23 14:50 verdict.txt

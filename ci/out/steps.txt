@@ -1,0 +1,6 @@
+launched | activity=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity
+dialogs dismissed | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+after episode entry tap | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+sheet fallback tap | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+after episode tap, waiting for player | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+player evidence captured | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
