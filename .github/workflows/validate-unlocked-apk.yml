@@ -9,8 +9,6 @@ on:
       - tools/**
       - ci/**
       - .github/workflows/validate-unlocked-apk.yml
-    paths-ignore:
-      - ci/out/**
 
 concurrency:
   group: validate-unlocked-${{ github.ref }}
