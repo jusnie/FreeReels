@@ -29,8 +29,13 @@ for i in $(seq 1 14); do
   sleep 5
 done
 echo "http_ok=$HTTP_OK" >> "$OUT/network.txt"
+API_PROBE=$(adb shell 'printf "GET / HTTP/1.0\r\nHost: apiv2.free-reels.com\r\n\r\n" | toybox nc apiv2.free-reels.com 80' 2>&1 | head -3)
+echo "api_probe: $API_PROBE" >> "$OUT/network.txt"
+adb shell wm size >> "$OUT/network.txt" 2>&1
 tail -12 "$OUT/network.txt"
 
+adb shell wm size 1080x1920 || true
+adb shell wm density 440 || true
 adb shell settings put global window_animation_scale 0 || true
 adb shell settings put system screen_off_timeout 1800000 || true
 
