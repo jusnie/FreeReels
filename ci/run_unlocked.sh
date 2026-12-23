@@ -13,6 +13,18 @@ adb install -r FreeReels-Yasuda-unlocked.apk > "$OUT/install.txt" 2>&1
 echo "install_rc=$?" | tee -a "$OUT/install.txt"
 tail -3 "$OUT/install.txt"
 
+echo "=== network ==="
+adb shell svc wifi enable || true
+for i in $(seq 1 12); do
+  if adb shell 'ping -c 1 -W 2 8.8.8.8' 2>&1 | grep -q '1 received'; then
+    echo "network: up after $((i*5))s" | tee -a "$OUT/network.txt"
+    break
+  fi
+  sleep 5
+done
+adb shell 'ping -c 2 -W 2 8.8.8.8' > "$OUT/network.txt" 2>&1 || true
+cat "$OUT/network.txt"
+
 adb shell settings put global window_animation_scale 0 || true
 adb shell settings put system screen_off_timeout 1800000 || true
 
