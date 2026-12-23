@@ -1,1 +1,1 @@
-    topResumedActivity=ActivityRecord{36a8d5e u0 com.freereels.app/com.dramawave.app.MainActivity t8}
+    topResumedActivity=ActivityRecord{2be212d u0 com.freereels.app/com.dramawave.app.MainActivity t8}

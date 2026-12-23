@@ -1,0 +1,374 @@
+[18:29:18.972] Loading script ci/mitm_log.py
+[18:29:18.973] HTTP(S) proxy listening at *:8080.
+[18:29:26.320][127.0.0.1:56020] client connect
+[18:29:26.332][127.0.0.1:56020] server connect example.com:80 (104.20.23.154:80)
+127.0.0.1:56020: GET http://example.com/
+              << 200 OK 577b
+[18:29:26.346][127.0.0.1:56020] client disconnect
+[18:29:26.348][127.0.0.1:56020] server disconnect example.com:80 (104.20.23.154:80)
+[18:29:37.807][127.0.0.1:48168] client connect
+[18:29:37.843][127.0.0.1:48168] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:37.843][127.0.0.1:48168] client disconnect
+[18:29:40.510][127.0.0.1:48174] client connect
+[18:29:40.530][127.0.0.1:48176] client connect
+[18:29:40.539][127.0.0.1:48174] Client TLS handshake failed. The client does not trust the proxy's certificate for www.youtube.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:40.540][127.0.0.1:48174] client disconnect
+[18:29:40.546][127.0.0.1:48176] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:40.546][127.0.0.1:48176] client disconnect
+[18:29:40.966][127.0.0.1:48178] client connect
+[18:29:40.991][127.0.0.1:48178] Client TLS handshake failed. The client does not trust the proxy's certificate for android.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:40.992][127.0.0.1:48178] client disconnect
+[18:29:41.322][127.0.0.1:48182] client connect
+[18:29:41.354][127.0.0.1:48186] client connect
+[18:29:41.376][127.0.0.1:48186] Client TLS handshake failed. The client does not trust the proxy's certificate for android.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:41.376][127.0.0.1:48186] client disconnect
+[18:29:41.512][127.0.0.1:48182] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:41.513][127.0.0.1:48182] client disconnect
+[18:29:41.892][127.0.0.1:48202] client connect
+[18:29:41.925][127.0.0.1:48202] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:41.926][127.0.0.1:48202] client disconnect
+[18:29:43.467][127.0.0.1:35836] client connect
+[18:29:43.475][127.0.0.1:35840] client connect
+[18:29:43.484][127.0.0.1:35836] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35836: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:29:43.492][127.0.0.1:35836] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:29:43.492][127.0.0.1:35836] client disconnect
+[18:29:43.507][127.0.0.1:35840] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:43.509][127.0.0.1:35840] client disconnect
+[18:29:43.514][127.0.0.1:35856] client connect
+[18:29:43.573][127.0.0.1:35856] server connect play.googleapis.com:80 (172.217.114.4:80)
+127.0.0.1:35856: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+[18:29:43.586][127.0.0.1:35856] server disconnect play.googleapis.com:80 (172.217.114.4:80)
+[18:29:43.586][127.0.0.1:35856] client disconnect
+[18:29:44.670][127.0.0.1:35862] client connect
+[18:29:44.671][127.0.0.1:35870] client connect
+[18:29:44.682][127.0.0.1:35862] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:44.682][127.0.0.1:35862] client disconnect
+[18:29:44.685][127.0.0.1:35870] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35870: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:29:44.691][127.0.0.1:35870] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:29:44.692][127.0.0.1:35870] client disconnect
+[18:29:44.695][127.0.0.1:35882] client connect
+[18:29:44.707][127.0.0.1:35882] server connect www.google.com:80 (142.251.153.119:80)
+127.0.0.1:35882: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+[18:29:44.726][127.0.0.1:35882] server disconnect www.google.com:80 (142.251.153.119:80)
+[18:29:44.726][127.0.0.1:35882] client disconnect
+[18:29:46.460][127.0.0.1:35892] client connect
+[18:29:46.470][127.0.0.1:35892] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:46.471][127.0.0.1:35892] client disconnect
+[18:29:46.548][127.0.0.1:35906] client connect
+[18:29:46.554][127.0.0.1:35906] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:46.555][127.0.0.1:35906] client disconnect
+[18:29:47.218][127.0.0.1:35916] client connect
+[18:29:47.227][127.0.0.1:35918] client connect
+[18:29:47.236][127.0.0.1:35916] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35916: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:29:47.251][127.0.0.1:35916] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:29:47.253][127.0.0.1:35916] client disconnect
+[18:29:47.268][127.0.0.1:35918] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:47.269][127.0.0.1:35918] client disconnect
+[18:29:47.271][127.0.0.1:35934] client connect
+[18:29:47.281][127.0.0.1:35934] server connect www.google.com:80 (142.251.153.119:80)
+127.0.0.1:35934: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+[18:29:47.298][127.0.0.1:35934] server disconnect www.google.com:80 (142.251.153.119:80)
+[18:29:47.298][127.0.0.1:35934] client disconnect
+[18:29:47.497][127.0.0.1:35944] client connect
+[18:29:47.498][127.0.0.1:35956] client connect
+[18:29:47.509][127.0.0.1:35944] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:47.509][127.0.0.1:35956] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:47.510][127.0.0.1:35944] client disconnect
+[18:29:47.510][127.0.0.1:35956] client disconnect
+[18:29:49.637][127.0.0.1:35964] client connect
+[18:29:49.793][127.0.0.1:35964] Client TLS handshake failed. The client does not trust the proxy's certificate for infinitedata-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:49.794][127.0.0.1:35964] client disconnect
+[18:29:49.820][127.0.0.1:35972] client connect
+[18:29:49.904][127.0.0.1:35972] Client TLS handshake failed. The client does not trust the proxy's certificate for firebase-settings.crashlytics.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:49.905][127.0.0.1:35972] client disconnect
+[18:29:50.166][127.0.0.1:35974] client connect
+[18:29:50.271][127.0.0.1:35974] Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:50.271][127.0.0.1:35974] client disconnect
+[18:29:50.286][127.0.0.1:35978] client connect
+[18:29:50.296][127.0.0.1:35978] Client TLS handshake failed. The client does not trust the proxy's certificate for jv9b33.cdn-settings.appsflyersdk.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:50.296][127.0.0.1:35978] client disconnect
+[18:29:50.509][127.0.0.1:35988] client connect
+[18:29:50.519][127.0.0.1:35988] Client TLS handshake failed. The client does not trust the proxy's certificate for infinitedata-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:50.520][127.0.0.1:35988] client disconnect
+[18:29:50.773][127.0.0.1:36000] client connect
+[18:29:50.789][127.0.0.1:36000] Client TLS handshake failed. The client does not trust the proxy's certificate for apiv2.free-reels.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:50.790][127.0.0.1:36000] client disconnect
+[18:29:51.317][127.0.0.1:36004] client connect
+[18:29:51.459][127.0.0.1:36004] Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:51.459][127.0.0.1:36004] client disconnect
+[18:29:51.468][127.0.0.1:36014] client connect
+[18:29:51.474][127.0.0.1:36014] Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseinstallations.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:51.475][127.0.0.1:36014] client disconnect
+[18:29:51.833][127.0.0.1:36030] client connect
+[18:29:51.863][127.0.0.1:36044] client connect
+[18:29:51.875][127.0.0.1:36060] client connect
+[18:29:51.881][127.0.0.1:36030] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:51.881][127.0.0.1:36030] client disconnect
+[18:29:51.882][127.0.0.1:36060] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:51.882][127.0.0.1:36060] client disconnect
+[18:29:51.885][127.0.0.1:36044] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:36044: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:29:51.897][127.0.0.1:36044] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:29:51.897][127.0.0.1:36044] client disconnect
+[18:29:51.920][127.0.0.1:36066] client connect
+[18:29:51.950][127.0.0.1:36066] server connect www.google.com:80 (142.251.156.119:80)
+[18:29:51.950][127.0.0.1:36070] client connect
+[18:29:51.966][127.0.0.1:36070] Client TLS handshake failed. The client does not trust the proxy's certificate for infinitedata-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:51.967][127.0.0.1:36070] client disconnect
+127.0.0.1:36066: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+[18:29:51.969][127.0.0.1:36066] server disconnect www.google.com:80 (142.251.156.119:80)
+[18:29:51.969][127.0.0.1:36066] client disconnect
+[18:29:52.484][127.0.0.1:36082] client connect
+[18:29:52.501][127.0.0.1:36082] Client TLS handshake failed. The client does not trust the proxy's certificate for instantmessaging-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:52.502][127.0.0.1:36082] client disconnect
+[18:29:52.693][127.0.0.1:36098] client connect
+[18:29:52.696][127.0.0.1:36102] client connect
+[18:29:52.711][127.0.0.1:36098] Client TLS handshake failed. The client does not trust the proxy's certificate for www.youtube.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:52.711][127.0.0.1:36102] Client TLS handshake failed. The client does not trust the proxy's certificate for www.youtube.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:52.712][127.0.0.1:36098] client disconnect
+[18:29:52.713][127.0.0.1:36102] client disconnect
+[18:29:52.750][127.0.0.1:43054] client connect
+[18:29:52.759][127.0.0.1:43054] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:43054: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:29:52.765][127.0.0.1:43054] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:29:52.766][127.0.0.1:43054] client disconnect
+[18:29:52.772][127.0.0.1:43056] client connect
+[18:29:52.790][127.0.0.1:43056] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:52.791][127.0.0.1:43056] client disconnect
+[18:29:52.797][127.0.0.1:43064] client connect
+[18:29:52.808][127.0.0.1:43064] server connect www.google.com:80 (142.251.152.119:80)
+127.0.0.1:43064: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+[18:29:52.825][127.0.0.1:43064] server disconnect www.google.com:80 (142.251.152.119:80)
+[18:29:52.826][127.0.0.1:43064] client disconnect
+[18:29:53.114][127.0.0.1:43074] client connect
+[18:29:53.145][127.0.0.1:43086] client connect
+[18:29:53.209][127.0.0.1:43086] Client TLS handshake failed. The client does not trust the proxy's certificate for jv9b33.dlsdk.appsflyersdk.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:53.210][127.0.0.1:43086] client disconnect
+[18:29:53.306][127.0.0.1:43074] Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseremoteconfigrealtime.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:53.307][127.0.0.1:43074] client disconnect
+[18:29:53.457][127.0.0.1:43096] client connect
+[18:29:53.645][127.0.0.1:43110] client connect
+[18:29:53.666][127.0.0.1:43096] Client TLS handshake failed. The client does not trust the proxy's certificate for 1330807398.trtcube-license.cn (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:53.667][127.0.0.1:43096] client disconnect
+[18:29:53.679][127.0.0.1:43110] Client TLS handshake failed. The client does not trust the proxy's certificate for jv9b33.conversions.appsflyersdk.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:53.679][127.0.0.1:43110] client disconnect
+[18:29:53.709][127.0.0.1:43112] client connect
+[18:29:53.892][127.0.0.1:43112] Client TLS handshake failed. The client does not trust the proxy's certificate for license.vodglcdn.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:53.893][127.0.0.1:43112] client disconnect
+[18:29:53.899][127.0.0.1:43114] client connect
+[18:29:53.900][127.0.0.1:43128] client connect
+[18:29:53.912][127.0.0.1:43114] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:29:53.914][127.0.0.1:43128] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:53.915][127.0.0.1:43128] client disconnect
+127.0.0.1:43114: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:29:53.918][127.0.0.1:43114] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:29:53.919][127.0.0.1:43114] client disconnect
+[18:29:53.924][127.0.0.1:43134] client connect
+[18:29:53.926][127.0.0.1:43138] client connect
+[18:29:53.936][127.0.0.1:43138] server connect play.googleapis.com:80 (172.217.118.4:80)
+127.0.0.1:43138: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+[18:29:53.942][127.0.0.1:43138] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[18:29:53.942][127.0.0.1:43138] client disconnect
+[18:29:53.956][127.0.0.1:43134] Client TLS handshake failed. The client does not trust the proxy's certificate for license.vodplayvideo.net (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:53.957][127.0.0.1:43134] client disconnect
+[18:29:54.099][127.0.0.1:43148] client connect
+[18:29:54.101][127.0.0.1:43152] client connect
+[18:29:54.123][127.0.0.1:43148] Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseremoteconfig.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:54.123][127.0.0.1:43148] client disconnect
+[18:29:54.127][127.0.0.1:43166] client connect
+[18:29:54.160][127.0.0.1:43166] Client TLS handshake failed. The client does not trust the proxy's certificate for infinitedata-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:54.161][127.0.0.1:43166] client disconnect
+[18:29:54.205][127.0.0.1:43152] Client TLS handshake failed. The client does not trust the proxy's certificate for firebaseremoteconfig.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:54.206][127.0.0.1:43152] client disconnect
+[18:29:54.533][127.0.0.1:43168] client connect
+[18:29:54.552][127.0.0.1:43168] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:54.553][127.0.0.1:43168] client disconnect
+[18:29:54.763][127.0.0.1:43174] client connect
+[18:29:54.834][127.0.0.1:43174] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:54.835][127.0.0.1:43174] client disconnect
+[18:29:54.904][127.0.0.1:43188] client connect
+[18:29:54.933][127.0.0.1:43192] client connect
+[18:29:54.950][127.0.0.1:43192] Client TLS handshake failed. The client does not trust the proxy's certificate for jv9b33.gcdsdk.appsflyersdk.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:54.951][127.0.0.1:43192] client disconnect
+[18:29:54.957][127.0.0.1:43188] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:54.958][127.0.0.1:43188] client disconnect
+[18:29:55.096][127.0.0.1:43196] client connect
+[18:29:55.118][127.0.0.1:43196] Client TLS handshake failed. The client does not trust the proxy's certificate for jv9b33.pia.appsflyersdk.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:55.119][127.0.0.1:43196] client disconnect
+[18:29:55.326][127.0.0.1:43202] client connect
+[18:29:55.441][127.0.0.1:43202] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:55.442][127.0.0.1:43202] client disconnect
+[18:29:55.509][127.0.0.1:43214] client connect
+[18:29:55.964][127.0.0.1:43228] client connect
+[18:29:55.972][127.0.0.1:43240] client connect
+[18:29:55.977][127.0.0.1:43240] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:55.977][127.0.0.1:43240] client disconnect
+[18:29:55.979][127.0.0.1:43228] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:43228: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:29:55.991][127.0.0.1:43228] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:29:55.991][127.0.0.1:43228] client disconnect
+[18:29:55.992][127.0.0.1:43256] client connect
+[18:29:56.000][127.0.0.1:43256] server connect play.googleapis.com:80 (172.217.114.4:80)
+127.0.0.1:43256: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+[18:29:56.006][127.0.0.1:43256] server disconnect play.googleapis.com:80 (172.217.114.4:80)
+[18:29:56.006][127.0.0.1:43256] client disconnect
+[18:29:56.014][127.0.0.1:43214] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:56.015][127.0.0.1:43214] client disconnect
+[18:29:56.027][127.0.0.1:43264] client connect
+[18:29:56.463][127.0.0.1:43264] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:56.464][127.0.0.1:43264] client disconnect
+[18:29:56.490][127.0.0.1:43276] client connect
+[18:29:56.995][127.0.0.1:43276] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:56.996][127.0.0.1:43276] client disconnect
+[18:29:57.012][127.0.0.1:43280] client connect
+[18:29:57.487][127.0.0.1:43280] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:57.487][127.0.0.1:43280] client disconnect
+[18:29:59.032][127.0.0.1:43282] client connect
+[18:29:59.535][127.0.0.1:43282] Client TLS handshake failed. The client does not trust the proxy's certificate for infinitedata-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:29:59.536][127.0.0.1:43282] client disconnect
+[18:30:00.027][127.0.0.1:43294] client connect
+[18:30:00.027][127.0.0.1:43302] client connect
+[18:30:00.035][127.0.0.1:43294] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:00.035][127.0.0.1:43294] client disconnect
+[18:30:00.044][127.0.0.1:43302] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:43302: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:30:00.056][127.0.0.1:43302] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:30:00.056][127.0.0.1:43302] client disconnect
+[18:30:00.058][127.0.0.1:43318] client connect
+[18:30:00.066][127.0.0.1:43318] server connect www.google.com:80 (142.251.152.119:80)
+127.0.0.1:43318: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+[18:30:00.082][127.0.0.1:43318] server disconnect www.google.com:80 (142.251.152.119:80)
+[18:30:00.082][127.0.0.1:43318] client disconnect
+[18:30:00.156][127.0.0.1:43326] client connect
+[18:30:00.172][127.0.0.1:43326] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:30:00.177][127.0.0.1:43328] client connect
+127.0.0.1:43326: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:30:00.183][127.0.0.1:43326] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:30:00.183][127.0.0.1:43326] client disconnect
+[18:30:00.190][127.0.0.1:43328] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:00.190][127.0.0.1:43328] client disconnect
+[18:30:00.193][127.0.0.1:43344] client connect
+[18:30:00.202][127.0.0.1:43344] server connect www.google.com:80 (142.251.152.119:80)
+127.0.0.1:43344: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+[18:30:00.218][127.0.0.1:43344] server disconnect www.google.com:80 (142.251.152.119:80)
+[18:30:00.218][127.0.0.1:43344] client disconnect
+[18:30:03.984][127.0.0.1:55244] client connect
+[18:30:04.418][127.0.0.1:55244] Client TLS handshake failed. The client does not trust the proxy's certificate for app-measurement.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:04.419][127.0.0.1:55244] client disconnect
+[18:30:06.629][127.0.0.1:55252] client connect
+[18:30:06.702][127.0.0.1:55252] Client TLS handshake failed. The client does not trust the proxy's certificate for infinitedata-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:06.702][127.0.0.1:55252] client disconnect
+[18:30:08.115][127.0.0.1:55260] client connect
+[18:30:08.117][127.0.0.1:55270] client connect
+[18:30:08.123][127.0.0.1:55260] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:08.123][127.0.0.1:55260] client disconnect
+[18:30:08.127][127.0.0.1:55270] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:55270: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:30:08.133][127.0.0.1:55270] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:30:08.134][127.0.0.1:55270] client disconnect
+[18:30:08.135][127.0.0.1:55282] client connect
+[18:30:08.142][127.0.0.1:55282] server connect www.google.com:80 (142.251.156.119:80)
+127.0.0.1:55282: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+[18:30:08.159][127.0.0.1:55282] server disconnect www.google.com:80 (142.251.156.119:80)
+[18:30:08.159][127.0.0.1:55282] client disconnect
+[18:30:16.579][127.0.0.1:56832] client connect
+[18:30:16.580][127.0.0.1:56840] client connect
+[18:30:16.590][127.0.0.1:56840] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:56840: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:30:16.596][127.0.0.1:56840] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:30:16.596][127.0.0.1:56840] client disconnect
+[18:30:17.001][127.0.0.1:56848] client connect
+[18:30:17.011][127.0.0.1:56832] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:17.011][127.0.0.1:56862] client connect
+[18:30:17.012][127.0.0.1:56832] client disconnect
+[18:30:17.013][127.0.0.1:56848] Client TLS handshake failed. The client does not trust the proxy's certificate for infinitedata-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:17.015][127.0.0.1:56848] client disconnect
+[18:30:17.027][127.0.0.1:56862] server connect play.googleapis.com:80 (172.217.118.4:80)
+127.0.0.1:56862: GET http://play.googleapis.com/generate_204
+              << 204 No Content 0b
+[18:30:17.038][127.0.0.1:56862] server disconnect play.googleapis.com:80 (172.217.118.4:80)
+[18:30:17.039][127.0.0.1:56862] client disconnect
+[18:30:24.177][127.0.0.1:34576] client connect
+[18:30:24.178][127.0.0.1:34584] client connect
+[18:30:24.184][127.0.0.1:34576] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:24.185][127.0.0.1:34576] client disconnect
+[18:30:24.193][127.0.0.1:34584] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:34584: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:30:24.204][127.0.0.1:34584] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:30:24.204][127.0.0.1:34584] client disconnect
+[18:30:24.206][127.0.0.1:34586] client connect
+[18:30:24.214][127.0.0.1:34586] server connect www.google.com:80 (142.251.156.119:80)
+127.0.0.1:34586: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+[18:30:24.229][127.0.0.1:34586] server disconnect www.google.com:80 (142.251.156.119:80)
+[18:30:24.229][127.0.0.1:34586] client disconnect
+[18:30:32.832][127.0.0.1:33992] client connect
+[18:30:32.839][127.0.0.1:34002] client connect
+[18:30:32.846][127.0.0.1:33992] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:32.847][127.0.0.1:33992] client disconnect
+[18:30:32.851][127.0.0.1:34002] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:32.852][127.0.0.1:34002] client disconnect
+[18:30:32.864][127.0.0.1:34018] client connect
+[18:30:33.016][127.0.0.1:34030] client connect
+[18:30:33.023][127.0.0.1:34018] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:33.024][127.0.0.1:34018] client disconnect
+[18:30:33.029][127.0.0.1:34030] Client TLS handshake failed. The client does not trust the proxy's certificate for infinitedata-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:33.030][127.0.0.1:34030] client disconnect
+[18:30:34.069][127.0.0.1:34040] client connect
+[18:30:34.578][127.0.0.1:34040] Client TLS handshake failed. The client does not trust the proxy's certificate for geller-pa.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:34.578][127.0.0.1:34040] client disconnect
+[18:30:36.781][127.0.0.1:34044] client connect
+[18:30:36.928][127.0.0.1:34052] client connect
+[18:30:36.936][127.0.0.1:34044] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:36.937][127.0.0.1:34044] client disconnect
+[18:30:36.942][127.0.0.1:34052] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:36.942][127.0.0.1:34052] client disconnect
+[18:30:37.057][127.0.0.1:34062] client connect
+[18:30:37.088][127.0.0.1:34076] client connect
+[18:30:37.097][127.0.0.1:34062] Client TLS handshake failed. The client does not trust the proxy's certificate for play.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:37.098][127.0.0.1:34062] client disconnect
+[18:30:37.103][127.0.0.1:34076] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:37.104][127.0.0.1:34076] client disconnect
+[18:30:37.173][127.0.0.1:34082] client connect
+[18:30:37.678][127.0.0.1:34082] Client TLS handshake failed. The client does not trust the proxy's certificate for www.googleapis.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:37.679][127.0.0.1:34082] client disconnect
+[18:30:49.085][127.0.0.1:35176] client connect
+[18:30:49.086][127.0.0.1:35178] client connect
+[18:30:49.094][127.0.0.1:35176] Client TLS handshake failed. The client does not trust the proxy's certificate for www.google.com (OpenSSL Error([('SSL routines', '', 'tls alert certificate unknown')]))
+[18:30:49.094][127.0.0.1:35176] client disconnect
+[18:30:49.097][127.0.0.1:35178] server connect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+127.0.0.1:35178: GET http://connectivitycheck.gstatic.com/generate_204
+              << 204 No Content 0b
+[18:30:49.103][127.0.0.1:35178] server disconnect connectivitycheck.gstatic.com:80 (142.251.150.120:80)
+[18:30:49.103][127.0.0.1:35178] client disconnect
+[18:30:49.105][127.0.0.1:35186] client connect
+[18:30:49.113][127.0.0.1:35186] server connect www.google.com:80 (142.251.156.119:80)
+127.0.0.1:35186: GET http://www.google.com/gen_204
+              << 204 No Content 0b
+[18:30:49.130][127.0.0.1:35186] server disconnect www.google.com:80 (142.251.156.119:80)
+[18:30:49.131][127.0.0.1:35186] client disconnect

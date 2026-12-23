@@ -44,3 +44,36 @@ Success
 lines=0
 0
 0
+=== mitm probe Wed Dec 23 18:29:18 UTC 2026 ===
+=== start mitmproxy ===
+attempt 1 pid=3641 alive=yes proxy_http=200
+proxy_ok=1
+3641 /usr/bin/python3 /home/runner/.local/bin/mitmdump --set block_global=false --set connection_strategy=lazy --listen-host 0.0.0.0 --listen-port 8080 -s ci/mitm_log.py
+[18:29:26.320][127.0.0.1:56020] client connect
+[18:29:26.332][127.0.0.1:56020] server connect example.com:80 (104.20.23.154:80)
+127.0.0.1:56020: GET http://example.com/
+              << 200 OK 577b
+[18:29:26.346][127.0.0.1:56020] client disconnect
+[18:29:26.348][127.0.0.1:56020] server disconnect example.com:80 (104.20.23.154:80)
+ca: present
+=== trust CA (Android 14 keeps the store in the conscrypt apex) ===
+ca_hash=c8750f0d
+uid=0(root) gid=0(root) groups=0(root),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:su:s0
+134
+/home/runner/.mitmproxy/mitmproxy-ca-cert.pem: 1 file pushed, 0 skipped. 6.8 MB/s (1172 bytes in 0.000s)
+mounted_ok
+135
+=== network ===
+default via 10.0.2.2 dev eth0 
+10.0.0.0/8 dev eth0 proto kernel scope link src 10.0.2.15 
+10.0.2.0/24 dev wlan0 proto kernel scope link src 10.0.2.16 
+10.0.2.2:8080
+=== install + launch ===
+Success
+    topResumedActivity=ActivityRecord{2be212d u0 com.freereels.app/com.dramawave.app.MainActivity t8}
+=== clear proxy ===
+=== flow summary ===
+lines=109
+27
+     26 204
+      1 200
