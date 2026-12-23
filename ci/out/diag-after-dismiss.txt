@@ -1,255 +1,255 @@
 $ adb shell ping -c 2 -W 3 8.8.8.8 -> ['PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.', '']
 $ adb shell getprop net.dns1 -> []
 $ adb shell settings get global airplane_mode_on -> ['0']
-$ adb shell dumpsys connectivity -> ['NetworkProviders for:', '  1: VcnNetworkProvider']
-pid=4079 4524
-W/PhenotypeFlagCommitter( 1393): java.util.concurrent.ExecutionException: aard: 29501: Stale snapshot for com.google.android.gms(change count changed - expected 2  but was 1)
-W/PhenotypeCommitHelper( 1393): java.util.concurrent.ExecutionException: aard: 29501: Stale snapshot for com.google.android.gms(change count changed - expected 2  but was 1)
-W/AsyncOperation( 1393): OperationException[Status{statusCode=Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 3  but was 2), resolution=null}]
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-E/GmsConnectionFactory( 1393): UID for network attribution might be misset for tag 805307399 [CONTEXT service_id=39 ]
-E/GmsConnectionFactory( 1393): dhwp: FULL
-E/GmsConnectionFactory( 1393): 	at d.N(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-E/GmsConnectionFactory( 1393): 	at aobf.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
-E/GmsConnectionFactory( 1393): 	at aqzt.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-E/GmsConnectionFactory( 1393): 	at aqzk.d(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
-E/GmsConnectionFactory( 1393): 	at aqzp.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-E/GmsConnectionFactory( 1393): 	at aqzk.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):5)
-E/GmsConnectionFactory( 1393): 	at aqzk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
-E/GmsConnectionFactory( 1393): 	at aqzk.execute(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-E/GmsConnectionFactory( 1393): 	at apiy.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):51)
-E/GmsConnectionFactory( 1393): 	at apit.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
-E/GmsConnectionFactory( 1393): 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
-E/GmsConnectionFactory( 1393): 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
-E/GmsConnectionFactory( 1393): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
-E/GmsConnectionFactory( 1393): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
-E/GmsConnectionFactory( 1393): 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-E/GmsConnectionFactory( 1393): 	at java.lang.Thread.run(Thread.java:1012)
-I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
-I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
-W/Conscrypt( 1393): Could not set socket write timeout: java.net.SocketException: Socket closed
-W/Conscrypt( 1393): Could not set socket write timeout: java.net.SocketException: Socket closed
-I/ExplicitHealthCheckController(  515): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-E/AppOps  (  515): java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
-E/AppOps  (  515): java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
-E/AppOps  (  515): java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
-E/AppOps  (  515): java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
-I/ExplicitHealthCheckController(  515): Not binding to service, service already connecting
-I/ExplicitHealthCheckController(  515): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-W/AsyncOperation( 1393): OperationException[Status{statusCode=Stale snapshot for com.google.android.libraries.user.profile.photopicker#com.google.android.apps.youtube.music(change count changed - expected 2  but was 1), resolution=null}]
-W/AsyncOperation( 1393): OperationException[Status{statusCode=Stale snapshot for com.google.android.dialershared.directboot#com.google.android.dialer(change count changed - expected 4  but was 3), resolution=null}]
-D/ConnectivityService(  515): requestNetwork for uid/pid:1000/515 asUid: 10129 activeRequest: null callbackRequest: 119 [NetworkRequest [ REQUEST id=120, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 1000 RequestorPkg: android UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-D/ConnectivityService(  515): NetReassign [120 : null → 100] [c 0] [a 1] [i 1]
-W/thread_watchdog( 4079): type=1400 audit(0.0:64): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
-I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-I/ModuleSetMgr( 1433): Download of container feature cameraconnectivity_impl is disabled.
-I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
-I/Icing   ( 1433): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
-I/RegistrationProxy(  515): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
-I/RkpdRegistrationBinder( 3745): Key successfully assigned to client
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 1000ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 11000ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 21000ms for connection
-I/Zygote  (  334): Process 4940 exited due to signal 9 (Killed)
-W/Role    (  831): Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
-I/Process ( 1433): Sending signal. PID: 1433 SIG: 9
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-I/Zygote  (  334): Process 1433 exited due to signal 9 (Killed)
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.gass.chimera.SchedulePeriodicTasksService in 30732ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 40732ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.WakeUpService in 50732ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.measurement.service.MeasurementBrokerService in 70732ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.ads.identifier.service.AdvertisingIdService in 80732ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 90732ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 100732ms for connection
-W/GmsClient( 1781): android.os.DeadObjectException
-W/GmsClient( 1781): mServiceBroker is null, client disconnected
-E/Search.IcingConnection( 1781): Could not connect to Icing. Error code 8.
-I/Process ( 1393): Sending signal. PID: 1393 SIG: 9
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 130607ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 150607ms for start-requested
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 190607ms for start-requested
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 210607ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 230606ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 270606ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 290606ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 320606ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 330606ms for connection
-W/ActivityManager(  515): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 350606ms for connection
-E/A       ( 1781): com.google.android.libraries.phenotype.client.a.h: 20: 20: The connection to Google Play services was lost due to service disconnection.
-E/A       ( 1781): Caused by: com.google.android.gms.common.api.n: 20: The connection to Google Play services was lost due to service disconnection.
-I/Zygote  (  334): Process 1393 exited due to signal 9 (Killed)
-D/PackageManager(  515): Disconnected from instant app resolver
-D/ConnectivityService(  515): releasing NetworkRequest [ REQUEST id=106, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10131 RequestorUid: 10131 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ] (release request)
-E/ClientLoggingReceiver( 1781): com.google.android.gms.common.api.n: 20: The connection to Google Play services was lost due to service disconnection.
-I/ServiceWatcher(  515): [network] disconnected from 10131/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
-I/ServiceWatcher(  515): [RealLocationTimeZoneProviderProxy] disconnected from 10131/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
-I/ServiceWatcher(  515): [HardwareActivityRecognitionProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
-I/ServiceWatcher(  515): [GeocoderProxy] disconnected from 10131/com.google.android.gms/.location.geocode.GeocodeService@2
-I/ServiceWatcher(  515): [fused] disconnected from 10131/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
-I/ServiceWatcher(  515): [GeofenceProxy] disconnected from 10131/com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService@1
-E/A       ( 1781): Failed to commit flags to Phenotype. The connection to Google Play services was lost (8)
-D/nativeloader( 5075): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
-I/ProviderInstaller( 5075): Installed default security provider GmsCore_OpenSSL
-D/PackageManager(  515): Connected to instant app resolver
-W/.gms.persistent( 5075): Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (max-target-p, reflection, denied)
-D/ConnectivityService(  515): NetReassign [no changes] [c 0] [a 0] [i 1]
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-I/ServiceWatcher(  515): [fused] connected to {com.google.android.gms/com.google.android.location.fused.FusedLocationService}
-D/nativeloader( 5136): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
-I/ProviderInstaller( 5136): Installed default security provider GmsCore_OpenSSL
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-I/ServiceWatcher(  515): [GeofenceProxy] connected to {com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService}
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-I/ServiceWatcher(  515): [GeocoderProxy] connected to {com.google.android.gms/com.google.android.gms.location.geocode.GeocodeService}
-I/ServiceWatcher(  515): [HardwareActivityRecognitionProxy] connected to {com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService}
-I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
-I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
-D/nativeloader( 5191): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvndksupport.so:libvulkan.so
-I/ServiceWatcher(  515): [RealLocationTimeZoneProviderProxy] connected to {com.google.android.gms/com.google.android.gms.geotimezone.GeoTimeZoneService}
-I/ServiceWatcher(  515): [network] connected to {com.google.android.gms/com.google.android.location.network.NetworkLocationService}
-W/WifiService(  515): Permission violation - getConfiguredNetworks not allowed for uid=10118, packageName=com.google.android.settings.intelligence, reason=java.lang.SecurityException: UID 10118 has no location permission
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/ConfigFileUtils( 5136): Failed to read asset ChimeraModuleSetList.pb: java.io.FileNotFoundException: ChimeraModuleSetList.pb
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-W/thread_watchdog( 4079): type=1400 audit(0.0:67): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.trustlet_onbody(change count changed - expected 1  but was 0), resolution=null}]
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-W/GmsPipelineLogger( 5075): java.lang.NullPointerException
-D/BoundBrokerSvc( 5136): onBind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-D/BoundBrokerSvc( 5136): Loading bound service for intent: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
-I/RegistrationProxy(  515): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
-I/RkpdRegistrationBinder( 3745): Key successfully assigned to client
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
-I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->getAlpnSelectedProtocol()[B (max-target-q,core-platform-api, reflection, denied)
-W/gle.android.gms( 5136): Long monitor contention with owner GoogleApiHandler (5178) at boolean abnp.d(abno, android.content.ServiceConnection, java.lang.String, java.util.concurrent.Executor)(:com.google.android.gms@231818047@23.18.18 (190800-535401451):15) waiters=0 in void abnq.onServiceConnected(android.content.ComponentName, android.os.IBinder) for 147ms
-W/GoogleHttpServiceClient( 5075): Timeout on service connection
-D/BluetoothAdapter( 5075): registerBluetoothConnectionCallback()
-W/thread_watchdog( 4079): type=1400 audit(0.0:71): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/NearbyShared( 5075): BTConnStateMgr: BluetoothConnectionCallback registered.
-W/app_process( 5354): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
-W/app_process( 5354): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
-D/UiAutomationConnection( 5354): Created on user UserHandle{0}
-W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-D/NetworkStatsObservers(  515): Unregistering RequestInfo from pid/uid:515/1000(android) for DataUsageRequest [ requestId=9, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3448870 ] accessLevel:3
-D/NetworkStatsObservers(  515): Registering observer for RequestInfo from pid/uid:515/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3446356 ] accessLevel:3
-W/ActivityManager(  515): Unbind failed: could not find connection for android.os.BinderProxy@221560c
-W/GmsClient( 5075): unable to connect to service: com.google.android.gms.home.service.START on com.google.android.gms
-E/ChimeraUPLUtils( 5136): Failed to invoke updateComplete: android.os.DeadObjectException
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setUseSessionTickets(Z)V (max-target-q,core-platform-api, reflection, denied)
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setHostname(Ljava/lang/String;)V (max-target-q,core-platform-api, reflection, denied)
-W/putmethod.latin( 1512): Accessing hidden method Lcom/android/org/conscrypt/OpenSSLSocketImpl;->setAlpnProtocols([B)V (max-target-q,core-platform-api, reflection, denied)
-E/ChimeraUPLUtils( 5136): Failed to invoke updateComplete: android.os.DeadObjectException
-E/ChimeraUPLUtils( 5136): Failed to invoke updateComplete: android.os.DeadObjectException
-E/NetworkScheduler.ATC( 5075): Called cancelTask for already completed task com.google.android.gms/.measurement.PackageMeasurementTaskService{u=0 tag="Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG" trigger=window{start=0s,end=2s,earliest=-22s,latest=-20s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=-22s last_run=-1s exec_window_multiplier=1.0000 jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} :1 [CONTEXT service_id=218 ]
-I/GCoreUlr( 5075): Unbound from all signal providers.
-I/GCoreUlr( 5075): Unbound from all signal providers.
-I/GCoreUlr( 5075): Unbound from all signal providers.
-W/DG      ( 3311): [flow devicekey] DroidGuardRunner.newVmProcessForFastSignalCollection(): Fast program not found [CONTEXT service_id=25 ]
-I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
-I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
-I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
-I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
-I/bluetooth( 1014): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
-I/gle.android.gms( 5136): Waiting for a blocking GC ClassLinker
-I/gle.android.gms( 5136): WaitForGcToComplete blocked ClassLinker on Background for 67.853ms
-W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-I/NgaEntryPointEventSendr( 1706): setupConnection
-I/RegistrationProxy(  515): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
-I/NgaEntryPointEventSendr( 1706): State changed: Disconnected => Connecting
-I/NgaEntryPointEventSendr( 1706): onServiceConnected
-I/NgaEntryPointEventSendr( 1706): State changed: Connecting => Ready
-I/RkpdRegistrationBinder( 3745): Key successfully assigned to client
-I/NgaEntryPointEventSendr( 1706): State changed: Ready => Disconnected (onOpaDisconnected)
-E/NetworkScheduler.ATC( 5075): Called cancelTask for already completed task com.google.android.gms/.measurement.PackageMeasurementTaskService{u=0 tag="Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG" trigger=window{start=0s,end=2s,earliest=-23s,latest=-21s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=-23s last_run=-2s exec_window_multiplier=1.0000 jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} :1 [CONTEXT service_id=218 ]
-E/NetworkScheduler.ATC( 5075): Called cancelTask for already completed task com.google.android.gms/.measurement.PackageMeasurementTaskService{u=0 tag="Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG" trigger=window{start=0s,end=2s,earliest=-23s,latest=-21s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=-23s last_run=-2s exec_window_multiplier=1.0000 jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} :1 [CONTEXT service_id=218 ]
-W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
-W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
-W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
-W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
-D/ConnectivityService(  515): requestNetwork for uid/pid:10131/5075 activeRequest: null callbackRequest: 122 [NetworkRequest [ REQUEST id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10131 RequestorUid: 10131 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-D/ConnectivityService(  515): NetReassign [123 : null → 100] [c 0] [a 0] [i 0]
-D/ConnectivityService(  515): NetReassign [no changes] [c 0] [a 0] [i 1]
-W/thread_watchdog( 4079): type=1400 audit(0.0:77): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/init    (    0): Sending signal 9 to service 'idmap2d' (pid 4921) process group...
-I/init    (    0): Service 'idmap2d' (pid 4921) received signal 9
-W/GLSUser ( 5075): [AppCertManager] Exception while requesting key: 
-W/GLSUser ( 5075): java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
-W/GLSUser ( 5075): Caused by: avvw: Parse Proto Exception.
-W/Conscrypt( 5075): Could not set socket write timeout: java.net.SocketException: Socket closed
-W/Conscrypt( 5075): Could not set socket write timeout: java.net.SocketException: Socket closed
-W/thread_watchdog( 4079): type=1400 audit(0.0:78): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-E/bwel    ( 5075): java.util.concurrent.TimeoutException: Timed out waiting for Task
-W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.tron.metrics(change count changed - expected 1  but was 0), resolution=null}]
-W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.tron.metrics(change count changed - expected 1  but was 0), resolution=null}]
-E/RecoverySnapshotStorage(  515): java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10131.xml: open failed: ENOENT (No such file or directory)
-E/RecoverySnapshotStorage(  515): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
-W/RecoverableKeyStoreGms( 5136): [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
-W/RecoverableKeyStoreGms( 5136): android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
-W/RecoverableKeyStoreGms( 5136): 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
-W/RecoverableKeyStoreGms( 5136): Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
-W/RecoverableKeyStoreGms( 5136): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
-W/RecoverableKeyStoreGms( 5136): 	at android.os.Parcel.createException(Parcel.java:3041)
-W/RecoverableKeyStoreGms( 5136): 	at android.os.Parcel.readException(Parcel.java:3024)
-W/RecoverableKeyStoreGms( 5136): 	at android.os.Parcel.readException(Parcel.java:2966)
-W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.auth.easyunlock(change count changed - expected 1  but was 0), resolution=null}]
-E/dlpn    ( 5075): RuntimeException while executing runnable dlqc{qze@da4345} with executor MoreExecutors.directExecutor()
-E/dlpn    ( 5075): java.lang.NullPointerException: Attempt to get length of null array
-W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-W/gle.android.gms( 5136): Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (max-target-p, reflection, denied)
-W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-W/WindowMagnificationMgr(  515): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 1  but was 0), resolution=null}]
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-I/RegistrationProxy(  515): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
-I/RkpdRegistrationBinder( 3745): Key successfully assigned to client
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
-I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
-I/ExplicitHealthCheckController(  515): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
-W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.maps#com.google.android.gms(change count changed - expected 1  but was 0), resolution=null}]
-W/AsyncOperation( 5075): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
-I/FedAssExpListener( 1781): Fed-ass not supported for signed out users.
-W/CorpusConfigHelper( 1781): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
-I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
-I/Icing   ( 5136): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
-W/PeoplePU( 5136): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
-W/PeoplePU( 5136): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
-W/PeoplePU( 5136): 	at android.os.Parcel.createException(Parcel.java:3041)
-W/PeoplePU( 5136): 	at android.os.Parcel.readException(Parcel.java:3024)
-W/PeoplePU( 5136): 	at android.os.Parcel.readException(Parcel.java:2966)
-W/PeoplePU( 5136): android.content.pm.PackageManager$NameNotFoundException: ComponentInfo{com.google.android.gms/com.google.android.gms.people.sync.focus.ContactsSyncAdapterService}
-I/MagicTether( 5075): [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
-W/thread_watchdog( 4079): type=1400 audit(0.0:81): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/MagicTether( 5075): [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
-I/PeopleInitIntentOp( 5136): Not initializing debuggability [CONTEXT service_id=5 ]
-I/SemanticLocation( 5075): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
-I/SemanticLocation( 5075): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
-I/GCoreUlr( 5075): Unbound from all signal providers.
-I/GCoreUlr( 5075): Unbound from all signal providers.
-I/SemanticLocation( 5075): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
-I/SemanticLocation( 5075): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
-W/Conscrypt( 5136): Could not set socket write timeout: java.net.SocketException: Socket closed
+$ adb shell dumpsys connectivity -> ['NetworkProviders for:', '  7: RestrictedWifiNetworkFactory']
+pid=5815 6095
+I/m.freereels.app( 5815): Waiting for a blocking GC ClassLinker
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xcf], /data/user/0/com.freereels.app/files/mmkv/AdWatchStore_85889149183
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0495009000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/AdWatchStore_85889149183]
+I/m.freereels.app( 5815): Background concurrent copying GC freed 354953(18MB) AllocSpace objects, 160(25MB) LOS objects, 49% free, 21MB/43MB, paused 16.184ms,1.199ms total 821.628ms
+I/m.freereels.app( 5815): WaitForGcToComplete blocked ClassLinker on Background for 42.133ms
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xd9], /data/user/0/com.freereels.app/files/mmkv/AdWatchStore_85889149183.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0495008000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/AdWatchStore_85889149183.crc]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xda], /data/user/0/com.freereels.app/files/mmkv/share_store
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0495007000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/share_store]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xdb], /data/user/0/com.freereels.app/files/mmkv/share_store.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0495006000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/share_store.crc]
+W/m.freereels.app( 5815): No such thread for suspend: 0x7f041ab94eb8:Thread-33
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0492ac1000], oldPtr [0x7f04936a0000], [/data/user/0/com.freereels.app/files/mmkv/settings]
+I/cr_VariationsUtils( 5815): Failed reading seed file "/data/user/0/com.freereels.app/app_webview/variations_seed_new"
+I/cr_VariationsUtils( 5815): Failed reading seed file "/data/user/0/com.freereels.app/app_webview/variations_seed"
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x83], /data/user/0/com.freereels.app/files/mmkv/low_active_state_
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0735781000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/low_active_state_]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xe4], /data/user/0/com.freereels.app/files/mmkv/low_active_state_.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f073577f000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/low_active_state_.crc]
+D/ConnectivityService(  523): NetReassign [no changes] [c 0] [a 0] [i 1]
+W/sm-thread-http2( 5815): type=1400 audit(0.0:51): avc:  denied  { read } for  name="system" dev="dm-40" ino=262145 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:system_data_file:s0 tclass=dir permissive=0 app=com.freereels.app
+W/sm-thread-http2( 5815): type=1400 audit(0.0:52): avc:  denied  { read } for  name="system" dev="dm-40" ino=262145 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:system_data_file:s0 tclass=dir permissive=0 app=com.freereels.app
+W/sm-thread-http2( 5815): type=1400 audit(0.0:53): avc:  denied  { read } for  name="system" dev="dm-40" ino=262145 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:system_data_file:s0 tclass=dir permissive=0 app=com.freereels.app
+W/sm-thread-http2( 5815): type=1400 audit(0.0:54): avc:  denied  { getattr } for  path="/proc/5815/net/arp" dev="proc" ino=4026532042 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net:s0 tclass=file permissive=0 app=com.freereels.app
+W/sm-thread-http2( 5815): type=1400 audit(0.0:55): avc:  denied  { read } for  name="arp" dev="proc" ino=4026532042 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net:s0 tclass=file permissive=0 app=com.freereels.app
+W/sm-thread-http2( 5815): type=1400 audit(0.0:56): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.freereels.app
+I/ActivityManager(  523): Start proc 6114:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.freereels.app/org.chromium.content.app.SandboxedProcessService0:0}
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xf4], /data/user/0/com.freereels.app/files/mmkv/episode_challenge_reporter_
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0490320000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/episode_challenge_reporter_]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xf5], /data/user/0/com.freereels.app/files/mmkv/episode_challenge_reporter_.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f048f9ad000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/episode_challenge_reporter_.crc]
+D/CoreBackPreview(  523): Window{7922996 u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@173e7e2, mPriority=0, mIsAnimationCallback=false}
+W/m.freereels.app( 5815): Long monitor contention with owner pool-28-thread-1 (5922) at void com.appsflyer.internal.AFe1nSDK$2.run()(:211) waiters=0 in void com.appsflyer.internal.AFe1nSDK$5.run() for 666ms
+V/WindowManagerShell(  834): onTransitionReady android.os.BinderProxy@a4ecb24: {id=7 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{5d7b47d u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity)/@0xe7c3853 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{bbedcc5 u0 com.freereels.app/com.dramawave.app.splash.SplashActivity)/@0x73f7590 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+V/WindowManagerShell(  834): Transition doesn't have explicit remote, search filters for match for {id=7 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{5d7b47d u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity)/@0xe7c3853 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{bbedcc5 u0 com.freereels.app/com.dramawave.app.splash.SplashActivity)/@0x73f7590 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+V/WindowManagerShell(  834): start default transition animation, info = {id=7 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{5d7b47d u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity)/@0xe7c3853 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{bbedcc5 u0 com.freereels.app/com.dramawave.app.splash.SplashActivity)/@0x73f7590 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+I/ActivityTaskManager(  523): Displayed com.freereels.app/com.dramawave.app.splash.SplashBrandActivity for user 0: +964ms
+V/WindowManager(  523): Sent Transition #7 createdAt=12-23 15:09:21.602 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.freereels.app/com.dramawave.app.splash.SplashActivity } baseActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashActivity} topActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashBrandActivity} origActivity=null realActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashActivity} numActivities=2 lastActiveTime=161384 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{f1a1804 Task{ce6361a #8 type=standard A=10192:com.freereels.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{f86071d com.dramawave.app.splash.SplashBrandActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+V/WindowManager(  523):     info={id=7 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{5d7b47d u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity)/@0x32d81c7 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{bbedcc5 u0 com.freereels.app/com.dramawave.app.splash.SplashActivity)/@0xe5c8706 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x11f], /data/user/0/com.freereels.app/files/mmkv/h265_downgrade
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0488406000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/h265_downgrade]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x121], /data/user/0/com.freereels.app/files/mmkv/h265_downgrade.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0488405000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/h265_downgrade.crc]
+I/ImeTracker(  523): com.freereels.app:41dcca73: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+I/ImeTracker(  523): com.freereels.app:41dcca73: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1510): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.freereels.app fieldId=0 fieldName=null extras=null}, false)
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f072b09a000], oldPtr [0x7f072b09a000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+I/MMKV    ( 5815): <MemoryFile.cpp:104::close> closing fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+D/CoreBackPreview(  523): Window{c30ea9e u0 com.freereels.app/com.dramawave.app.splash.SplashActivity}: Setting back callback null
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f072b09b000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+W/InputManager-JNI(  523): Input channel object 'c30ea9e com.freereels.app/com.dramawave.app.splash.SplashActivity (client)' was disposed without first being removed with the input manager!
+W/cr_AWNetworkFetcherTask( 6148): IOException during downloadToFile.
+W/cr_AWNetworkFetcherTask( 6148): java.io.IOException: Cleartext HTTP traffic to edgedl.me.gvt1.com not permitted
+W/cr_AWNetworkFetcherTask( 6148): 	at com.android.okhttp.HttpHandler$CleartextURLFilter.checkURLPermitted(HttpHandler.java:127)
+W/cr_AWNetworkFetcherTask( 6148): 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:462)
+W/cr_AWNetworkFetcherTask( 6148): 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+W/cr_AWNetworkFetcherTask( 6148): 	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponseCode(HttpURLConnectionImpl.java:542)
+I/MMKV    ( 5815): <MemoryFile.cpp:104::close> closing fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f073c0ee000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0483a0b000], oldPtr [0x7f073c0ee000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+D/NetworkStatsObservers(  523): Unregistering RequestInfo from pid/uid:523/1000(android) for DataUsageRequest [ requestId=17, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3416300 ] accessLevel:3
+D/NetworkStatsObservers(  523): Registering observer for RequestInfo from pid/uid:523/1000(android) for DataUsageRequest [ requestId=18, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=3413068 ] accessLevel:3
+I/ActivityTaskManager(  523): START u0 {cmp=com.freereels.app/com.dramawave.app.splash.SplashAdLoadingActivity} with LAUNCH_MULTIPLE from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+V/WindowManagerShell(  834): Transition requested: android.os.BinderProxy@b4df99f TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.freereels.app/com.dramawave.app.splash.SplashActivity } baseActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashBrandActivity} topActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashAdLoadingActivity} origActivity=null realActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashActivity} numActivities=2 lastActiveTime=163642 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@23beaec} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{39f1eb5 com.dramawave.app.splash.SplashAdLoadingActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+I/ActivityTaskManager(  523): START u0 {cmp=com.freereels.app/com.dramawave.app.MainActivity} with LAUNCH_SINGLE_TASK from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x9d], /data/user/0/com.freereels.app/files/mmkv/Theater_
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f07251b4000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/Theater_]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xab], /data/user/0/com.freereels.app/files/mmkv/Theater_.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f07251b3000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/Theater_.crc]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xb0], /data/user/0/com.freereels.app/files/mmkv/playback_store
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f07251b5000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/playback_store]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x124], /data/user/0/com.freereels.app/files/mmkv/playback_store.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f07251b2000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/playback_store.crc]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xac], /data/user/0/com.freereels.app/files/mmkv/vip_benefits
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f04857da000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/vip_benefits]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xad], /data/user/0/com.freereels.app/files/mmkv/vip_benefits.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f04857d9000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/vip_benefits.crc]
+D/CoreBackPreview(  523): Window{639de1c u0 com.freereels.app/com.dramawave.app.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@38863a1, mPriority=0, mIsAnimationCallback=false}
+I/ActivityTaskManager(  523): Displayed com.freereels.app/com.dramawave.app.MainActivity for user 0: +426ms
+V/WindowManager(  523): Sent Transition #8 createdAt=12-23 15:09:23.861 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.freereels.app/com.dramawave.app.splash.SplashActivity } baseActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashBrandActivity} topActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashAdLoadingActivity} origActivity=null realActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashActivity} numActivities=2 lastActiveTime=163642 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{f1a1804 Task{ce6361a #8 type=standard A=10192:com.freereels.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{cffbb23 com.dramawave.app.splash.SplashAdLoadingActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+V/WindowManager(  523):     info={id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{7c782f0 u0 com.freereels.app/com.dramawave.app.MainActivity)/@0xfa698dd sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5d7b47d u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity)/@0x32d81c7 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+V/WindowManagerShell(  834): onTransitionReady android.os.BinderProxy@b4df99f: {id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{7c782f0 u0 com.freereels.app/com.dramawave.app.MainActivity)/@0xb19694a sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5d7b47d u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity)/@0x12290bb sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+V/WindowManagerShell(  834): Transition doesn't have explicit remote, search filters for match for {id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{7c782f0 u0 com.freereels.app/com.dramawave.app.MainActivity)/@0xb19694a sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5d7b47d u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity)/@0x12290bb sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+V/WindowManagerShell(  834): start default transition animation, info = {id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{7c782f0 u0 com.freereels.app/com.dramawave.app.MainActivity)/@0xb19694a sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=CLOSE f=FILLS_TASK leash=Surface(name=ActivityRecord{5d7b47d u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity)/@0x12290bb sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x12e], /data/user/0/com.freereels.app/files/mmkv/comment_info_
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f04857d7000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/comment_info_]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x12f], /data/user/0/com.freereels.app/files/mmkv/comment_info_.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f04857a1000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/comment_info_.crc]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x131], /data/user/0/com.freereels.app/files/mmkv/ugc_rules
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f04857a0000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ugc_rules]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x132], /data/user/0/com.freereels.app/files/mmkv/ugc_rules.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f048579f000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ugc_rules.crc]
+D/CoreBackPreview(  523): Window{7922996 u0 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity}: Setting back callback null
+W/InputManager-JNI(  523): Input channel object '7922996 com.freereels.app/com.dramawave.app.splash.SplashBrandActivity (client)' was disposed without first being removed with the input manager!
+I/ImeTracker(  523): com.freereels.app:611dc547: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+I/ImeTracker(  523): com.freereels.app:611dc547: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1510): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.freereels.app fieldId=0 fieldName=null extras=null}, false)
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xe3], /data/user/0/com.freereels.app/files/mmkv/un_read_message_info_85889149183
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f075d4e2000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/un_read_message_info_85889149183]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x108], /data/user/0/com.freereels.app/files/mmkv/un_read_message_info_85889149183.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f075d4de000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/un_read_message_info_85889149183.crc]
+W/m.freereels.app( 5815): Cleared Reference was only reachable from finalizer (only reported once)
+I/m.freereels.app( 5815): Background young concurrent copying GC freed 728725(26MB) AllocSpace objects, 30(1468KB) LOS objects, 43% free, 23MB/42MB, paused 2.642ms,204us total 117.184ms
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x57], /data/user/0/com.freereels.app/files/mmkv/SubTabTheater_
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0750333000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/SubTabTheater_]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0xea], /data/user/0/com.freereels.app/files/mmkv/SubTabTheater_.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0750332000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/SubTabTheater_.crc]
+W/thread_watchdog( 5815): type=1400 audit(0.0:72): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f03e0e00000], oldPtr [0x7f0750333000], [/data/user/0/com.freereels.app/files/mmkv/SubTabTheater_]
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0483a0b000], oldPtr [0x7f0483a0b000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+I/MMKV    ( 5815): <MemoryFile.cpp:104::close> closing fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0483a4a000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+I/WVCdm-DrmFactory(  397): [app][com.freereels.app] calling virtual ::ndk::ScopedAStatus wvdrm::hardware::drm::widevine::WVDrmFactory::createDrmPlugin(const Uuid &, const string &, std::shared_ptr< ::aidl::android::hardware::drm::IDrmPlugin> *)
+I/WVCdm-DrmFactory(  397): [app][com.freereels.app] calling virtual ::ndk::ScopedAStatus wvdrm::hardware::drm::widevine::WVDrmFactory::createDrmPlugin(const Uuid &, const string &, std::shared_ptr< ::aidl::android::hardware::drm::IDrmPlugin> *)
+I/init    (    0): Sending signal 9 to service 'vendor.drm-clearkey-service' (pid 6250) process group...
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0474526000], oldPtr [0x7f0483a4a000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0418e00000], oldPtr [0x7f0492ac1000], [/data/user/0/com.freereels.app/files/mmkv/settings]
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0474526000], oldPtr [0x7f0474526000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+I/MMKV    ( 5815): <MemoryFile.cpp:104::close> closing fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f047452d000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+W/thread_watchdog( 5815): type=1400 audit(0.0:73): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/MMKV    ( 5815): <MemoryFile.cpp:104::close> closing fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f073e891000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+I/MagicTether( 5214): [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+I/MagicTether( 5214): [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+I/RegistrationProxy(  523): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+I/RkpdRegistrationBinder( 3541): Key successfully assigned to client
+W/MdmInitializer( 5324): aare: None of the queried APIs are available. Spot.API: ConnectionResult{statusCode=API_UNAVAILABLE, resolution=null, message=null}
+W/MdmInitializer( 5324): 	at aava.onConnectionFailed(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+W/PeoplePU( 5324): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+W/PeoplePU( 5324): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5324): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5324): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5324): 	at android.os.Parcel.readException(Parcel.java:2966)
+W/PeoplePU( 5324): Caused by: android.os.RemoteException: Remote stack trace:
+W/PeoplePU( 5324): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+W/PeoplePU( 5324): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5324): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5324): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5324): 	at android.os.Parcel.readException(Parcel.java:2966)
+W/PeoplePU( 5324): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+W/PeoplePU( 5324): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5324): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5324): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5324): 	at android.os.Parcel.readException(Parcel.java:2966)
+I/PeopleInitIntentOp( 5324): Not initializing debuggability [CONTEXT service_id=5 ]
+I/NetworkRecognitionRnr( 1737): Using pair HTTP connection
+I/A       ( 1737): [Upload] Connected
+I/NetworkRecognitionRnr( 1737): Using pair HTTP connection
+I/A       ( 1737): [Upload] Connected
+E/cr_CronetUrlRequestContext( 1737): Exception in upload method
+W/A       ( 1737): Failed to get connectivityLock in 4000 ms
+W/Role    (  835): Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+W/GmsPipelineLogger( 5324): java.lang.NullPointerException
+I/SemanticLocation( 5214): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+I/SemanticLocation( 5214): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+W/thread_watchdog( 5815): type=1400 audit(0.0:76): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/SemanticLocation( 5214): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+I/SemanticLocation( 5214): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+I/d.process.acore( 1582): Compiler allocated 4139KB to compile android.database.Cursor com.android.providers.contacts.ContactsProvider2.queryLocal(android.net.Uri, java.lang.String[], java.lang.String, java.lang.String[], java.lang.String, long, android.os.CancellationSignal)
+W/NetworkScheduler( 5214): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+I/GCoreUlr( 5214): Unbound from all signal providers.
+I/GCoreUlr( 5214): Unbound from all signal providers.
+W/Role    (  835): Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+I/ActivityTaskManager(  523): START u0 {flg=0x10000000 cmp=com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity (has extras)} with LAUNCH_MULTIPLE from uid 10192 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+V/WindowManagerShell(  834): Transition requested: android.os.BinderProxy@9985908 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.freereels.app/com.dramawave.app.splash.SplashActivity } baseActivity=ComponentInfo{com.freereels.app/com.dramawave.app.MainActivity} topActivity=ComponentInfo{com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity} origActivity=null realActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashActivity} numActivities=2 lastActiveTime=170109 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@52e88a1} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{ff76ac6 com.dramawave.feature.home.detail.DramaSeriesActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x134], /data/user/0/com.freereels.app/files/mmkv/drama_info_
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f074c404000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/drama_info_]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x13b], /data/user/0/com.freereels.app/files/mmkv/drama_info_.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f074c403000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/drama_info_.crc]
+D/ConnectivityService(  523): NetReassign [no changes] [c 0] [a 0] [i 1]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x15b], /data/user/0/com.freereels.app/files/mmkv/video_reward_reporter_
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f072f0ef000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/video_reward_reporter_]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x162], /data/user/0/com.freereels.app/files/mmkv/video_reward_reporter_.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f072f0ee000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/video_reward_reporter_.crc]
+D/CoreBackPreview(  523): Window{88ae0fc u0 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3995a6, mPriority=0, mIsAnimationCallback=false}
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f072f27e000], oldPtr [0x7f0742ab3000], [/data/user/0/com.freereels.app/files/mmkv/user_]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x167], /data/user/0/com.freereels.app/files/mmkv/WalletInfoStore_
+V/WindowManagerShell(  834): onTransitionReady android.os.BinderProxy@9985908: {id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{751c6a0 u0 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity)/@0xa04fa87 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7c782f0 u0 com.freereels.app/com.dramawave.app.MainActivity)/@0x3ddfdb4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+V/WindowManagerShell(  834): Transition doesn't have explicit remote, search filters for match for {id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{751c6a0 u0 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity)/@0xa04fa87 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7c782f0 u0 com.freereels.app/com.dramawave.app.MainActivity)/@0x3ddfdb4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+V/WindowManagerShell(  834): start default transition animation, info = {id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{751c6a0 u0 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity)/@0xa04fa87 sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7c782f0 u0 com.freereels.app/com.dramawave.app.MainActivity)/@0x3ddfdb4 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+I/ActivityTaskManager(  523): Displayed com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity for user 0: +206ms
+V/WindowManager(  523): Sent Transition #9 createdAt=12-23 15:09:30.326 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.freereels.app/com.dramawave.app.splash.SplashActivity } baseActivity=ComponentInfo{com.freereels.app/com.dramawave.app.MainActivity} topActivity=ComponentInfo{com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity} origActivity=null realActivity=ComponentInfo{com.freereels.app/com.dramawave.app.splash.SplashActivity} numActivities=2 lastActiveTime=170109 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{f1a1804 Task{ce6361a #8 type=standard A=10192:com.freereels.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{cdfef83 com.dramawave.feature.home.detail.DramaSeriesActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+V/WindowManager(  523):     info={id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{null m=OPEN f=FILLS_TASK leash=Surface(name=ActivityRecord{751c6a0 u0 com.freereels.app/com.dramawave.feature.home.detail.DramaSeriesActivity)/@0xbaede3d sb=Rect(0, 0 - 0, 0) eb=Rect(0, 0 - 320, 640) d=-1->0 r=-1->0:-1},{null m=TO_BACK f=FILLS_TASK leash=Surface(name=ActivityRecord{7c782f0 u0 com.freereels.app/com.dramawave.app.MainActivity)/@0xfa698dd sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f0742ab3000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/WalletInfoStore_]
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x169], /data/user/0/com.freereels.app/files/mmkv/WalletInfoStore_.crc
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f072f25d000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/WalletInfoStore_.crc]
+I/ImeTracker(  523): com.freereels.app:ca95ef4: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+I/ImeTracker(  523): com.freereels.app:ca95ef4: onCancelled at PHASE_SERVER_SHOULD_HIDE
+I/GoogleInputMethodService( 1510): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.freereels.app fieldId=0 fieldName=null extras=null}, false)
+I/MMKV    ( 5815): <MemoryFile.cpp:104::close> closing fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x4b], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f073e891000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f03cba09000], oldPtr [0x7f073e891000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+D/ConnectivityService(  523): requestNetwork for uid/pid:10132/1737 activeRequest: null callbackRequest: 151 [NetworkRequest [ REQUEST id=151, [ Transports: CELLULAR Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VPN&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.googlequicksearchbox UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+D/ConnectivityService(  523): NetReassign [151 : null → 101] [c 0] [a 10] [i 1]
+D/ConnectivityService(  523): reportNetworkConnectivity(100, false) by 10132
+D/NetworkMonitor/100( 1005): Forcing reevaluation for UID 10132. Dns signal count: 0
+D/NetworkMonitor/100( 1005): PROBE_DNS connectivitycheck.gstatic.com 15ms OK 142.251.150.120,2001:4860:4826:7800::
+D/NetworkMonitor/100( 1005): PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=51ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 23 Dec 2026 15:09:31 GMT], X-Android-Received-Millis=[1798038571021], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798038571007]}
+D/NetworkMonitor/100( 1005): PROBE_HTTPS https://www.google.com/generate_204 time=55ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 23 Dec 2026 15:09:31 GMT], X-Android-Received-Millis=[1798038571036], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798038571021]}
+D/NetworkMonitor/100( 1005): isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=89ms
+D/ConnectivityService(  523): [100 WIFI] validation passed
+W/thread_watchdog( 5815): type=1400 audit(0.0:77): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f03cba09000], oldPtr [0x7f03cba09000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+I/MMKV    ( 5815): <MemoryFile.cpp:104::close> closing fd[0x4b], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x4b], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f072f25b000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+E/NetworkScheduler.ATC( 5214): Called cancelTask for already completed task com.google.android.gms/.measurement.PackageMeasurementTaskService{u=0 tag="Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG" trigger=window{start=0s,end=2s,earliest=0s,latest=1s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=0s last_run=0s exec_window_multiplier=1.0000 jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} :1 [CONTEXT service_id=218 ]
+E/NetworkScheduler.ATC( 5214): Called cancelTask for already completed task com.google.android.gms/.measurement.PackageMeasurementTaskService{u=0 tag="Measurement.PackageMeasurementTaskService.UPLOAD_TASK_TAG" trigger=window{start=0s,end=2s,earliest=0s,latest=1s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED] scheduled=0s last_run=0s exec_window_multiplier=1.0000 jid=N/A status=ACTIVE retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} :1 [CONTEXT service_id=218 ]
+W/thread_watchdog( 5815): type=1400 audit(0.0:78): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/thread_watchdog( 5815): type=1400 audit(0.0:79): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/thread_watchdog( 5815): type=1400 audit(0.0:80): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+E/A       ( 1737): Task 255 failed or timed out. Client 7641204828227859 disconnecting from SearchService!
+E/A       ( 1737): java.util.concurrent.CancellationException: Task was cancelled.
+E/BgTaskExecutorImpl( 1737): java.util.concurrent.CancellationException: Task was cancelled.
+E/A       ( 1737): Task 255 failed or timed out. Client 7641204828227865 disconnecting from SearchService!
+E/A       ( 1737): java.util.concurrent.CancellationException: Task was cancelled.
+E/BgTaskExecutorImpl( 1737): java.util.concurrent.CancellationException: Task was cancelled.
+I/MMKV    ( 5815): <MemoryFile.cpp:104::close> closing fd[0x4b], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:98::open> open fd[0x4b], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+I/MMKV    ( 5815): <MemoryFile.cpp:203::mmap> mmap to address [0x7f072f25b000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+W/thread_watchdog( 5815): type=1400 audit(0.0:81): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/thread_watchdog( 5815): type=1400 audit(0.0:82): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/thread_watchdog( 5815): type=1400 audit(0.0:83): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/thread_watchdog( 5815): type=1400 audit(0.0:84): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/DialerOmtpVvmCarrierConfigHelper( 2595): com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+W/thread_watchdog( 5815): type=1400 audit(0.0:86): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/app_process( 6431): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+W/app_process( 6431): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+D/UiAutomationConnection( 6431): Created on user UserHandle{0}
+W/WindowMagnificationMgr(  523): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+W/WindowMagnificationMgr(  523): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+W/WindowMagnificationMgr(  523): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+I/NgaEntryPointEventSendr( 1601): setupConnection
+I/NgaEntryPointEventSendr( 1601): State changed: Disconnected => Connecting
+I/NgaEntryPointEventSendr( 1601): onServiceConnected
+I/NgaEntryPointEventSendr( 1601): State changed: Connecting => Ready
+I/NgaEntryPointEventSendr( 1601): State changed: Ready => Disconnected (onOpaDisconnected)
+W/thread_watchdog( 5815): type=1400 audit(0.0:90): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/DialerPreOMigrationHandler( 2595): com.android.voicemail.impl.PreOMigrationHandler.migrate:76 ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} already migrated [CONTEXT enable_persistent_logger=true ]
+I/DialerActivationTask( 2595): com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:292 VVM content provider configured - vvm_type_cvvm PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+I/DialerOmtpVvmCarrierConfigHelper( 2595): com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_ACTIVATING PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+W/thread_watchdog( 5815): type=1400 audit(0.0:91): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/thread_watchdog( 5815): type=1400 audit(0.0:92): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
