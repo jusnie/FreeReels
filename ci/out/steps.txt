@@ -79,3 +79,13 @@ feed dump 2: Settings | Search settings | Battery | 100% | Storage | 40% used - 
 sheet dump 2: Storage | Navigate up | 3.2 GB used | 8.0 GB total | Free up space | Go to Files app to manage and free up space | Trash | 0 B | System | 2.3 GB | Documents & other | 0 B | Games | 0 B | activity=com.android.settings/.SubSettings
 sheet fallback tap | activity=com.google.android.documentsui/com.android.documentsui.files.FilesActivity
 after tap: Audio | Large files | This week | Audio | List view | Show roots | Audio | Search | More options | No items | activity=com.google.android.documentsui/com.android.documentsui.files.FilesActivity
+launched | activity=com.freereels.app/com.dramawave.app.MainActivity
+dialogs dismissed | activity=com.freereels.app/com.dramawave.app.MainActivity
+feed dump 0: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+sheet dump 0: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+feed dump 1: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+sheet dump 1: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+feed dump 2: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+sheet dump 2: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+sheet fallback tap | activity=com.freereels.app/com.dramawave.app.MainActivity
+after tap: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity

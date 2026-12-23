@@ -1,15 +1,7 @@
-  bash arg: -p
-  bash arg: com.freereels.app
-  bash arg: -c
-  bash arg: android.intent.category.LAUNCHER
-  bash arg: 1
-args: [-p, com.freereels.app, -c, android.intent.category.LAUNCHER, 1]
- arg: "-p"
- arg: "com.freereels.app"
- arg: "-c"
- arg: "android.intent.category.LAUNCHER"
- arg: "1"
-data="com.freereels.app"
-data="android.intent.category.LAUNCHER"
-Events injected: 1
-## Network stats: elapsed time=89ms (0ms mobile, 0ms wifi, 89ms not connected)
+Starting: Intent { cmp=com.freereels.app/com.dramawave.app.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.freereels.app/com.dramawave.app.MainActivity
+TotalTime: 1979
+WaitTime: 1998
+Complete

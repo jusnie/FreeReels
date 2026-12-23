@@ -1,29 +1,10 @@
-(47, 658, 244, 978) click=1 cls=TextView text='Calendar' desc='Calendar' id=com.google.android.apps.nexuslauncher:id/icon
-(244, 658, 442, 978) click=1 cls=TextView text='Camera' desc='Camera' id=com.google.android.apps.nexuslauncher:id/icon
-(442, 658, 639, 978) click=1 cls=TextView text='Chrome' desc='Chrome' id=com.google.android.apps.nexuslauncher:id/icon
-(639, 658, 836, 978) click=1 cls=TextView text='Clock' desc='Clock' id=com.google.android.apps.nexuslauncher:id/icon
-(836, 658, 1033, 978) click=1 cls=TextView text='Contacts' desc='Contacts' id=com.google.android.apps.nexuslauncher:id/icon
-(47, 978, 244, 1298) click=1 cls=TextView text='Drive' desc='Drive' id=com.google.android.apps.nexuslauncher:id/icon
-(244, 978, 442, 1298) click=1 cls=TextView text='Files' desc='Files' id=com.google.android.apps.nexuslauncher:id/icon
-(442, 978, 639, 1298) click=1 cls=TextView text='FreeReels' desc='FreeReels' id=com.google.android.apps.nexuslauncher:id/icon
-(639, 978, 836, 1298) click=1 cls=TextView text='Gmail' desc='Gmail' id=com.google.android.apps.nexuslauncher:id/icon
-(836, 978, 1033, 1298) click=1 cls=TextView text='Google' desc='Google' id=com.google.android.apps.nexuslauncher:id/icon
-(47, 1298, 244, 1618) click=1 cls=TextView text='Maps' desc='Maps' id=com.google.android.apps.nexuslauncher:id/icon
-(244, 1298, 442, 1618) click=1 cls=TextView text='Messages' desc='Messages' id=com.google.android.apps.nexuslauncher:id/icon
-(442, 1298, 639, 1618) click=1 cls=TextView text='Phone' desc='Phone' id=com.google.android.apps.nexuslauncher:id/icon
-(639, 1298, 836, 1618) click=1 cls=TextView text='Photos' desc='Photos' id=com.google.android.apps.nexuslauncher:id/icon
-(836, 1298, 1033, 1618) click=1 cls=TextView text='Settings' desc='Settings' id=com.google.android.apps.nexuslauncher:id/icon
-(47, 1618, 244, 1920) click=1 cls=TextView text='TMoble' desc='TMoble' id=com.google.android.apps.nexuslauncher:id/icon
-(244, 1618, 442, 1920) click=1 cls=TextView text='YouTube' desc='YouTube' id=com.google.android.apps.nexuslauncher:id/icon
-(442, 1618, 639, 1920) click=1 cls=TextView text='YT Music' desc='YT Music' id=com.google.android.apps.nexuslauncher:id/icon
-(47, 275, 244, 539) click=1 cls=TextView text='Settings' desc='Settings' id=com.google.android.apps.nexuslauncher:id/icon
-(244, 275, 441, 539) click=1 cls=TextView text='Photos' desc='Photos' id=com.google.android.apps.nexuslauncher:id/icon
-(441, 275, 638, 539) click=1 cls=TextView text='Clock' desc='Clock' id=com.google.android.apps.nexuslauncher:id/icon
-(638, 275, 835, 539) click=1 cls=TextView text='Gmail' desc='Gmail' id=com.google.android.apps.nexuslauncher:id/icon
-(835, 275, 1033, 539) click=1 cls=TextView text='YouTube' desc='YouTube' id=com.google.android.apps.nexuslauncher:id/icon
-(73, 85, 1007, 258) click=0 cls=FrameLayout text='' desc='Search' id=com.google.android.apps.nexuslauncher:id/search_container_all_apps
-(84, 106, 216, 238) click=1 cls=ImageView text='' desc='Google app' id=com.google.android.apps.nexuslauncher:id/g_icon
-(227, 96, 853, 248) click=1 cls=EditText text='Search apps, web and more' desc='' id=com.google.android.apps.nexuslauncher:id/input
-(732, 106, 864, 238) click=1 cls=ImageView text='' desc='Voice search' id=com.google.android.apps.nexuslauncher:id/mic_icon
-(864, 106, 996, 238) click=1 cls=ImageButton text='' desc='Google Lens' id=com.google.android.apps.nexuslauncher:id/lens_icon
-(0, 66, 1080, 1854) click=0 cls=View text='' desc='Home' id=
+(0, 588, 64, 640) click=1 cls=FrameLayout text='' desc='For You' id=
+(13, 621, 50, 635) click=0 cls=TextView text='For You' desc='' id=com.freereels.app:id/navigation_bar_item_small_label_view
+(64, 588, 128, 640) click=0 cls=FrameLayout text='' desc='Home' id=
+(81, 621, 110, 635) click=0 cls=TextView text='Home' desc='' id=com.freereels.app:id/navigation_bar_item_large_label_view
+(128, 588, 192, 640) click=1 cls=FrameLayout text='' desc='Rewards' id=
+(139, 621, 180, 635) click=0 cls=TextView text='Rewards' desc='' id=com.freereels.app:id/navigation_bar_item_small_label_view
+(192, 588, 256, 640) click=1 cls=FrameLayout text='' desc='My Saved' id=
+(201, 621, 247, 635) click=0 cls=TextView text='My Saved' desc='' id=com.freereels.app:id/navigation_bar_item_small_label_view
+(256, 588, 320, 640) click=1 cls=FrameLayout text='' desc='Profile' id=
+(273, 621, 303, 635) click=0 cls=TextView text='Profile' desc='' id=com.freereels.app:id/navigation_bar_item_small_label_view

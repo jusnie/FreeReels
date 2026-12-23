@@ -1,1 +1,1 @@
-      topResumedActivity=ActivityRecord{da977fe u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+    topResumedActivity=ActivityRecord{e86c725 u0 com.freereels.app/com.dramawave.app.MainActivity t8}

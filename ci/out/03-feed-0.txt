@@ -1,12 +1,10 @@
-(93, 67, 1031, 297) click=1 cls=ViewGroup text='' desc='' id=
-(93, 125, 1031, 177) click=1 cls=TextView text='Wed, Dec 23' desc='Wed, Dec 23' id=com.google.android.apps.nexuslauncher:id/date
-(0, 66, 1080, 1854) click=0 cls=View text='' desc='Home' id=
-(68, 1393, 225, 1570) click=1 cls=TextView text='Phone' desc='Phone' id=
-(265, 1393, 422, 1570) click=1 cls=TextView text='Messages' desc='Messages' id=
-(462, 1393, 619, 1570) click=1 cls=TextView text='FreeReels' desc='Predicted app: FreeReels' id=
-(659, 1393, 816, 1570) click=1 cls=TextView text='Chrome' desc='Chrome' id=
-(856, 1393, 1012, 1570) click=1 cls=TextView text='Camera' desc='Camera' id=
-(67, 1632, 1012, 1805) click=1 cls=FrameLayout text='' desc='Search' id=com.google.android.apps.nexuslauncher:id/search_container_hotseat
-(78, 1652, 210, 1784) click=1 cls=ImageView text='' desc='Google app' id=com.google.android.apps.nexuslauncher:id/g_icon
-(737, 1632, 869, 1805) click=1 cls=ImageView text='' desc='Voice search' id=com.google.android.apps.nexuslauncher:id/mic_icon
-(869, 1632, 1001, 1805) click=1 cls=ImageButton text='' desc='Google Lens' id=com.google.android.apps.nexuslauncher:id/lens_icon
+(0, 588, 64, 640) click=1 cls=FrameLayout text='' desc='For You' id=
+(13, 621, 50, 635) click=0 cls=TextView text='For You' desc='' id=com.freereels.app:id/navigation_bar_item_small_label_view
+(64, 588, 128, 640) click=0 cls=FrameLayout text='' desc='Home' id=
+(81, 621, 110, 635) click=0 cls=TextView text='Home' desc='' id=com.freereels.app:id/navigation_bar_item_large_label_view
+(128, 588, 192, 640) click=1 cls=FrameLayout text='' desc='Rewards' id=
+(139, 621, 180, 635) click=0 cls=TextView text='Rewards' desc='' id=com.freereels.app:id/navigation_bar_item_small_label_view
+(192, 588, 256, 640) click=1 cls=FrameLayout text='' desc='My Saved' id=
+(201, 621, 247, 635) click=0 cls=TextView text='My Saved' desc='' id=com.freereels.app:id/navigation_bar_item_small_label_view
+(256, 588, 320, 640) click=1 cls=FrameLayout text='' desc='Profile' id=
+(273, 621, 303, 635) click=0 cls=TextView text='Profile' desc='' id=com.freereels.app:id/navigation_bar_item_small_label_view
