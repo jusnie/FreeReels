@@ -84,7 +84,8 @@ jobs:
         run: |
           cd ci/out
           # keep only small, readable evidence
-          rm -f logcat.txt _listing.txt
+          rm -f logcat.txt _listing.txt ui.xml
+          ls -la
           cd ../..
           git config user.name "ci-evidence"
           git config user.email "ci-evidence@users.noreply.github.com"

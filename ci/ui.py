@@ -68,6 +68,11 @@ def dump(tag):
             'bounds': (x1, y1, x2, y2),
             'center': ((x1 + x2) // 2, (y1 + y2) // 2),
         })
+    with open(f'{OUT}/{tag}.txt', 'w') as f:
+        for n in nodes:
+            if n['text'] or n['desc'] or n['clickable']:
+                f.write(f"{n['bounds']} click={int(n['clickable'])} "
+                        f"cls={n['cls'].split('.')[-1]} text={n['text']!r} desc={n['desc']!r} id={n['id']}\n")
     labels = [f"{n['text'] or n['desc']}" for n in nodes if n['text'] or n['desc']]
     print(f"[dump] {tag}: {len(nodes)} nodes; labels={labels[:40]}")
     return nodes
@@ -121,21 +126,21 @@ def current_activity():
 
 def dismiss_dialogs(rounds=5):
     """Tap common consent/notice buttons; fall back to BACK."""
-    labels = r'^(ok|okay|got it|i agree|agree|accept|allow|continue|confirm|thank you!?|知道了|确定|同意|继续)$'
+    labels = (r'^(ok|okay|got it|i agree|agree|accept|allow|allow all the time|'
+              r'while using the app|only this time|continue|confirm|thank you!?|'
+              r'知道了|确定|同意|继续|允许)$')
     for i in range(rounds):
         nodes = dump(f'dismiss-{i}')
         if not nodes:
-            return
+            time.sleep(2)
+            continue
         target = find(nodes, labels, clickable_only=True) or find(nodes, labels)
         if target:
-            tap_node(target, f'dismiss round {i}')
+            act = current_activity()
+            tap_node(target, f'dismiss round {i} [{act}]')
             time.sleep(2.0)
             continue
-        if i == 0:
-            adb('shell', 'input', 'keyevent', '4')  # BACK
-            time.sleep(1.5)
-        else:
-            return
+        return
 
 
 def player_evidence():
