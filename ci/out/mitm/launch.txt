@@ -1,0 +1,7 @@
+Starting: Intent { cmp=com.freereels.app/com.dramawave.app.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.freereels.app/com.dramawave.app.MainActivity
+TotalTime: 3204
+WaitTime: 3214
+Complete

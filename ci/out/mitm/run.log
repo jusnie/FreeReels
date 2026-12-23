@@ -1,0 +1,23 @@
+=== mitm probe Wed Dec 23 18:18:42 UTC 2026 ===
+=== start mitmproxy ===
+ca: present
+=== trust CA in the system store ===
+ca_hash=c8750f0d
+adb: error: failed to copy '/home/runner/.mitmproxy/mitmproxy-ca-cert.pem' to '/system/etc/security/cacerts/c8750f0d.0': remote couldn't create file: Read-only file system
+chmod: /system/etc/security/cacerts/c8750f0d.0: No such file or directory
+ls: /system/etc/security/cacerts/c8750f0d.0: No such file or directory
+=== reboot so the CA is picked up ===
+boot_completed=1
+=== network ===
+default via 10.0.2.2 dev eth0 
+10.0.0.0/8 dev eth0 proto kernel scope link src 10.0.2.15 
+10.0.2.0/24 dev wlan0 proto kernel scope link src 10.0.2.16 
+10.0.2.2:8080
+=== install + launch ===
+Success
+    topResumedActivity=ActivityRecord{f021c0e u0 com.freereels.app/com.dramawave.app.MainActivity t7}
+=== clear proxy ===
+=== flow summary ===
+lines=96
+24
+     24 204

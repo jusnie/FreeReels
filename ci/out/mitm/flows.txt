@@ -1,0 +1,96 @@
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://play.googleapis.com/generate_204
+    headers: {"Connection": "close", "Host": "play.googleapis.com", "Accept-Encoding": "gzip"}
+<<< 204 http://play.googleapis.com/generate_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://play.googleapis.com/generate_204
+    headers: {"Connection": "close", "Host": "play.googleapis.com", "Accept-Encoding": "gzip"}
+<<< 204 http://play.googleapis.com/generate_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://play.googleapis.com/generate_204
+    headers: {"Connection": "close", "Host": "play.googleapis.com", "Accept-Encoding": "gzip"}
+<<< 204 http://play.googleapis.com/generate_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://play.googleapis.com/generate_204
+    headers: {"Connection": "close", "Host": "play.googleapis.com", "Accept-Encoding": "gzip"}
+<<< 204 http://play.googleapis.com/generate_204
+    resp: 
+>>> GET http://www.google.com/gen_204
+    headers: {"Connection": "close", "Host": "www.google.com", "Accept-Encoding": "gzip"}
+<<< 204 http://www.google.com/gen_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://play.googleapis.com/generate_204
+    headers: {"Connection": "close", "Host": "play.googleapis.com", "Accept-Encoding": "gzip"}
+<<< 204 http://play.googleapis.com/generate_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://play.googleapis.com/generate_204
+    headers: {"Connection": "close", "Host": "play.googleapis.com", "Accept-Encoding": "gzip"}
+<<< 204 http://play.googleapis.com/generate_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://www.google.com/gen_204
+    headers: {"Connection": "close", "Host": "www.google.com", "Accept-Encoding": "gzip"}
+<<< 204 http://www.google.com/gen_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://play.googleapis.com/generate_204
+    headers: {"Connection": "close", "Host": "play.googleapis.com", "Accept-Encoding": "gzip"}
+<<< 204 http://play.googleapis.com/generate_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://www.google.com/gen_204
+    headers: {"Connection": "close", "Host": "www.google.com", "Accept-Encoding": "gzip"}
+<<< 204 http://www.google.com/gen_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://play.googleapis.com/generate_204
+    headers: {"Connection": "close", "Host": "play.googleapis.com", "Accept-Encoding": "gzip"}
+<<< 204 http://play.googleapis.com/generate_204
+    resp: 
+>>> GET http://connectivitycheck.gstatic.com/generate_204
+    headers: {"Connection": "close", "Host": "connectivitycheck.gstatic.com", "Accept-Encoding": "gzip"}
+<<< 204 http://connectivitycheck.gstatic.com/generate_204
+    resp: 
+>>> GET http://www.google.com/gen_204
+    headers: {"Connection": "close", "Host": "www.google.com", "Accept-Encoding": "gzip"}
+<<< 204 http://www.google.com/gen_204
+    resp: 
