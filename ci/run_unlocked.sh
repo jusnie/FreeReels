@@ -29,7 +29,10 @@ for i in $(seq 1 14); do
   sleep 5
 done
 echo "http_ok=$HTTP_OK" >> "$OUT/network.txt"
-API_PROBE=$(adb shell 'printf "GET / HTTP/1.0\r\nHost: apiv2.free-reels.com\r\n\r\n" | toybox nc apiv2.free-reels.com 80' 2>&1 | head -3)
+API_PROBE=$(adb shell 'toybox nc -w 5 apiv2.free-reels.com 443 </dev/null; echo tcp_rc=$?' 2>&1 | tail -2)
+echo "api_tcp: $API_PROBE" >> "$OUT/network.txt"
+DNS_PROBE=$(adb shell 'getent hosts apiv2.free-reels.com || toybox nslookup apiv2.free-reels.com' 2>&1 | head -3)
+echo "api_dns: $DNS_PROBE" >> "$OUT/network.txt"
 echo "api_probe: $API_PROBE" >> "$OUT/network.txt"
 adb shell wm size >> "$OUT/network.txt" 2>&1
 tail -12 "$OUT/network.txt"

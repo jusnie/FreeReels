@@ -46,8 +46,6 @@ PATCHES = [
      'EmulatorNoticeDialog.B0 (security/emulator check) -> Boolean.FALSE (not blocked)'),
     ('classes11.dex', 8026616, 2, '38001100', '11000000',
      'EmulatorNoticeDialog.B0 -> return-object (chained with the sget-object above)'),
-    ('classes10.dex', 7385756, 0, '6200e53f', '12100f00',
-     'SignatureValidationStatus.isAllowed() -> always true (mod signature)'),
     ('classes11.dex', 8027300, 0, '1a0078c3', '0e000000',
      'EmulatorNoticeDialog.F4 -> return-void (no "use a real device" block/exit)'),
     ('classes12.dex', 8122312, 79, 'd80303ff', '280a0000',
