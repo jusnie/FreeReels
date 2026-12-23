@@ -1,0 +1,4 @@
+default via 10.0.2.2 dev eth0 
+10.0.0.0/8 dev eth0 proto kernel scope link src 10.0.2.15 
+10.0.2.0/24 dev wlan0 proto kernel scope link src 10.0.2.16 
+probe 1: HTTP/1.0 204 No Content

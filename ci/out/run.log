@@ -1009,3 +1009,114 @@ drwxr-xr-x 4 runner runner   4096 Dec 23 15:45 ..
 -rw-r--r-- 1 runner runner  57973 Dec 23 15:47 run.log
 -rw-r--r-- 1 runner runner  12074 Dec 23 15:47 steps.txt
 -rw-r--r-- 1 runner runner    100 Dec 23 15:43 verdict.txt
+=== run Wed Dec 23 18:08:36 UTC 2026 ===
+=== install ===
+install_rc=0
+Performing Streamed Install
+Success
+install_rc=0
+=== network ===
+probe 1: HTTP/1.0 204 No Content
+Content-Length: 0
+Cross-Origin-Resource-Policy: cross-origin
+Date: Wed, 23 Dec 2026 18:09:05 GMT
+
+rc=0
+http_ok=1
+api_tcp: tcp_rc=0
+api_dns: /system/bin/sh: getent: inaccessible or not found
+toybox: Unknown command nslookup (see "toybox --help")
+api_probe: tcp_rc=0
+Physical size: 320x640
+=== launch ===
+    topResumedActivity=ActivityRecord{1420509 u0 com.freereels.app/com.dramawave.app.MainActivity t8}
+[shot] 01-launch rc=0 bytes=9956 
+--- launched | activity=com.freereels.app/com.dramawave.app.MainActivity
+[diag] launch: 258 lines -> ci/out/diag-launch.txt
+[dump] dismiss-0: 44 nodes; labels=['For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+[shot] 02-after-dismiss rc=0 bytes=9912 
+--- dialogs dismissed | activity=com.freereels.app/com.dramawave.app.MainActivity
+[diag] after-dismiss: 258 lines -> ci/out/diag-after-dismiss.txt
+[dump] 03-feed-0: 44 nodes; labels=['For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- feed dump 0: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[wm] 320 640
+[tap] bottom-left info block (0) (80,320)
+[shot] 04-after-entry-0 rc=0 bytes=9724 
+[dump] 05-sheet-0: 44 nodes; labels=['For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- sheet dump 0: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[dump] 03-feed-1: 44 nodes; labels=['For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- feed dump 1: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[wm] 320 640
+[tap] bottom-left info block (1) (80,320)
+[shot] 04-after-entry-1 rc=0 bytes=9724 
+[dump] 05-sheet-1: 44 nodes; labels=['For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- sheet dump 1: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[dump] 03-feed-2: 44 nodes; labels=['For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- feed dump 2: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[wm] 320 640
+[tap] bottom-left info block (2) (80,320)
+[shot] 04-after-entry-2 rc=0 bytes=9724 
+[dump] 05-sheet-2: 44 nodes; labels=['For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- sheet dump 2: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[tap] sheet fallback tap (540,1400)
+--- sheet fallback tap | activity=com.freereels.app/com.dramawave.app.MainActivity
+[shot] 06-after-episode-tap rc=0 bytes=9489 
+[dump] 07-after-episode-tap: 44 nodes; labels=['For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- after tap: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+Traceback (most recent call last):
+  File "<stdin>", line 79, in <module>
+  File "/home/runner/work/FreeReels/FreeReels/ci/ui.py", line 191, in player_evidence
+    with open(f'{OUT}/applog-{tag}.txt', 'w') as f:
+                              ^^^
+NameError: name 'tag' is not defined. Did you mean: 'tap'?
+=== artifacts ===
+total 868
+drwxr-xr-x 2 runner runner   4096 Dec 23 18:11 .
+drwxr-xr-x 4 runner runner   4096 Dec 23 18:09 ..
+-rw-r--r-- 1 runner runner   9956 Dec 23 18:09 01-launch.png
+-rw-r--r-- 1 runner runner   9912 Dec 23 18:09 02-after-dismiss.png
+-rw-r--r-- 1 runner runner    979 Dec 23 18:10 03-feed-0.txt
+-rw-r--r-- 1 runner runner  15992 Dec 23 18:10 03-feed-0.xml
+-rw-r--r-- 1 runner runner    979 Dec 23 18:10 03-feed-1.txt
+-rw-r--r-- 1 runner runner  15992 Dec 23 18:10 03-feed-1.xml
+-rw-r--r-- 1 runner runner    979 Dec 23 18:10 03-feed-2.txt
+-rw-r--r-- 1 runner runner  15992 Dec 23 18:10 03-feed-2.xml
+-rw-r--r-- 1 runner runner   1138 Dec 23 18:07 03-feed.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 18:07 03-feed.xml
+-rw-r--r-- 1 runner runner   9724 Dec 23 18:10 04-after-entry-0.png
+-rw-r--r-- 1 runner runner   9724 Dec 23 18:10 04-after-entry-1.png
+-rw-r--r-- 1 runner runner   9724 Dec 23 18:10 04-after-entry-2.png
+-rw-r--r-- 1 runner runner 206856 Dec 23 18:07 04-episode-sheet.png
+-rw-r--r-- 1 runner runner   1138 Dec 23 18:07 05-episode-sheet.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 18:07 05-episode-sheet.xml
+-rw-r--r-- 1 runner runner    979 Dec 23 18:10 05-sheet-0.txt
+-rw-r--r-- 1 runner runner  15992 Dec 23 18:10 05-sheet-0.xml
+-rw-r--r-- 1 runner runner    979 Dec 23 18:10 05-sheet-1.txt
+-rw-r--r-- 1 runner runner  15992 Dec 23 18:10 05-sheet-1.xml
+-rw-r--r-- 1 runner runner    979 Dec 23 18:10 05-sheet-2.txt
+-rw-r--r-- 1 runner runner  15992 Dec 23 18:10 05-sheet-2.xml
+-rw-r--r-- 1 runner runner   9489 Dec 23 18:11 06-after-episode-tap.png
+-rw-r--r-- 1 runner runner    979 Dec 23 18:11 07-after-episode-tap.txt
+-rw-r--r-- 1 runner runner  15992 Dec 23 18:11 07-after-episode-tap.xml
+-rw-r--r-- 1 runner runner   3961 Dec 23 18:07 08-player.png
+-rw-r--r-- 1 runner runner    102 Dec 23 18:09 activity-launch.txt
+-rw-r--r-- 1 runner runner  77086 Dec 23 18:10 applog-after-dismiss.txt
+-rw-r--r-- 1 runner runner  75259 Dec 23 18:09 applog-launch.txt
+-rw-r--r-- 1 runner runner      0 Dec 23 18:09 crash.txt
+-rw-r--r-- 1 runner runner  46845 Dec 23 18:10 diag-after-dismiss.txt
+-rw-r--r-- 1 runner runner  42258 Dec 23 18:09 diag-launch.txt
+-rw-r--r-- 1 runner runner    979 Dec 23 18:09 dismiss-0.txt
+-rw-r--r-- 1 runner runner  15992 Dec 23 18:09 dismiss-0.xml
+-rw-r--r-- 1 runner runner    446 Dec 23 18:07 dismiss-1.txt
+-rw-r--r-- 1 runner runner   4061 Dec 23 18:07 dismiss-1.xml
+-rw-r--r-- 1 runner runner   1138 Dec 23 18:07 dismiss-2.txt
+-rw-r--r-- 1 runner runner  11853 Dec 23 18:07 dismiss-2.xml
+-rw-r--r-- 1 runner runner   6703 Dec 23 18:07 evidence-logcat_player.txt
+-rw-r--r-- 1 runner runner   7538 Dec 23 18:07 evidence-media_session.txt
+-rw-r--r-- 1 runner runner   3078 Dec 23 18:07 evidence-surface_list.txt
+-rw-r--r-- 1 runner runner     49 Dec 23 18:08 install.txt
+-rw-r--r-- 1 runner runner    202 Dec 23 18:09 launch.txt
+-rw-r--r-- 1 runner runner    477 Dec 23 18:09 network.txt
+-rw-r--r-- 1 runner runner  65127 Dec 23 18:11 run.log
+-rw-r--r-- 1 runner runner  13470 Dec 23 18:11 steps.txt
+-rw-r--r-- 1 runner runner    100 Dec 23 18:07 verdict.txt

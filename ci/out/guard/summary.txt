@@ -1,0 +1,13 @@
+--- labels ---
+For You
+For assistance, you may contact us at
+Home
+My Saved
+Network Diagnosis
+Network connection error. Please check your network settings.
+Profile
+Rewards
+Try again
+net@free-reels.com
+--- auth failures ---
+18

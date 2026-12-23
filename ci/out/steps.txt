@@ -99,3 +99,13 @@ feed dump 2: For You | For You | Home | Home | Rewards | Rewards | My Saved | My
 sheet dump 2: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
 sheet fallback tap | activity=com.freereels.app/com.dramawave.app.MainActivity
 after tap: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+launched | activity=com.freereels.app/com.dramawave.app.MainActivity
+dialogs dismissed | activity=com.freereels.app/com.dramawave.app.MainActivity
+feed dump 0: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+sheet dump 0: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+feed dump 1: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+sheet dump 1: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+feed dump 2: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+sheet dump 2: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+sheet fallback tap | activity=com.freereels.app/com.dramawave.app.MainActivity
+after tap: For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity

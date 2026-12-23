@@ -1,20 +1,20 @@
 $ adb shell ping -c 2 -W 3 8.8.8.8 -> ['PING 8.8.8.8 (8.8.8.8) 56(84) bytes of data.', '']
 $ adb shell getprop net.dns1 -> ['8.8.8.8']
 $ adb shell settings get global airplane_mode_on -> ['0']
-$ adb shell dumpsys connectivity -> ['NetworkProviders for:', '  3: PhoneSwitcherNetworkRequstListener']
-pid=4394
+$ adb shell dumpsys connectivity -> ['NetworkProviders for:', '  1: VcnNetworkProvider']
+pid=4228 4445 4573
 $ adb shell dumpsys activity top
 TASK null id=7 userId=0 displayId=0(type=INTERNAL)
-  ACTIVITY com.google.android.apps.nexuslauncher/.NexusLauncherActivity 52c3c47 pid=1107 userId=0 uid=10169 displayId=0(type=INTERNAL)
-    Local Activity 1e53a24 State:
+  ACTIVITY com.google.android.apps.nexuslauncher/.NexusLauncherActivity 108ffc7 pid=1081 userId=0 uid=10169 displayId=0(type=INTERNAL)
+    Local Activity 8d36e30 State:
       mResumed=false mStopped=true mFinished=false
       mIsInMultiWindowMode=false mIsInPictureInPictureMode=false
       mChangingConfigurations=false
       mCurrentConfig={1.0 310mcc260mnc [en_US] ldltr sw320dp w320dp h616dp 160dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 320, 640) mAppBounds=Rect(0, 0 - 320, 640) mMaxBounds=Rect(0, 0 - 320, 640) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mDisplayWindowingMode=fullscreen mActivityType=home mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.3 fontWeightAdjustment=0}
       mLoadersStarted=true
       FragmentManager misc state:
-        mHost=android.app.Activity$HostCallbacks@9f27959
-        mContainer=android.app.Activity$HostCallbacks@9f27959
+        mHost=android.app.Activity$HostCallbacks@fdd0b40
+        mContainer=android.app.Activity$HostCallbacks@fdd0b40
         mCurState=3 mStateSaved=true mDestroyed=false
     ViewRoot:
       mAdded=true
@@ -41,12 +41,12 @@ TASK null id=7 userId=0 displayId=0(type=INTERNAL)
       android.view.ViewRootImpl$ImeInputStage: mQueueLength=0
       android.view.ViewRootImpl$NativePostImeInputStage: mQueueLength=0
       android.view.ViewRootImpl$WindowInputEventReceiver
-       mInputChannel: 54f6cc6 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)
+       mInputChannel: f97ff3d com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)
        mSeqMap: {}
        mReceiverPtr:
         mInputConsumer:
           mResampleTouch = true
-          mChannel = 54f6cc6 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)
+          mChannel = f97ff3d com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)
           mMsgDeferred: false
           Batches:
               <empty>
@@ -61,37 +61,37 @@ TASK null id=7 userId=0 displayId=0(type=INTERNAL)
         
     Choreographer:
       mFrameScheduled=false
-      mLastFrameTime=65501 (43565 ms ago)
+      mLastFrameTime=76368 (36391 ms ago)
     InsetsController:
       InsetsState
         mDisplayFrame=Rect(0, 0 - 320, 
 $ adb shell dumpsys gfxinfo com.freereels.app
 Applications Graphics Acceleration Info:
-Uptime: 109085 Realtime: 109085
+Uptime: 112778 Realtime: 112778
 
-** Graphics info for pid 4394 [com.freereels.app] **
+** Graphics info for pid 4228 [com.freereels.app] **
 
-Stats since: 55010055578ns
-Total frames rendered: 10
-Janky frames: 10 (100.00%)
-Janky frames (legacy): 4 (40.00%)
-50th percentile: 17ms
-90th percentile: 3150ms
-95th percentile: 3150ms
-99th percentile: 3150ms
+Stats since: 58990751684ns
+Total frames rendered: 7
+Janky frames: 5 (71.43%)
+Janky frames (legacy): 5 (71.43%)
+50th percentile: 89ms
+90th percentile: 600ms
+95th percentile: 600ms
+99th percentile: 600ms
 Number Missed Vsync: 4
-Number High input latency: 0
-Number Slow UI thread: 3
-Number Slow bitmap uploads: 1
-Number Slow issue draw commands: 9
-Number Frame deadline missed: 10
+Number High input latency: 3
+Number Slow UI thread: 5
+Number Slow bitmap uploads: 0
+Number Slow issue draw commands: 4
+Number Frame deadline missed: 5
 Number Frame deadline missed (legacy): 4
-HISTOGRAM: 5ms=0 6ms=0 7ms=0 8ms=0 9ms=0 10ms=0 11ms=0 12ms=0 13ms=1 14ms=0 15ms=0 16ms=4 17ms=1 18ms=0 19ms=0 20ms=0 21ms=0 22ms=0 23ms=0 24ms=0 25ms=0 26ms=0 27ms=0 28ms=0 29ms=0 30ms=0 31ms=0 32ms=0 34ms=0 36ms=0 38ms=0 40ms=0 42ms=0 44ms=0 46ms=0 48ms=0 53ms=0 57ms=0 61ms=0 65ms=0 69ms=0 73ms=0 77ms=0 81ms=0 85ms=0 89ms=0 93ms=0 97ms=0 101ms=0 105ms=0 109ms=0 113ms=0 117ms=1 121ms=0 125ms=0 129ms=0 133ms=0 150ms=0 200ms=0 250ms=0 300ms=0 350ms=0 400ms=0 450ms=0 500ms=0 550ms=0 600ms=0 650ms=0 700ms=0 750ms=0 800ms=0 850ms=0 900ms=0 950ms=0 1000ms=0 1050ms=0 1100ms=0 1150ms=0 1200ms=0 1250ms=0 1300ms=0 1350ms=0 1400ms=0 1450ms=0 1500ms=0 1550ms=1 1600ms=0 1650ms=0 1700ms=0 1750ms=0 1800ms=0 1850ms=0 1900ms=0 1950ms=0 2000ms=0 2050ms=0 2100ms=0 2150ms=1 2200ms=0 2250ms=0 2300ms=0 2350ms=0 2400ms=0 2450ms=0 2500ms=0 2550ms=0 2600ms=0 2650ms=0 2700ms=0 2750ms=0 2800ms=0 2850ms=0 2900ms=0 2950ms=0 3000ms=0 3050ms=0 3100ms=0 3150ms=1 3200ms=0 3250ms=0 3300ms=0 3350ms=0 3400ms=0 3450ms=0 3500ms=0 3550ms=0 3600ms=0 3650ms=0 3700ms=0 3750ms=0 3800ms=0 3850ms=0 3900ms=0 3950ms=0 4000ms=0 4050ms=0 4100ms=0 4150ms=0 4200ms=0 4250ms=0 4300ms=0 4350ms=0 4400ms=0 4450ms=0 4500ms=0 4550ms=0 4600ms=0 4650ms=0 4700ms=0 4750ms=0 4800ms=0 4850ms=0 4900ms=0 4950ms=0
-50th gpu percentile: 15ms
-90th gpu percentile: 16ms
-95th gpu percentile: 16ms
-99th gpu percentile: 16ms
-GPU HISTOGRAM: 1ms=0 2ms=0 3ms=0 4ms=0 5ms=0 6ms=1 7ms=0 8ms=0 9ms=0 10ms=1 11ms=0 12ms=1 13ms=1 14ms=1 15ms=1 16ms=4 17ms=0 18ms=0 19ms=0 20ms=0 21ms=0 22ms=0 23ms=0 24ms=0 25ms=0 4950ms=0
+HISTOGRAM: 5ms=0 6ms=0 7ms=0 8ms=0 9ms=0 10ms=0 11ms=0 12ms=0 13ms=0 14ms=0 15ms=0 16ms=2 17ms=0 18ms=0 19ms=0 20ms=0 21ms=0 22ms=0 23ms=0 24ms=0 25ms=0 26ms=0 27ms=0 28ms=0 29ms=0 30ms=0 31ms=0 32ms=0 34ms=0 36ms=0 38ms=0 40ms=0 42ms=0 44ms=0 46ms=0 48ms=0 53ms=0 57ms=0 61ms=0 65ms=1 69ms=0 73ms=0 77ms=0 81ms=0 85ms=0 89ms=1 93ms=0 97ms=0 101ms=0 105ms=0 109ms=0 113ms=0 117ms=0 121ms=0 125ms=0 129ms=0 133ms=0 150ms=1 200ms=0 250ms=0 300ms=0 350ms=0 400ms=0 450ms=1 500ms=0 550ms=0 600ms=1 650ms=0 700ms=0 750ms=0 800ms=0 850ms=0 900ms=0 950ms=0 1000ms=0 1050ms=0 1100ms=0 1150ms=0 1200ms=0 1250ms=0 1300ms=0 1350ms=0 1400ms=0 1450ms=0 1500ms=0 1550ms=0 1600ms=0 1650ms=0 1700ms=0 1750ms=0 1800ms=0 1850ms=0 1900ms=0 1950ms=0 2000ms=0 2050ms=0 2100ms=0 2150ms=0 2200ms=0 2250ms=0 2300ms=0 2350ms=0 2400ms=0 2450ms=0 2500ms=0 2550ms=0 2600ms=0 2650ms=0 2700ms=0 2750ms=0 2800ms=0 2850ms=0 2900ms=0 2950ms=0 3000ms=0 3050ms=0 3100ms=0 3150ms=0 3200ms=0 3250ms=0 3300ms=0 3350ms=0 3400ms=0 3450ms=0 3500ms=0 3550ms=0 3600ms=0 3650ms=0 3700ms=0 3750ms=0 3800ms=0 3850ms=0 3900ms=0 3950ms=0 4000ms=0 4050ms=0 4100ms=0 4150ms=0 4200ms=0 4250ms=0 4300ms=0 4350ms=0 4400ms=0 4450ms=0 4500ms=0 4550ms=0 4600ms=0 4650ms=0 4700ms=0 4750ms=0 4800ms=0 4850ms=0 4900ms=0 4950ms=0
+50th gpu percentile: 18ms
+90th gpu percentile: 24ms
+95th gpu percentile: 24ms
+99th gpu percentile: 24ms
+GPU HISTOGRAM: 1ms=0 2ms=0 3ms=0 4ms=0 5ms=0 6ms=0 7ms=1 8ms=0 9ms=1 10ms=0 11ms=0 12ms=0 13ms=0 14ms=0 15ms=1 16ms=0 17ms=0 18ms=1 19ms=0 20ms=0 21ms=0 22ms=2 23ms=0 24ms=1 25ms=0 4950ms=0
 
 Pipeline=Skia (OpenGL)
 Memory policy:
@@ -99,29 +99,29 @@ Memory policy:
   Max resource usage: 99.53MB (x48)
   Background retention: 50% (altUiHidden = true)
   GPU Context timeout: 10
-Contexts: 1 (stopped = 0)
+Contexts: 2 (stopped = 1)
 CPU Caches:
-  Glyph Cache: 12.20 KB (1 entry)
-  Glyph Count: 7 
+  Glyph Cache: 19.73 KB (1 entry)
+  Glyph Count: 11 
 Total CPU memory usage:
-  12489 bytes, 12.20 KB (0.00 bytes is purgeable)
+  20202 bytes, 19.73 KB (0.00 bytes is purgeable)
 GPU Caches:
   Other:
     Other: 3.53 KB (1 entry)
   Image:
-    Texture: 200.25 KB (10 entries)
+    Texture: 302.02 KB (13 entries)
   Scratch:
     Texture: 2.00 MB (2 entries)
-    Buffer Object: 112.00 KB (3 entries)
+    Buffer Object: 142.00 KB (4 entries)
 Total GPU memory usage:
-  2420640 bytes, 2.31 MB (264.25 KB is purgeable)
+  2555568 bytes, 2.44 MB (366.02 KB is purgeable)
 
 Profile data in ms:
 
-	com.freereels.app/com.dramawave.app.MainActivity/android.view.ViewRootImpl@b9cd835 (visibility=0)
+	com.freereels.app/com.dramawave.app.MainActivity/android.view.ViewRootImpl@bce6dd3 (visibility=0)
 View hierarchy:
 
-  com.freereels.app/com.dramawave.app.MainActivity/android.view.ViewRootImpl@b9cd835
+  com.freereels.app/com.dramawave.app.MainActivity/android.view.ViewRootImpl@bce6dd3
   137 views, 204.42 kB of render nodes
 
 
@@ -130,253 +130,253 @@ Total attached Views : 137
 Total RenderNode     : 204.42 kB (used) / 413.76 kB (capacity)
 $ adb shell logcat -b crash
 
-I/RcsClientLib( 4760): com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
-I/RcsClientLib( 4760): Disconnecting RcsEngineLifecycleService
-W/PeoplePU( 5480): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
-W/PeoplePU( 5480): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
-W/PeoplePU( 5480): 	at android.os.Parcel.createException(Parcel.java:3041)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:3024)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:2966)
-W/PeoplePU( 5480): Caused by: android.os.RemoteException: Remote stack trace:
-W/PeoplePU( 5480): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
-W/PeoplePU( 5480): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
-W/PeoplePU( 5480): 	at android.os.Parcel.createException(Parcel.java:3041)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:3024)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:2966)
-W/PeoplePU( 5480): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
-W/PeoplePU( 5480): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
-W/PeoplePU( 5480): 	at android.os.Parcel.createException(Parcel.java:3041)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:3024)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:2966)
-I/ExplicitHealthCheckController(  524): Not binding to service, service already connecting
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-W/thread_watchdog( 4394): type=1400 audit(0.0:73): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/RegistrationProxy(  524): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
-I/NearbyConnections( 5431): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
-I/RkpdRegistrationBinder( 3642): Key successfully assigned to client
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
-W/TapAndPay( 5431): java.lang.NullPointerException: NfcAdapter is null
-W/.gms.persistent( 5431): Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkSupported(I)Z (max-target-p, reflection, denied)
-W/NetworkScheduler( 5431): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
-W/Conscrypt( 5480): Could not set socket write timeout: java.net.SocketException: Socket closed
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-W/Conscrypt( 5480): Could not set socket write timeout: java.net.SocketException: Socket closed
-D/cevx    ( 4760): Starting download: https://media.tenor.com/H1dJQhNZtI8AAAAk/feed-me-om-nom.gif
-V/cevx    ( 4760): Is http uri, downloading (uri: https://media.tenor.com/H1dJQhNZtI8AAAAk/feed-me-om-nom.gif)
-I/NearbyConnections( 5431): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
-W/NetworkScheduler( 5431): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Not binding to service, service already connecting
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Not binding to service, service already connecting
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Not binding to service, service already connecting
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-W/thread_watchdog( 4394): type=1400 audit(0.0:76): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Not binding to service, service already connecting
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@fb82410} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@e34810e} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@3e3713c} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@e3ba01a} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@d146528} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@963a3e6} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@1deabd4} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-W/thread_watchdog( 4394): type=1400 audit(0.0:77): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-D/ConnectivityService(  524): requestNetwork for uid/pid:10139/1701 activeRequest: null callbackRequest: 146 [NetworkRequest [ REQUEST id=147, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-D/ConnectivityService(  524): NetReassign [147 : null → 100] [c 0] [a 0] [i 0]
-I/NearbyConnections( 5431): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
-W/NetworkScheduler( 5431): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
-W/MdmInitializer( 5480): aare: None of the queried APIs are available. Spot.API: ConnectionResult{statusCode=API_UNAVAILABLE, resolution=null, message=null}
-W/MdmInitializer( 5480): 	at aava.onConnectionFailed(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
-W/thread_watchdog( 4394): type=1400 audit(0.0:78): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/Bugle   ( 4760): RcsAvailabilityUtilForProvisioningEngineV2: onCsLibPhenotypeUpdated
-I/BugleRcsProvisioning( 4760): RcsProvisioningTrigger: updateRcsAvailability : hint = CSLIB_PHENOTYPE_UPDATE
-I/Bugle   ( 4760): RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: CSLIB_PHENOTYPE_UPDATE
-I/Bugle   ( 4760): RcsAvailabilityUtilForProvisioningEngineV2: swapAvailabilityUpdater, provisioningTaskInBugle: true, activeRcsAvailabilityUpdater: awuh
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: updateAvailabilityAsync: scheduling updateRcsAvailability call, hint: CSLIB_PHENOTYPE_UPDATE, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
-W/BugleRcsEngine( 4760): [43] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-W/BugleRcsEngine( 4760): [45] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-W/BugleRcsEngine( 4760): [125] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: RcsAvailability subscription{id:1}, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 2, newAvailability: 10, hint: CSLIB_PHENOTYPE_UPDATE
-I/BugleRcsProvisioning( 4760): RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailability is RCS is disabled for this carrier by Google, simId hash = -3593691260476349721, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
-I/BugleRcsEngine( 4760): [52] brle.i: RcsProvisioningManager: Receive onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:20,last3:897], availability = RcsAvailability{mAvailability=CARRIER_SETUP_PENDING (Carrier RCS is not set up)}
-I/BugleRcsProvisioning( 4760): RcsProvisioningTrigger: onRcsAvailabilityUpdate : isPreviousDisabled = true, isCurrentDisabled = false, config[simId:redacted-pii:sim_id[chars:20,last3:897]] = [Type: 0, Version: 0, Validity: 0, Last updated: 0, Remaining validity: 0, Reconfiguration requested: false, Messaging technology: SIMPLE_IM, rcsVolteSingleRegistration: false], hasToken: false, isValidAndUpdated: false
-W/BugleRcsEngine( 4760): [52] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-I/BugleTransport( 4760): onRcsAvailabilityUpdate: kicking off updateActiveTransport for simId:redacted-pii:sim_id[chars:20,last3:897]
-I/BugleRcsEngine( 4760): [46] brku.a: RcsProvisioningManager: AvailabilityObserver.onUpdate : Notify RcsAvailabilityListener bbob@f53022a onRcsAvailabilityUpdate, SIM = redacted-pii:sim_id[chars:20,last3:897], availability = 10
-I/BugleTransport( 4760): isChatAvailable: RcsAvailability is CARRIER_SETUP_PENDING (Carrier RCS is not set up)
-W/BugleRcsEngine( 4760): [125] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-W/BugleAction( 4760): cksi: Jibe SDK Service not available. Is the Jibe SDK service running? Did you call connect() and wait for the notification before calling an API function?
-I/RcsClientLib( 4760): Connecting RcsEngineLifecycleService
-I/RcsClientLib( 4760): com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
-W/BugleAction( 4760): cksi: Jibe SDK Service not available. Is the Jibe SDK service running? Did you call connect() and wait for the notification before calling an API function?
-I/BugleTransport( 4760): isChatAvailable: RcsAvailability is CARRIER_SETUP_PENDING (Carrier RCS is not set up)
-I/RcsClientLib( 4760): Connecting RcsEngineLifecycleService
-I/RcsClientLib( 4760): Disconnecting RcsEngineLifecycleService
-I/RcsClientLib( 4760): com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
-I/RcsClientLib( 4760): Disconnecting RcsEngineLifecycleService
-I/BugleRcsEngine( 4760): [129] brjv.b: RcsAvailabilityManager: Calculating Rcs Availability
-I/BugleRcsEngine( 4760): [129] brjv.b: RcsAvailabilityManager: Updating Rcs Availability to CARRIER_SETUP_PENDING (Carrier RCS is not set up), sim id changed: true
-I/BugleRcsEngine( 4760): [129] brds.c: Sending ProvisioningEvent to Bugle [Availability updated (12)], redacted-pii:[chars:145]
-I/BugleRcsEngine( 4760): [129] brjv.b: Sending ProvisioningEvent Internal [Availability updated (12)], redacted-pii:[chars:145]
-W/DG      ( 3190): [flow rcs_provisioning] DroidGuardRunner.newVmProcessForFastSignalCollection(): Fast program not found [CONTEXT service_id=25 ]
-I/BugleRcsProvisioning( 4760): RcsProvisioningEventReceiver: Received ProvisioningEvent: Availability updated
-I/BugleRcsProvisioning( 4760): RcsProvisioningEventReceiver: Bugle receives rcs availability update to: 10
-I/NearbyConnections( 5431): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
-W/BugleRcsEngine( 4760): [2] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: RcsAvailability subscription{id:1}, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 10, newAvailability: 10, hint: NO_HINT
-I/BugleRcsProvisioning( 4760): RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailability is Carrier RCS is not set up, simId hash = -3593691260476349721, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
-I/RegistrationProxy(  524): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
-I/RkpdRegistrationBinder( 3642): Key successfully assigned to client
-I/BugleRcsEngine( 4760): [129] brfq.d: (PEv2-SM-Bugle-120559978): Connection unavailable. Retry in 1064 seconds [6eea2be5-0843-416a-8921-d847f0b062ff]
-W/BugleRcsEngine( 4760): [51] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-I/BugleRcsEngine( 4760): [129] brjv.b: RcsAvailabilityManager: Calculating Rcs Availability
-I/BugleRcsEngine( 4760): [129] brjv.b: RcsAvailabilityManager: Rcs Availability still CARRIER_SETUP_PENDING (Carrier RCS is not set up)
-D/ConnectivityService(  524): requestNetwork for uid/pid:10156/1674 activeRequest: null callbackRequest: 148 [NetworkRequest [ REQUEST id=149, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-D/ConnectivityService(  524): NetReassign [149 : null → 100] [c 1] [a 1] [i 0]
-W/thread_watchdog( 4394): type=1400 audit(0.0:81): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-D/BoundBrokerSvc( 5480): onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-I/ExplicitHealthCheckController(  524): Not binding to service, service already connecting
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-I/ExplicitHealthCheckController(  524): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
-W/BugleAction( 4760): cksi: Jibe SDK Service not available. Is the Jibe SDK service running? Did you call connect() and wait for the notification before calling an API function?
-I/BugleTransport( 4760): isChatAvailable: RcsAvailability is CARRIER_SETUP_PENDING (Carrier RCS is not set up)
-I/RcsClientLib( 4760): Connecting RcsEngineLifecycleService
-I/RcsClientLib( 4760): com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
-I/RcsClientLib( 4760): Disconnecting RcsEngineLifecycleService
-I/Bugle   ( 4760): RcsAvailabilityUtilForProvisioningEngineV2: onCsLibPhenotypeUpdated
-W/PeoplePU( 5480): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
-W/PeoplePU( 5480): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
-W/PeoplePU( 5480): 	at android.os.Parcel.createException(Parcel.java:3041)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:3024)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:2966)
-W/PeoplePU( 5480): Caused by: android.os.RemoteException: Remote stack trace:
-W/PeoplePU( 5480): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
-W/PeoplePU( 5480): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
-W/PeoplePU( 5480): 	at android.os.Parcel.createException(Parcel.java:3041)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:3024)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:2966)
-W/PeoplePU( 5480): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
-W/PeoplePU( 5480): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
-W/PeoplePU( 5480): 	at android.os.Parcel.createException(Parcel.java:3041)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:3024)
-W/PeoplePU( 5480): 	at android.os.Parcel.readException(Parcel.java:2966)
-I/BugleRcsProvisioning( 4760): RcsProvisioningTrigger: updateRcsAvailability : hint = CSLIB_PHENOTYPE_UPDATE
-I/Bugle   ( 4760): RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: CSLIB_PHENOTYPE_UPDATE
-I/Bugle   ( 4760): RcsAvailabilityUtilForProvisioningEngineV2: swapAvailabilityUpdater, provisioningTaskInBugle: true, activeRcsAvailabilityUpdater: awuh
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: updateAvailabilityAsync: scheduling updateRcsAvailability call, hint: CSLIB_PHENOTYPE_UPDATE, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
-W/BugleRcsEngine( 4760): [42] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-W/BugleRcsEngine( 4760): [46] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-W/BugleRcsEngine( 4760): [58] brcu.d: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false]
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: RcsAvailability subscription{id:1}, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
-I/BugleRcsProvisioning( 4760): RcsAvailabilityUpdaterLocal: updateRcsAvailability, currentAvailability: 10, newAvailability: 10, hint: CSLIB_PHENOTYPE_UPDATE
-I/BugleRcsProvisioning( 4760): RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to Carrier RCS is not set up, lastAvailability is Carrier RCS is not set up, simId hash = -3593691260476349721, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
-W/thread_watchdog( 4394): type=1400 audit(0.0:82): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/NearbyConnections( 5431): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
-I/NearbyMediums( 5431): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
-W/NetworkScheduler( 5431): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
-W/thread_watchdog( 4394): type=1400 audit(0.0:83): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@9d009b9} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@91b5d5f} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@a5e8875} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@6c2707b} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@51c36f1} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@bfd9957} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-E/ctbc    ( 4760): RuntimeException while executing runnable ctdz{cnpz@42c512d} with executor MoreExecutors.directExecutor()
-E/ctbc    ( 4760): java.lang.NullPointerException: Attempt to read from field 'java.lang.String cayk.b' on a null object reference in method 'void ccdw.b(java.lang.Object)'
-W/thread_watchdog( 4394): type=1400 audit(0.0:84): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-W/thread_watchdog( 4394): type=1400 audit(0.0:85): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-W/thread_watchdog( 4394): type=1400 audit(0.0:86): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-E/m.freereels.app( 4394): No package ID 13 found for resource ID 0x13feb55c.
-E/m.freereels.app( 4394): No package ID 0c found for resource ID 0x0c5700fa.
-E/m.freereels.app( 4394): No package ID 59 found for resource ID 0x59ef0751.
-D/ActivityManager(  524): sync unfroze 4766 com.google.android.healthconnect.controller for 19
-W/thread_watchdog( 4394): type=1400 audit(0.0:87): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-W/app_process( 6158): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
-W/app_process( 6158): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
-D/UiAutomationConnection( 6158): Created on user UserHandle{0}
-W/WindowMagnificationMgr(  524): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-W/WindowMagnificationMgr(  524): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-I/DialerOmtpVvmCarrierConfigHelper( 3089): com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
-E/m.freereels.app( 4394): No package ID 13 found for resource ID 0x13feb55c.
-E/m.freereels.app( 4394): No package ID af found for resource ID 0xaf87f811.
-E/m.freereels.app( 4394): No package ID 0c found for resource ID 0x0c5700fa.
-E/m.freereels.app( 4394): No package ID 59 found for resource ID 0x59ef0751.
-E/m.freereels.app( 4394): No package ID ed found for resource ID 0xed8e89a9.
-E/m.freereels.app( 4394): No package ID 13 found for resource ID 0x13feb55c.
-I/AccessibilityNodeInfoDumper( 6158): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2a399; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(32, 607 - 32, 607); boundsInWindow: Rect(32, 607 - 32, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-E/m.freereels.app( 4394): No package ID af found for resource ID 0xaf87f811.
-I/AccessibilityNodeInfoDumper( 6158): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2bde0; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(96, 607 - 96, 607); boundsInWindow: Rect(96, 607 - 96, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: true; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-E/m.freereels.app( 4394): No package ID 0c found for resource ID 0x0c5700fa.
-E/m.freereels.app( 4394): No package ID 59 found for resource ID 0x59ef0751.
-E/m.freereels.app( 4394): No package ID ed found for resource ID 0xed8e89a9.
-I/AccessibilityNodeInfoDumper( 6158): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d827; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(160, 607 - 160, 607); boundsInWindow: Rect(160, 607 - 160, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-I/AccessibilityNodeInfoDumper( 6158): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2f26e; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(224, 607 - 224, 607); boundsInWindow: Rect(224, 607 - 224, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-I/AccessibilityNodeInfoDumper( 6158): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@31076; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(288, 607 - 288, 607); boundsInWindow: Rect(288, 607 - 288, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
-W/WindowMagnificationMgr(  524): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
-I/NgaEntryPointEventSendr( 1592): setupConnection
-I/NgaEntryPointEventSendr( 1592): State changed: Disconnected => Connecting
-I/NgaEntryPointEventSendr( 1592): onServiceConnected
-I/NgaEntryPointEventSendr( 1592): State changed: Connecting => Ready
-I/NgaEntryPointEventSendr( 1592): State changed: Ready => Disconnected (onOpaDisconnected)
-I/NetworkRecognitionRnr( 1695): Using pair HTTP connection
-I/A       ( 1695): [Upload] Connected
-I/NetworkRecognitionRnr( 1695): Using pair HTTP connection
-I/A       ( 1695): [Upload] Connected
-E/cr_CronetUrlRequestContext( 1695): Exception in upload method
-W/thread_watchdog( 4394): type=1400 audit(0.0:88): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-D/BoundBrokerSvc( 5480): onBind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-D/BoundBrokerSvc( 5480): Loading bound service for intent: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
-D/ConnectivityService(  524): reportNetworkConnectivity(100, false) by 10132
-D/NetworkMonitor/100( 1016): Forcing reevaluation for UID 10132. Dns signal count: 0
-D/NetworkMonitor/100( 1016): PROBE_DNS connectivitycheck.gstatic.com 4ms OK 142.251.150.120,2001:4860:4826:7800::
-D/NetworkMonitor/100( 1016): PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=36ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 23 Dec 2026 15:45:42 GMT], X-Android-Received-Millis=[1798040742582], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798040742563]}
-D/NetworkMonitor/100( 1016): PROBE_HTTPS https://www.google.com/generate_204 time=49ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 23 Dec 2026 15:45:42 GMT], X-Android-Received-Millis=[1798040742598], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798040742583]}
-D/NetworkMonitor/100( 1016): isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=57ms
-D/ConnectivityService(  524): [100 WIFI] validation passed
-W/thread_watchdog( 4394): type=1400 audit(0.0:89): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-I/DialerPreOMigrationHandler( 3089): com.android.voicemail.impl.PreOMigrationHandler.migrate:76 ComponentInfo{com.android.phone/com.android.services.telephony.TelephonyConnectionService}, 1, UserHandle{0} already migrated [CONTEXT enable_persistent_logger=true ]
-I/DialerActivationTask( 3089): com.android.voicemail.impl.ActivationTask.onExecuteInBackgroundThread:292 VVM content provider configured - vvm_type_cvvm PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
-I/DialerOmtpVvmCarrierConfigHelper( 3089): com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_ACTIVATING PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
-W/thread_watchdog( 4394): type=1400 audit(0.0:90): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-E/m.freereels.app( 4394): No package ID 13 found for resource ID 0x13feb55c.
-E/m.freereels.app( 4394): No package ID 0c found for resource ID 0x0c5700fa.
-E/m.freereels.app( 4394): No package ID 59 found for resource ID 0x59ef0751.
+D/ConnectivityService(  523): requestNetwork for uid/pid:10129/5168 activeRequest: null callbackRequest: 125 [NetworkRequest [ REQUEST id=126, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10129 RequestorUid: 10129 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+D/ConnectivityService(  523): NetReassign [126 : null → 100] [c 0] [a 1] [i 0]
+D/ConnectivityService(  523): NetReassign [no changes] [c 1] [a 0] [i 0]
+E/ChimeraUPLUtils( 5256): Failed to invoke updateComplete: android.os.DeadObjectException
+W/GLSUser ( 5168): [AppCertManager] Exception while requesting key: 
+W/GLSUser ( 5168): java.util.concurrent.ExecutionException: avvw: Parse Proto Exception.
+W/GLSUser ( 5168): Caused by: avvw: Parse Proto Exception.
+W/Conscrypt( 5168): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/Conscrypt( 5168): Could not set socket write timeout: java.net.SocketException: Socket closed
+E/bwel    ( 5168): java.util.concurrent.TimeoutException: Timed out waiting for Task
+W/thread_watchdog( 4228): type=1400 audit(0.0:66): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/NetworkRecognitionRnr( 1837): Using pair HTTP connection
+I/A       ( 1837): [Upload] Connected
+I/NetworkRecognitionRnr( 1837): Using pair HTTP connection
+I/A       ( 1837): [Upload] Connected
+E/cr_CronetUrlRequestContext( 1837): Exception in upload method
+W/Role    (  831): Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+W/thread_watchdog( 4228): type=1400 audit(0.0:67): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+D/ConnectivityService(  523): reportNetworkConnectivity(100, false) by 10132
+D/NetworkMonitor/100(  992): Forcing reevaluation for UID 10132. Dns signal count: 0
+D/NetworkMonitor/100(  992): PROBE_DNS connectivitycheck.gstatic.com 6ms OK 142.251.150.120,2001:4860:4826:7800::
+D/NetworkMonitor/100(  992): PROBE_HTTP http://connectivitycheck.gstatic.com/generate_204 time=33ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 23 Dec 2026 18:09:32 GMT], X-Android-Received-Millis=[1798049372566], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798049372552]}
+D/NetworkMonitor/100(  992): PROBE_HTTPS https://www.google.com/generate_204 time=34ms ret=204 request={Connection=[close], User-Agent=[Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/60.0.3112.32 Safari/537.36]} headers={null=[HTTP/1.1 204 No Content], Alt-Svc=[h3=":443"; ma=2592000,h3-29=":443"; ma=2592000], Connection=[close], Content-Length=[0], Cross-Origin-Resource-Policy=[cross-origin], Date=[Wed, 23 Dec 2026 18:09:32 GMT], X-Android-Received-Millis=[1798049372573], X-Android-Response-Source=[NETWORK 204], X-Android-Selected-Protocol=[http/1.1], X-Android-Sent-Millis=[1798049372567]}
+D/NetworkMonitor/100(  992): isCaptivePortal: isSuccessful()=true isPortal()=false RedirectUrl=null isPartialConnectivity()=false Time=48ms
+D/ConnectivityService(  523): [100 WIFI] validation passed
+E/RecoverySnapshotStorage(  523): java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10129.xml: open failed: ENOENT (No such file or directory)
+E/RecoverySnapshotStorage(  523): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+W/RecoverableKeyStoreGms( 5256): [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+W/RecoverableKeyStoreGms( 5256): android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+W/RecoverableKeyStoreGms( 5256): 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+W/RecoverableKeyStoreGms( 5256): Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+W/RecoverableKeyStoreGms( 5256): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+W/RecoverableKeyStoreGms( 5256): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/RecoverableKeyStoreGms( 5256): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/RecoverableKeyStoreGms( 5256): 	at android.os.Parcel.readException(Parcel.java:2966)
+E/dlpn    ( 5168): RuntimeException while executing runnable dlqc{qze@ca93a55} with executor MoreExecutors.directExecutor()
+E/dlpn    ( 5168): java.lang.NullPointerException: Attempt to get length of null array
+I/RegistrationProxy(  523): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+I/RkpdRegistrationBinder( 3548): Key successfully assigned to client
+W/gle.android.gms( 5256): Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (max-target-p, reflection, denied)
+I/MagicTether( 5168): [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+I/MagicTether( 5168): [AutoDisconnectIntentOperation] Canceling task. [CONTEXT service_id=276 ]
+W/CardCollectorTask( 4853): android.os.DeadObjectException: Transaction failed on small parcel; remote process probably died, but this could also be caused by running out of binder buffer space
+I/Zygote  (  337): Process 1043 exited due to signal 9 (Killed)
+W/thread_watchdog( 4228): type=1400 audit(0.0:70): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+D/SettingsSliceProvider( 5534): init
+D/SettingsSliceProvider( 5534): onCreateSliceProvider
+I/bluetooth( 1015): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+I/bluetooth( 1015): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+I/bluetooth( 1015): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+I/bluetooth( 1015): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+I/bluetooth( 1015): packages/modules/Bluetooth/system/gd/hci/le_scanning_manager.cc:1369 on_advertising_filter_complete: Got a Command complete LE_ADV_FILTER, status UNKNOWN_CONNECTION
+W/Role    (  831): Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+W/PeoplePU( 5256): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+W/PeoplePU( 5256): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5256): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:2966)
+I/RegistrationProxy(  523): onServiceConnected: com.android.rkpdapp.service.RemoteProvisioningService
+I/RkpdRegistrationBinder( 3548): Key successfully assigned to client
+I/PeopleInitIntentOp( 5256): Not initializing debuggability [CONTEXT service_id=5 ]
+I/SemanticLocation( 5168): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+I/SemanticLocation( 5168): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+I/SemanticLocation( 5168): java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+I/SemanticLocation( 5168): Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+W/Conscrypt( 5256): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/Conscrypt( 5256): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/Conscrypt( 5256): Could not set socket write timeout: java.net.SocketException: Socket closed
+W/Conscrypt( 5256): Could not set socket write timeout: java.net.SocketException: Socket closed
+E/PhenotypeFlagCommitter( 5256): java.util.concurrent.TimeoutException: Timed out waiting for Task
+I/GCoreUlr( 5168): Unbound from all signal providers.
+I/GCoreUlr( 5168): Unbound from all signal providers.
+W/Role    (  831): Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+W/thread_watchdog( 4228): type=1400 audit(0.0:73): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/AsyncOperation( 5168): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 3  but was 1), resolution=null}]
+W/AsyncOperation( 5168): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.auth.easyunlock(change count changed - expected 1  but was 0), resolution=null}]
+W/AsyncOperation( 5168): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
+W/AsyncOperation( 5168): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.magictether(change count changed - expected 1  but was 0), resolution=null}]
+W/AsyncOperation( 5168): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.maps#com.google.android.gms(change count changed - expected 5  but was 2), resolution=null}]
+W/AsyncOperation( 5168): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.personalsafety(change count changed - expected 1  but was 0), resolution=null}]
+W/AsyncOperation( 5168): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.phonesky_recovery(change count changed - expected 1  but was 0), resolution=null}]
+W/AsyncOperation( 5168): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.vision(change count changed - expected 1  but was 0), resolution=null}]
+W/AsyncOperation( 5168): OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.trustagent.activeunlock.primary#com.google.android.gms(change count changed - expected 3  but was 1), resolution=null}]
+I/FedAssExpListener( 1837): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1837): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+I/FedAssExpListener( 1837): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1837): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+W/PhenotypeConfigurationU( 5168): Update for unknown DeviceConfig package com.google.android.gms.signin [CONTEXT service_id=204 ]
+W/PhenotypeConfigurationU( 5168): bwix: No package exists for config package: com.google.android.gms.signin
+I/NearbyConnections( 5168): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
+I/MlBenchmarkInstaller( 5256): COMMITTED Extra package name: com.google.android.gms.signin [CONTEXT service_id=340 ]
+I/PTCommittedOperation( 5168): Receive new configuration for com.google.android.gms.signin
+I/ProximityAuth( 5168): [PhoneHubService] All devices have disconnected. Performing cleanup...
+W/thread_watchdog( 4228): type=1400 audit(0.0:74): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/NetworkScheduler( 5168): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+W/NetworkScheduler( 5168): Running in whitelist mode. Ignoring task: com.google.android.gms/.tapandpay.gcmtask.TapAndPayGcmTaskService{u=0 tag="keyguard.check" trigger=window{period=3600s,flex=1200s,earliest=2399s,latest=3599s} requirements=[NET_CONNECTED,PREFERRED_CHARGING] attributes=[PERSISTED,RECURRING] scheduled=0s last_run=N/A exec_window_multiplier=1.0000 jid=N/A status=UNKNOWN retries=0 client_lib=GMS_TASK_SCHEDULER-231818000} [CONTEXT service_id=218 ]
+I/GCoreUlr( 5168): Unbound from all signal providers.
+I/GCoreUlr( 5168): Unbound from all signal providers.
+W/TapAndPay( 5168): java.lang.NullPointerException: NfcAdapter is null
+W/Role    (  831): Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+V/ConditionProviders(  523): 0 condition provider service connected: ComponentInfo{com.google.android.gms/com.google.android.location.settings.DrivingConditionProvider}
+W/PhenotypeConfigurationU( 5168): Update for unknown DeviceConfig package com.google.android.gms.feedback [CONTEXT service_id=204 ]
+W/PhenotypeConfigurationU( 5168): bwix: No package exists for config package: com.google.android.gms.feedback
+I/MlBenchmarkInstaller( 5256): COMMITTED Extra package name: com.google.android.gms.feedback [CONTEXT service_id=340 ]
+I/PTCommittedOperation( 5168): Receive new configuration for com.google.android.gms.feedback
+W/.gms.persistent( 5168): Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkSupported(I)Z (max-target-p, reflection, denied)
+W/PhenotypeConfigurationU( 5168): Update for unknown DeviceConfig package com.google.android.gms.subscribedfeeds [CONTEXT service_id=204 ]
+W/PhenotypeConfigurationU( 5168): bwix: No package exists for config package: com.google.android.gms.subscribedfeeds
+W/MdmInitializer( 5256): aare: None of the queried APIs are available. Spot.API: ConnectionResult{statusCode=API_UNAVAILABLE, resolution=null, message=null}
+W/MdmInitializer( 5256): 	at aava.onConnectionFailed(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+W/PhenotypeConfigurationU( 5168): Update for unknown DeviceConfig package com.google.android.gms.reachability [CONTEXT service_id=204 ]
+W/PhenotypeConfigurationU( 5168): bwix: No package exists for config package: com.google.android.gms.reachability
+W/MdmInitializer( 5256): aare: None of the queried APIs are available. Spot.API: ConnectionResult{statusCode=API_UNAVAILABLE, resolution=null, message=null}
+W/MdmInitializer( 5256): 	at aava.onConnectionFailed(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+I/FedAssExpListener( 1837): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1837): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+W/Role    (  831): Default holder doesn't have required signing certificate: com.google.android.apps.work.clouddpc:23962F4B43B9857638EA66F4D419518EAE282491ACDA4B94707BD59003C45E58
+W/thread_watchdog( 4228): type=1400 audit(0.0:75): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+D/ConnectivityService(  523): requestNetwork for uid/pid:10139/1838 activeRequest: null callbackRequest: 128 [NetworkRequest [ REQUEST id=129, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10139 RequestorUid: 10139 RequestorPkg: com.google.android.youtube UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+D/ConnectivityService(  523): NetReassign [129 : null → 100] [c 0] [a 1] [i 0]
+I/FedAssExpListener( 1837): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1837): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+W/PeoplePU( 5256): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+W/PeoplePU( 5256): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5256): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:2966)
+W/PeoplePU( 5256): Caused by: android.os.RemoteException: Remote stack trace:
+W/PeoplePU( 5256): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+W/PeoplePU( 5256): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5256): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:2966)
+W/PeoplePU( 5256): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+W/PeoplePU( 5256): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5256): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:2966)
+I/FedAssExpListener( 1837): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1837): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+I/NearbyConnections( 5168): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
+W/NetworkScheduler( 5168): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+W/MdmInitializer( 5256): aare: None of the queried APIs are available. Spot.API: ConnectionResult{statusCode=API_UNAVAILABLE, resolution=null, message=null}
+W/MdmInitializer( 5256): 	at aava.onConnectionFailed(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Not binding to service, service already connecting
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+W/thread_watchdog( 4228): type=1400 audit(0.0:76): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+D/ConnectivityService(  523): requestNetwork for uid/pid:10156/1753 activeRequest: null callbackRequest: 130 [NetworkRequest [ REQUEST id=131, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10156 RequestorUid: 10156 RequestorPkg: com.google.android.apps.youtube.music UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+D/ConnectivityService(  523): NetReassign [131 : null → 100] [c 0] [a 0] [i 1]
+D/BoundBrokerSvc( 5256): onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+I/NearbyConnections( 5168): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Not binding to service, service already connecting
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Not binding to service, service already connecting
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+W/thread_watchdog( 4228): type=1400 audit(0.0:77): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/NearbyConnections( 5168): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
+W/NetworkScheduler( 5168): java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+W/thread_watchdog( 4228): type=1400 audit(0.0:78): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/thread_watchdog( 4228): type=1400 audit(0.0:79): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/thread_watchdog( 4228): type=1400 audit(0.0:80): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/ExplicitHealthCheckController(  523): Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+I/FedAssExpListener( 1837): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1837): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+W/PeoplePU( 5256): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+W/PeoplePU( 5256): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5256): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:2966)
+W/PeoplePU( 5256): Caused by: android.os.RemoteException: Remote stack trace:
+W/PeoplePU( 5256): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+W/PeoplePU( 5256): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5256): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:2966)
+W/PeoplePU( 5256): java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+W/PeoplePU( 5256): 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+W/PeoplePU( 5256): 	at android.os.Parcel.createException(Parcel.java:3041)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:3024)
+W/PeoplePU( 5256): 	at android.os.Parcel.readException(Parcel.java:2966)
+I/FedAssExpListener( 1837): Fed-ass not supported for signed out users.
+W/CorpusConfigHelper( 1837): android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=33
+I/Icing   ( 5256): IndexChimeraService.getServiceInterface callingPackage=com.google.android.googlequicksearchbox componentName=agsa_icing_connection serviceId=32
+I/NearbyConnections( 5168): Runtime state initialization complete. Nearby connections setting is disabled [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore default scan mode. [CONTEXT service_id=54 ]
+I/NearbyMediums( 5168): BluetoothAdapter's name was not set by Nearby Connections, ignoring call to restore device name [CONTEXT service_id=54 ]
+W/thread_watchdog( 4228): type=1400 audit(0.0:81): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+E/m.freereels.app( 4228): No package ID 13 found for resource ID 0x13feb55c.
+E/m.freereels.app( 4228): No package ID 0c found for resource ID 0x0c5700fa.
+E/m.freereels.app( 4228): No package ID 59 found for resource ID 0x59ef0751.
+W/app_process( 5829): ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]} | PCL[])
+W/app_process( 5829): ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*4168958247]{PCL[/system/framework/android.test.base.jar*836642756]#PCL[/system/framework/android.test.mock.jar*3186112116]}#PCL[/system/framework/android.test.base.jar*836642756]} | PCL[/system/framework/android.test.runner.jar*4168958247])
+D/UiAutomationConnection( 5829): Created on user UserHandle{0}
+W/WindowMagnificationMgr(  523): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+W/WindowMagnificationMgr(  523): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+W/thread_watchdog( 4228): type=1400 audit(0.0:82): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+E/m.freereels.app( 4228): No package ID 13 found for resource ID 0x13feb55c.
+E/m.freereels.app( 4228): No package ID af found for resource ID 0xaf87f811.
+E/m.freereels.app( 4228): No package ID 0c found for resource ID 0x0c5700fa.
+E/m.freereels.app( 4228): No package ID 59 found for resource ID 0x59ef0751.
+E/m.freereels.app( 4228): No package ID ed found for resource ID 0xed8e89a9.
+I/AccessibilityNodeInfoDumper( 5829): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2b661; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(32, 607 - 32, 607); boundsInWindow: Rect(32, 607 - 32, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+I/AccessibilityNodeInfoDumper( 5829): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2d0a8; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(96, 607 - 96, 607); boundsInWindow: Rect(96, 607 - 96, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: true; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+I/AccessibilityNodeInfoDumper( 5829): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@2eaef; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(160, 607 - 160, 607); boundsInWindow: Rect(160, 607 - 160, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+I/AccessibilityNodeInfoDumper( 5829): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@30536; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(224, 607 - 224, 607); boundsInWindow: Rect(224, 607 - 224, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+I/AccessibilityNodeInfoDumper( 5829): Skipping invisible child: android.view.accessibility.AccessibilityNodeInfo@3233e; boundsInParent: Rect(0, 0 - 0, 0); boundsInScreen: Rect(288, 607 - 288, 607); boundsInWindow: Rect(288, 607 - 288, 607); packageName: com.freereels.app; className: android.view.View; text: null; error: null; maxTextLength: -1; stateDescription: null; contentDescription: null; tooltipText: null; containerTitle: null; viewIdResName: com.freereels.app:id/navigation_bar_item_active_indicator_view; uniqueId: null; checkable: false; checked: false; focusable: false; focused: false; selected: false; clickable: false; longClickable: false; contextClickable: false; enabled: true; password: false; scrollable: false; importantForAccessibility: false; visible: false; actions: [AccessibilityAction: ACTION_SELECT - null, AccessibilityAction: ACTION_CLEAR_SELECTION - null, AccessibilityAction: ACTION_ACCESSIBILITY_FOCUS - null, AccessibilityAction: ACTION_SHOW_ON_SCREEN - null]; isTextSelectable: false
+W/WindowMagnificationMgr(  523): requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+I/NgaEntryPointEventSendr( 1631): setupConnection
+I/NgaEntryPointEventSendr( 1631): State changed: Disconnected => Connecting
+I/NgaEntryPointEventSendr( 1631): onServiceConnected
+I/NgaEntryPointEventSendr( 1631): State changed: Connecting => Ready
+I/NgaEntryPointEventSendr( 1631): State changed: Ready => Disconnected (onOpaDisconnected)
+W/thread_watchdog( 4228): type=1400 audit(0.0:83): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+W/thread_watchdog( 4228): type=1400 audit(0.0:84): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+I/DialerOmtpVvmCarrierConfigHelper( 2865): com.android.voicemail.impl.OmtpVvmCarrierConfigHelper.handleEvent:527 OmtpEvent:CONFIG_STATUS_SMS_TIME_OUT PhoneAccountHandle: [ComponentName: com.android.phone/com.android.services.telephony.TelephonyConnectionService subId: 1] [CONTEXT enable_persistent_logger=true ]
+E/m.freereels.app( 4228): No package ID 13 found for resource ID 0x13feb55c.
+E/m.freereels.app( 4228): No package ID 0c found for resource ID 0x0c5700fa.
+E/m.freereels.app( 4228): No package ID 59 found for resource ID 0x59ef0751.
