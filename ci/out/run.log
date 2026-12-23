@@ -677,3 +677,113 @@ drwxr-xr-x 4 runner runner   4096 Dec 23 15:26 ..
 -rw-r--r-- 1 runner runner  34674 Dec 23 15:28 run.log
 -rw-r--r-- 1 runner runner   6966 Dec 23 15:28 steps.txt
 -rw-r--r-- 1 runner runner    100 Dec 23 15:24 verdict.txt
+=== run Wed Dec 23 15:32:06 UTC 2026 ===
+=== install ===
+install_rc=0
+Performing Streamed Install
+Success
+install_rc=0
+=== network ===
+default via 10.0.2.2 dev eth0 
+10.0.0.0/8 dev eth0 proto kernel scope link src 10.0.2.15 
+10.0.2.0/24 dev wlan0 proto kernel scope link src 10.0.2.16 
+probe 1: HTTP/1.0 204 No Content
+Content-Length: 0
+Cross-Origin-Resource-Policy: cross-origin
+Date: Wed, 23 Dec 2026 15:32:36 GMT
+
+rc=0
+http_ok=1
+api_probe: 
+Physical size: 320x640
+=== launch ===
+      topResumedActivity=ActivityRecord{da977fe u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+[shot] 01-launch rc=0 bytes=1243338 
+--- launched | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+[diag] launch: 257 lines -> ci/out/diag-launch.txt
+[dump] dismiss-0: 31 nodes; labels=['Wed, Dec 23', 'Home', 'Phone', 'Messages', 'FreeReels', 'Chrome', 'Camera', 'Search', 'Google app', 'Voice search', 'Google Lens']
+[shot] 02-after-dismiss rc=0 bytes=1243207 
+--- dialogs dismissed | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+[diag] after-dismiss: 257 lines -> ci/out/diag-after-dismiss.txt
+[dump] 03-feed-0: 31 nodes; labels=['Wed, Dec 23', 'Home', 'Phone', 'Messages', 'FreeReels', 'Chrome', 'Camera', 'Search', 'Google app', 'Voice search', 'Google Lens']
+--- feed dump 0: Wed, Dec 23 | Home | Phone | Messages | FreeReels | Chrome | Camera | Search | Google app | Voice search | Google Lens | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+[wm] 320 640
+[tap] bottom-left info block (0) (80,320)
+[shot] 04-after-entry-0 rc=0 bytes=1243207 
+[dump] 05-sheet-0: 31 nodes; labels=['Wed, Dec 23', 'Home', 'Phone', 'Messages', 'FreeReels', 'Chrome', 'Camera', 'Search', 'Google app', 'Voice search', 'Google Lens']
+--- sheet dump 0: Wed, Dec 23 | Home | Phone | Messages | FreeReels | Chrome | Camera | Search | Google app | Voice search | Google Lens | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+[dump] 03-feed-1: 46 nodes; labels=['Calendar', 'Camera', 'Chrome', 'Clock', 'Contacts', 'Drive', 'Files', 'FreeReels', 'Gmail', 'Google', 'Maps', 'Messages', 'Phone', 'Photos', 'Settings', 'TMoble', 'YouTube', 'YT Music', 'Settings', 'Photos', 'Clock', 'Gmail', 'YouTube', 'Search', 'Google app', 'Search apps, web and more', 'Voice search', 'Google Lens', 'Home']
+--- feed dump 1: Calendar | Camera | Chrome | Clock | Contacts | Drive | Files | FreeReels | Gmail | Google | Maps | Messages | Phone | Photos | Settings | TMoble | YouTube | YT Music | Settings | Photos | Clock | Gmail | YouTube | Search | Google app | Search apps, web and more | Voice search | Google Lens | Home | activity=com.google.android.apps.nexuslauncher/.NexusLauncherActivity
+[wm] 320 640
+[tap] bottom-left info block (1) (80,320)
+[shot] 04-after-entry-1 rc=0 bytes=114372 
+[dump] 05-sheet-1: 51 nodes; labels=['Profile picture, double tap to open Google Account', 'Settings', 'Search settings', 'Network & internet', 'Mobile, Wi‑Fi, hotspot', 'Connected devices', 'Bluetooth, pairing', 'Apps', 'Assistant, recent apps, default apps', 'Notifications', 'Notification history, conversations', 'Battery', '100%']
+--- sheet dump 1: Profile picture, double tap to open Google Account | Settings | Search settings | Network & internet | Mobile, Wi‑Fi, hotspot | Connected devices | Bluetooth, pairing | Apps | Assistant, recent apps, default apps | Notifications | Notification history, conversations | Battery | 100% | activity=com.android.settings/.Settings
+[dump] 03-feed-2: 73 nodes; labels=['Settings', 'Search settings', 'Battery', '100%', 'Storage', '40% used - 4.83 GB free', 'Sound & vibration', 'Volume, haptics, Do Not Disturb', 'Display', 'Dark theme, font size, brightness', 'Wallpaper & style', 'Colors, themed icons, app grid', 'Accessibility', 'Display, interaction, audio', 'Security & privacy', 'App security, device lock, permissions', 'Location', 'On - 3 apps have access to location', 'Safety & emergency']
+--- feed dump 2: Settings | Search settings | Battery | 100% | Storage | 40% used - 4.83 GB free | Sound & vibration | Volume, haptics, Do Not Disturb | Display | Dark theme, font size, brightness | Wallpaper & style | Colors, themed icons, app grid | Accessibility | Display, interaction, audio | Security & privacy | App security, device lock, permissions | Location | On - 3 apps have access to location | Safety & | activity=com.android.settings/.Settings
+[wm] 320 640
+[tap] bottom-left info block (2) (80,320)
+[shot] 04-after-entry-2 rc=0 bytes=125303 
+[dump] 05-sheet-2: 60 nodes; labels=['Storage', 'Navigate up', '3.2 GB used', '8.0 GB total', 'Free up space', 'Go to Files app to manage and free up space', 'Trash', '0 B', 'System', '2.3 GB', 'Documents & other', '0 B', 'Games', '0 B']
+--- sheet dump 2: Storage | Navigate up | 3.2 GB used | 8.0 GB total | Free up space | Go to Files app to manage and free up space | Trash | 0 B | System | 2.3 GB | Documents & other | 0 B | Games | 0 B | activity=com.android.settings/.SubSettings
+[tap] sheet fallback tap (540,1400)
+--- sheet fallback tap | activity=com.google.android.documentsui/com.android.documentsui.files.FilesActivity
+[shot] 06-after-episode-tap rc=0 bytes=55942 
+[dump] 07-after-episode-tap: 42 nodes; labels=['Audio', 'Large files', 'This week', 'Audio', 'List view', 'Show roots', 'Audio', 'Search', 'More options', 'No items']
+--- after tap: Audio | Large files | This week | Audio | List view | Show roots | Audio | Search | More options | No items | activity=com.google.android.documentsui/com.android.documentsui.files.FilesActivity
+Traceback (most recent call last):
+  File "<stdin>", line 79, in <module>
+  File "/home/runner/work/FreeReels/FreeReels/ci/ui.py", line 189, in player_evidence
+    with open(f'{OUT}/applog-{tag}.txt', 'w') as f:
+                              ^^^
+NameError: name 'tag' is not defined. Did you mean: 'tap'?
+=== artifacts ===
+total 4672
+drwxr-xr-x 2 runner runner    4096 Dec 23 15:34 .
+drwxr-xr-x 4 runner runner    4096 Dec 23 15:33 ..
+-rw-r--r-- 1 runner runner 1243338 Dec 23 15:33 01-launch.png
+-rw-r--r-- 1 runner runner 1243207 Dec 23 15:33 02-after-dismiss.png
+-rw-r--r-- 1 runner runner    1169 Dec 23 15:33 03-feed-0.txt
+-rw-r--r-- 1 runner runner   11930 Dec 23 15:33 03-feed-0.xml
+-rw-r--r-- 1 runner runner    3471 Dec 23 15:33 03-feed-1.txt
+-rw-r--r-- 1 runner runner   18232 Dec 23 15:33 03-feed-1.xml
+-rw-r--r-- 1 runner runner    2615 Dec 23 15:34 03-feed-2.txt
+-rw-r--r-- 1 runner runner   26248 Dec 23 15:34 03-feed-2.xml
+-rw-r--r-- 1 runner runner    1138 Dec 23 15:30 03-feed.txt
+-rw-r--r-- 1 runner runner   11853 Dec 23 15:30 03-feed.xml
+-rw-r--r-- 1 runner runner 1243207 Dec 23 15:33 04-after-entry-0.png
+-rw-r--r-- 1 runner runner  114372 Dec 23 15:34 04-after-entry-1.png
+-rw-r--r-- 1 runner runner  125303 Dec 23 15:34 04-after-entry-2.png
+-rw-r--r-- 1 runner runner  206856 Dec 23 15:30 04-episode-sheet.png
+-rw-r--r-- 1 runner runner    1138 Dec 23 15:30 05-episode-sheet.txt
+-rw-r--r-- 1 runner runner   11853 Dec 23 15:30 05-episode-sheet.xml
+-rw-r--r-- 1 runner runner    1169 Dec 23 15:33 05-sheet-0.txt
+-rw-r--r-- 1 runner runner   11930 Dec 23 15:33 05-sheet-0.xml
+-rw-r--r-- 1 runner runner    1801 Dec 23 15:34 05-sheet-1.txt
+-rw-r--r-- 1 runner runner   18464 Dec 23 15:34 05-sheet-1.xml
+-rw-r--r-- 1 runner runner    1654 Dec 23 15:34 05-sheet-2.txt
+-rw-r--r-- 1 runner runner   21068 Dec 23 15:34 05-sheet-2.xml
+-rw-r--r-- 1 runner runner   55942 Dec 23 15:34 06-after-episode-tap.png
+-rw-r--r-- 1 runner runner     925 Dec 23 15:34 07-after-episode-tap.txt
+-rw-r--r-- 1 runner runner   15611 Dec 23 15:34 07-after-episode-tap.xml
+-rw-r--r-- 1 runner runner    3961 Dec 23 15:30 08-player.png
+-rw-r--r-- 1 runner runner     116 Dec 23 15:33 activity-launch.txt
+-rw-r--r-- 1 runner runner   51872 Dec 23 15:33 applog-after-dismiss.txt
+-rw-r--r-- 1 runner runner   50752 Dec 23 15:33 applog-launch.txt
+-rw-r--r-- 1 runner runner   40548 Dec 23 15:33 diag-after-dismiss.txt
+-rw-r--r-- 1 runner runner   41599 Dec 23 15:33 diag-launch.txt
+-rw-r--r-- 1 runner runner    1169 Dec 23 15:33 dismiss-0.txt
+-rw-r--r-- 1 runner runner   11930 Dec 23 15:33 dismiss-0.xml
+-rw-r--r-- 1 runner runner     446 Dec 23 15:30 dismiss-1.txt
+-rw-r--r-- 1 runner runner    4061 Dec 23 15:30 dismiss-1.xml
+-rw-r--r-- 1 runner runner    1138 Dec 23 15:30 dismiss-2.txt
+-rw-r--r-- 1 runner runner   11853 Dec 23 15:30 dismiss-2.xml
+-rw-r--r-- 1 runner runner    6703 Dec 23 15:30 evidence-logcat_player.txt
+-rw-r--r-- 1 runner runner    7538 Dec 23 15:30 evidence-media_session.txt
+-rw-r--r-- 1 runner runner    3078 Dec 23 15:30 evidence-surface_list.txt
+-rw-r--r-- 1 runner runner      49 Dec 23 15:32 install.txt
+-rw-r--r-- 1 runner runner     452 Dec 23 15:32 launch.txt
+-rw-r--r-- 1 runner runner     337 Dec 23 15:32 network.txt
+-rw-r--r-- 1 runner runner   43662 Dec 23 15:34 run.log
+-rw-r--r-- 1 runner runner    9282 Dec 23 15:34 steps.txt
+-rw-r--r-- 1 runner runner     100 Dec 23 15:30 verdict.txt

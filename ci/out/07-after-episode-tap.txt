@@ -1,0 +1,10 @@
+(0, 198, 212, 330) click=0 cls=TextView text='Audio' desc='' id=com.google.android.documentsui:id/breadcrumb_text
+(66, 330, 386, 462) click=1 cls=Button text='Large files' desc='' id=
+(408, 330, 722, 462) click=1 cls=Button text='This week' desc='' id=
+(66, 462, 882, 627) click=0 cls=TextView text='Audio' desc='' id=com.google.android.documentsui:id/header_title
+(882, 478, 1014, 610) click=1 cls=Button text='' desc='List view' id=com.google.android.documentsui:id/sub_menu_list
+(0, 66, 154, 198) click=1 cls=ImageButton text='' desc='Show roots' id=
+(198, 95, 341, 169) click=0 cls=TextView text='Audio' desc='' id=
+(816, 66, 948, 198) click=1 cls=Button text='' desc='Search' id=com.google.android.documentsui:id/option_menu_search
+(948, 66, 1080, 198) click=1 cls=ImageView text='' desc='More options' id=
+(55, 1453, 1025, 1512) click=0 cls=TextView text='No items' desc='' id=com.google.android.documentsui:id/message

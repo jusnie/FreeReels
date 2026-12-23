@@ -1,0 +1,19 @@
+(0, 0, 1080, 558) click=0 cls=FrameLayout text='' desc='Storage' id=com.android.settings:id/collapsing_toolbar
+(0, 66, 154, 220) click=1 cls=ImageButton text='' desc='Navigate up' id=
+(66, 558, 466, 792) click=0 cls=TextView text='3.2 GB used' desc='' id=com.android.settings:id/usage_summary
+(466, 702, 1036, 755) click=0 cls=TextView text='8.0 GB total' desc='' id=com.android.settings:id/total_summary
+(66, 902, 1036, 1163) click=1 cls=CardView text='' desc='' id=
+(242, 946, 584, 1020) click=0 cls=TextView text='Free up space' desc='' id=android:id/title
+(242, 1020, 1014, 1119) click=0 cls=TextView text='Go to Files app to manage and free up space' desc='' id=android:id/summary
+(0, 1185, 1080, 1381) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1224, 957, 1298) click=0 cls=TextView text='Trash' desc='' id=android:id/title
+(957, 1224, 1036, 1298) click=0 cls=TextView text='0 B' desc='' id=android:id/summary
+(0, 1381, 1080, 1577) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1420, 874, 1494) click=0 cls=TextView text='System' desc='' id=android:id/title
+(874, 1420, 1036, 1494) click=0 cls=TextView text='2.3 GB' desc='' id=android:id/summary
+(0, 1577, 1080, 1773) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1616, 957, 1690) click=0 cls=TextView text='Documents & other' desc='' id=android:id/title
+(957, 1616, 1036, 1690) click=0 cls=TextView text='0 B' desc='' id=android:id/summary
+(0, 1773, 1080, 1920) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1812, 957, 1886) click=0 cls=TextView text='Games' desc='' id=android:id/title
+(957, 1812, 1036, 1886) click=0 cls=TextView text='0 B' desc='' id=android:id/summary

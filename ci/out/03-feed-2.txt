@@ -1,0 +1,29 @@
+(66, 66, 428, 44) click=0 cls=TextView text='Settings' desc='' id=com.android.settings:id/homepage_title
+(44, 110, 1036, 253) click=1 cls=ViewGroup text='' desc='' id=com.android.settings:id/search_action_bar
+(209, 144, 577, 218) click=0 cls=TextView text='Search settings' desc='' id=com.android.settings:id/search_action_bar_title
+(0, 297, 1080, 125) click=1 cls=LinearLayout text='' desc='' id=
+(198, 297, 373, 14) click=0 cls=TextView text='Battery' desc='' id=android:id/title
+(198, 297, 293, 67) click=0 cls=TextView text='100%' desc='' id=android:id/summary
+(0, 297, 1080, 367) click=1 cls=LinearLayout text='' desc='' id=
+(198, 297, 388, 256) click=0 cls=TextView text='Storage' desc='' id=android:id/title
+(198, 297, 613, 309) click=0 cls=TextView text='40% used - 4.83 GB free' desc='' id=android:id/summary
+(0, 367, 1080, 609) click=1 cls=LinearLayout text='' desc='' id=
+(198, 424, 626, 498) click=0 cls=TextView text='Sound & vibration' desc='' id=android:id/title
+(198, 498, 749, 551) click=0 cls=TextView text='Volume, haptics, Do Not Disturb' desc='' id=android:id/summary
+(0, 609, 1080, 851) click=1 cls=LinearLayout text='' desc='' id=
+(198, 666, 375, 740) click=0 cls=TextView text='Display' desc='' id=android:id/title
+(198, 740, 767, 793) click=0 cls=TextView text='Dark theme, font size, brightness' desc='' id=android:id/summary
+(0, 851, 1080, 1093) click=1 cls=LinearLayout text='' desc='' id=
+(198, 908, 619, 982) click=0 cls=TextView text='Wallpaper & style' desc='' id=android:id/title
+(198, 982, 721, 1035) click=0 cls=TextView text='Colors, themed icons, app grid' desc='' id=android:id/summary
+(0, 1093, 1080, 1335) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1150, 504, 1224) click=0 cls=TextView text='Accessibility' desc='' id=android:id/title
+(198, 1224, 637, 1277) click=0 cls=TextView text='Display, interaction, audio' desc='' id=android:id/summary
+(0, 1335, 1080, 1577) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1392, 632, 1466) click=0 cls=TextView text='Security & privacy' desc='' id=android:id/title
+(198, 1466, 852, 1519) click=0 cls=TextView text='App security, device lock, permissions' desc='' id=android:id/summary
+(0, 1577, 1080, 1819) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1634, 410, 1708) click=0 cls=TextView text='Location' desc='' id=android:id/title
+(198, 1708, 812, 1761) click=0 cls=TextView text='On - 3 apps have access to location' desc='' id=android:id/summary
+(0, 1819, 1080, 1920) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1876, 684, 1920) click=0 cls=TextView text='Safety & emergency' desc='' id=android:id/title

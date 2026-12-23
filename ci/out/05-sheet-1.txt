@@ -1,0 +1,19 @@
+(882, 220, 1014, 352) click=1 cls=ImageView text='' desc='Profile picture, double tap to open Google Account' id=com.android.settings:id/account_avatar
+(66, 352, 428, 484) click=0 cls=TextView text='Settings' desc='' id=com.android.settings:id/homepage_title
+(44, 550, 1036, 693) click=1 cls=ViewGroup text='' desc='' id=com.android.settings:id/search_action_bar
+(209, 584, 577, 658) click=0 cls=TextView text='Search settings' desc='' id=com.android.settings:id/search_action_bar_title
+(0, 737, 1080, 979) click=1 cls=LinearLayout text='' desc='' id=
+(198, 794, 651, 868) click=0 cls=TextView text='Network & internet' desc='' id=android:id/title
+(198, 868, 570, 921) click=0 cls=TextView text='Mobile, Wi‑Fi, hotspot' desc='' id=android:id/summary
+(0, 979, 1080, 1221) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1036, 661, 1110) click=0 cls=TextView text='Connected devices' desc='' id=android:id/title
+(198, 1110, 501, 1163) click=0 cls=TextView text='Bluetooth, pairing' desc='' id=android:id/summary
+(0, 1221, 1080, 1463) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1278, 324, 1352) click=0 cls=TextView text='Apps' desc='' id=android:id/title
+(198, 1352, 819, 1405) click=0 cls=TextView text='Assistant, recent apps, default apps' desc='' id=android:id/summary
+(0, 1463, 1080, 1705) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1520, 508, 1594) click=0 cls=TextView text='Notifications' desc='' id=android:id/title
+(198, 1594, 785, 1647) click=0 cls=TextView text='Notification history, conversations' desc='' id=android:id/summary
+(0, 1705, 1080, 1920) click=1 cls=LinearLayout text='' desc='' id=
+(198, 1762, 373, 1836) click=0 cls=TextView text='Battery' desc='' id=android:id/title
+(198, 1836, 293, 1889) click=0 cls=TextView text='100%' desc='' id=android:id/summary

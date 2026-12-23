@@ -1,698 +1,318 @@
 --------- beginning of main
-12-23 15:26:19.597  4599  4599 I m.freereels.app: Using CollectorTypeCC GC.
-12-23 15:26:19.599  4599  4599 W m.freereels.app: Unexpected CPU variant for x86: x86_64.
-12-23 15:26:19.599  4599  4599 W m.freereels.app: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-23 15:26:19.747  4599  4599 I ndk_translation: Initialized NDK translation (aarch64), version 0.2.3
-12-23 15:26:19.852  4599  4599 E m.freereels.app: Not starting debugger since process cannot load the jdwp agent.
-12-23 15:26:19.878  4599  4599 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10192; state: ENABLED
-12-23 15:26:19.878  4599  4599 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10192; state: ENABLED
-12-23 15:26:19.882  4599  4599 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~d3Aec2PYFnLXesXIEf1HAg==/com.freereels.app-_7oRmwXsd37AolhdU9xmFA==/lib/arm64:/data/app/~~d3Aec2PYFnLXesXIEf1HAg==/com.freereels.app-_7oRmwXsd37AolhdU9xmFA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.freereels.app
-12-23 15:26:19.885  4599  4599 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
-12-23 15:26:19.888  4599  4599 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
-12-23 15:26:19.932  4599  4599 D nativeloader: Configuring clns-7 for other apk /data/app/~~d3Aec2PYFnLXesXIEf1HAg==/com.freereels.app-_7oRmwXsd37AolhdU9xmFA==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~d3Aec2PYFnLXesXIEf1HAg==/com.freereels.app-_7oRmwXsd37AolhdU9xmFA==/lib/arm64:/data/app/~~d3Aec2PYFnLXesXIEf1HAg==/com.freereels.app-_7oRmwXsd37AolhdU9xmFA==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.freereels.app
-12-23 15:26:19.939  4599  4599 V GraphicsEnvironment: Currently set values for:
-12-23 15:26:19.939  4599  4599 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
-12-23 15:26:19.939  4599  4599 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
-12-23 15:26:19.940  4599  4599 V GraphicsEnvironment: ANGLE GameManagerService for com.freereels.app: false
-12-23 15:26:19.940  4599  4599 V GraphicsEnvironment: com.freereels.app is not listed in per-application setting
-12-23 15:26:19.940  4599  4599 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
-12-23 15:26:19.942  4599  4599 W m.freereels.app: Accessing hidden method Ldalvik/system/VMRuntime;->setHiddenApiExemptions([Ljava/lang/String;)V (blocked,core-platform-api, reflection, denied)
-12-23 15:26:19.942  4599  4599 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:19.942  4599  4599 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:19.942  4599  4599 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:19.943  4599  4599 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:19.943  4599  4599 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:19.943  4599  4599 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:19.948  4599  4599 I MultiDex: VM with version 2.1.0 has multidex support
-12-23 15:26:19.948  4599  4599 I MultiDex: install
-12-23 15:26:19.948  4599  4599 I MultiDex: VM has multidex support, MultiDex support library is disabled.
-12-23 15:26:19.953  4599  4599 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10192; state: ENABLED
-12-23 15:26:20.015  4599  4599 D CompatibilityChangeReporter: Compat change id reported: 3400644; UID 10192; state: ENABLED
-12-23 15:26:20.022  4599  4636 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
-12-23 15:26:20.022  4599  4636 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
-12-23 15:26:20.041  4599  4642 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.042  4599  4642 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.045  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.045  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.045  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.066  4599  4659 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
-12-23 15:26:20.071  4599  4599 I MMKV    : <MMKV.cpp:166::initialize> version v1.3.14, page size 4096, arch arm64-v8a
-12-23 15:26:20.070  4599  4599 W m.freereels.app: type=1400 audit(0.0:35): avc:  denied  { getattr } for  path="/dev/pmsg0" dev="tmpfs" ino=398 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.freereels.app
-12-23 15:26:20.081  4599  4599 I MMKV    : <MMKV.cpp:179::initialize> armv8 AES instructions is not supported
-12-23 15:26:20.081  4599  4599 I MMKV    : <MMKV.cpp:187::initialize> armv8 CRC32 instructions is not supported
-12-23 15:26:20.082  4599  4599 I MMKV    : <MMKV.cpp:225::initializeMMKV> root dir: /data/user/0/com.freereels.app/files/mmkv
-12-23 15:26:20.089  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x4e], /data/user/0/com.freereels.app/files/mmkv/settings
-12-23 15:26:20.089  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79733d94f000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/settings]
-12-23 15:26:20.089  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x4f], /data/user/0/com.freereels.app/files/mmkv/settings.crc
-12-23 15:26:20.089  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79733d94d000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/settings.crc]
-12-23 15:26:20.091  4599  4599 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [settings] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:20.092  4599  4599 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [settings] with 0 key-values
-12-23 15:26:20.092  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x50], /data/user/0/com.freereels.app/files/mmkv/common
-12-23 15:26:20.092  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79733cd68000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/common]
-12-23 15:26:20.093  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x51], /data/user/0/com.freereels.app/files/mmkv/common.crc
-12-23 15:26:20.093  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79733cd67000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/common.crc]
-12-23 15:26:20.093  4599  4599 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [common] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:20.093  4599  4599 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [common] with 0 key-values
-12-23 15:26:20.094  4599  4599 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [settings] increase sequence to 1, crc 1881789527, actualSize 4
-12-23 15:26:20.095  4599  4639 D libcrashlytics: Initializing libcrashlytics version 3.2.0
-12-23 15:26:20.108  4599  4659 D TrafficStats: tagSocket(76) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:20.149  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.149  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.154  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.163  4599  4668 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10192; state: ENABLED
-12-23 15:26:20.183  4599  4682 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
-12-23 15:26:20.188  4599  4684 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
-12-23 15:26:20.190  4599  4658 I FA      : App measurement initialized, version: 133005
-12-23 15:26:20.198  4599  4682 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
-12-23 15:26:20.198  4599  4658 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
-12-23 15:26:20.199  4599  4658 I FA      : To enable faster debug mode event logging run:
-12-23 15:26:20.199  4599  4658 I FA      :   adb shell setprop debug.firebase.analytics.app com.freereels.app
-12-23 15:26:20.205  4599  4688 I SafeDK  : SafeDK Device ID: 00eef482-1ef7-4dfa-bda6-057a848ca1b8SafeDK version: 5.8.0, isOnUiThread = false
-12-23 15:26:20.205  4599  4649 D TrafficStats: tagSocket(85) with statsTag=0x8001, statsUid=-1
-12-23 15:26:20.215  4599  4639 D libcrashlytics: Initializing native crash handling successful.
-12-23 15:26:20.227  4599  4675 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
-12-23 15:26:20.228  4599  4675 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
-12-23 15:26:20.235  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:20.235  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797338ae3000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:20.235  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x61], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store.crc
-12-23 15:26:20.235  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797338ac0000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store.crc]
-12-23 15:26:20.235  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x62], /data/user/0/com.freereels.app/files/mmkv/star_logger_store
-12-23 15:26:20.235  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797338a0c000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_store]
-12-23 15:26:20.235  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x63], /data/user/0/com.freereels.app/files/mmkv/star_logger_store.crc
-12-23 15:26:20.235  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797338a0b000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_store.crc]
-12-23 15:26:20.236  4599  4599 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:20.236  4599  4599 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_store] with 0 key-values
-12-23 15:26:20.236  4599  4599 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_store]
-12-23 15:26:20.236  4599  4599 I MMKV    : <MMKV_IO.cpp:1457::clearAll> nothing to clear for [star_logger_store]
-12-23 15:26:20.236  4599  4599 I MMKV    : <MMKV.cpp:336::close> close [star_logger_store]
-12-23 15:26:20.236  4599  4599 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_store]
-12-23 15:26:20.236  4599  4599 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x62], /data/user/0/com.freereels.app/files/mmkv/star_logger_store
-12-23 15:26:20.236  4599  4599 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x63], /data/user/0/com.freereels.app/files/mmkv/star_logger_store.crc
-12-23 15:26:20.236  4599  4599 I MMKV    : <MMKV.cpp:149::~MMKV> destruct [star_logger_store]
-12-23 15:26:20.249  4599  4698 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x62], /data/user/0/com.freereels.app/files/mmkv/user_
-12-23 15:26:20.250  4599  4698 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797338a00000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/user_]
-12-23 15:26:20.250  4599  4698 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x63], /data/user/0/com.freereels.app/files/mmkv/user_.crc
-12-23 15:26:20.250  4599  4698 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7973371ff000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/user_.crc]
-12-23 15:26:20.251  4599  4698 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [user_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:20.251  4599  4698 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [user_] with 0 key-values
-12-23 15:26:20.254  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.254  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.255  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.262  4599  4698 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x65], /data/user/0/com.freereels.app/files/mmkv/gaid_cache
-12-23 15:26:20.263  4599  4698 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79733716b000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/gaid_cache]
-12-23 15:26:20.278  4599  4698 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x66], /data/user/0/com.freereels.app/files/mmkv/gaid_cache.crc
-12-23 15:26:20.282  4599  4698 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79733716a000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/gaid_cache.crc]
-12-23 15:26:20.290  4599  4698 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [gaid_cache] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:20.290  4599  4698 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [gaid_cache] with 0 key-values
-12-23 15:26:20.299  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.299  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.299  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.299  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.300  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.300  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.300  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.300  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.308  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.309  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.313  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.313  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.333  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.333  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.336  4599  4699 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x64], /data/user/0/com.freereels.app/files/mmkv/device_info
-12-23 15:26:20.337  4599  4706 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.337  4599  4706 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.337  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.337  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.338  4599  4699 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797336103000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/device_info]
-12-23 15:26:20.338  4599  4699 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x75], /data/user/0/com.freereels.app/files/mmkv/device_info.crc
-12-23 15:26:20.339  4599  4699 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797336102000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/device_info.crc]
-12-23 15:26:20.339  4599  4699 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [device_info] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:20.340  4599  4699 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [device_info] with 0 key-values
-12-23 15:26:20.340  4599  4699 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [device_info] increase sequence to 1, crc 1881789527, actualSize 4
-12-23 15:26:20.343  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.343  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.343  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.343  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.343  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.344  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.344  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.344  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.344  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.345  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.345  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.345  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.346  4599  4699 D CompatibilityChangeReporter: Compat change id reported: 170188668; UID 10192; state: ENABLED
-12-23 15:26:20.346  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.346  4599  4698 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.347  4599  4698 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x78], /data/user/0/com.freereels.app/files/mmkv/un_read_message_info_
-12-23 15:26:20.349  4599  4698 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797335fe5000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/un_read_message_info_]
-12-23 15:26:20.351  4599  4698 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x7a], /data/user/0/com.freereels.app/files/mmkv/un_read_message_info_.crc
-12-23 15:26:20.351  4599  4698 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797335f9f000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/un_read_message_info_.crc]
-12-23 15:26:20.355  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.355  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.355  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.355  4599  4698 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [un_read_message_info_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:20.355  4599  4698 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [un_read_message_info_] with 0 key-values
-12-23 15:26:20.359  4599  4655 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.359  4599  4655 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.363  4599  4716 D TrafficStats: tagSocket(106) with statsTag=0x4e864ee, statsUid=-1
-12-23 15:26:20.393  4599  4704 I PlayCore: UID: [10192]  PID: [4599] IntegrityService : requestIntegrityToken(IntegrityTokenRequest{nonce=MGZiMjM1NDJjZWJjYzk5MGI1ZTNhMzVhZGUyOThlYjA1MGVlNjY3YTc4MDdmZDMxYWUyYWQyOGZhOGZjZWMyNA==, cloudProjectNumber=676451317595, network=null})
-12-23 15:26:20.403  4599  4699 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x80], /data/user/0/com.freereels.app/files/mmkv/skin_store
-12-23 15:26:20.403  4599  4699 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797335f02000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/skin_store]
-12-23 15:26:20.403  4599  4699 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x84], /data/user/0/com.freereels.app/files/mmkv/skin_store.crc
-12-23 15:26:20.404  4599  4699 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797333f3d000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/skin_store.crc]
-12-23 15:26:20.404  4599  4699 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [skin_store] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:20.405  4599  4699 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [skin_store] with 0 key-values
-12-23 15:26:20.416  4599  4668 D CompatibilityChangeReporter: Compat change id reported: 194532703; UID 10192; state: ENABLED
-12-23 15:26:20.416  4599  4668 D CompatibilityChangeReporter: Compat change id reported: 253665015; UID 10192; state: ENABLED
-12-23 15:26:20.429  4599  4741 I PlayCore: UID: [10192]  PID: [4599] IntegrityService : Initiate binding to the service.
-12-23 15:26:20.435  4599  4742 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
-12-23 15:26:20.451  4599  4742 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
-12-23 15:26:20.455  4599  4742 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
-12-23 15:26:20.455  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.456  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.456  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.470  4599  4741 I PlayCore: UID: [10192]  PID: [4599] IntegrityService : Failed to bind to the service.
-12-23 15:26:20.552  4599  4599 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [un_read_message_info_] increase sequence to 1, crc 1881789527, actualSize 4
-12-23 15:26:20.556  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.557  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.557  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.595  4599  4753 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x7b], /data/user/0/com.freereels.app/files/mmkv/ddns_storage
-12-23 15:26:20.599  4599  4753 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732da87000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ddns_storage]
-12-23 15:26:20.601  4599  4753 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x7c], /data/user/0/com.freereels.app/files/mmkv/ddns_storage.crc
-12-23 15:26:20.601  4599  4753 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732da86000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ddns_storage.crc]
-12-23 15:26:20.601  4599  4753 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [ddns_storage] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:20.602  4599  4753 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [ddns_storage] with 0 key-values
-12-23 15:26:20.614  4599  4753 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x85], /data/user/0/com.freereels.app/files/mmkv/device_id_store
-12-23 15:26:20.614  4599  4753 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732da7c000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/device_id_store]
-12-23 15:26:20.614  4599  4753 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x86], /data/user/0/com.freereels.app/files/mmkv/device_id_store.crc
-12-23 15:26:20.615  4599  4753 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732da7a000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/device_id_store.crc]
-12-23 15:26:20.615  4599  4753 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [device_id_store] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:20.615  4599  4753 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [device_id_store] with 0 key-values
-12-23 15:26:20.615  4599  4753 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [device_id_store] increase sequence to 1, crc 1881789527, actualSize 4
-12-23 15:26:20.657  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.657  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.657  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.658  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x8a], /data/user/0/com.freereels.app/files/mmkv/local_player_continue_watching_push
-12-23 15:26:20.658  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732da03000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/local_player_continue_watching_push]
-12-23 15:26:20.664  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x8e], /data/user/0/com.freereels.app/files/mmkv/local_player_continue_watching_push.crc
-12-23 15:26:20.671  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732da02000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/local_player_continue_watching_push.crc]
-12-23 15:26:20.671  4599  4599 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [local_player_continue_watching_push] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:20.671  4599  4599 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [local_player_continue_watching_push] with 0 key-values
-12-23 15:26:20.671  4599  4599 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [local_player_continue_watching_push] increase sequence to 1, crc 1881789527, actualSize 4
-12-23 15:26:20.696  4599  4647 I liteav  : [I][12-23/15:26:20.684+0.0][4599,4647][log_jni.cc:30]TXPlayerGlobalSetting: setMaxCacheSize(MB): 100
-12-23 15:26:20.699  4599  4647 I liteav  : [I][12-23/15:26:20.699+0.0][4599,4647][log_jni.cc:30]TXPlayerGlobalSetting: setMaxCacheSize(MB): 100
-12-23 15:26:20.706  4599  4705 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.706  4599  4705 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:20.709  4599  4647 I liteav  : [I][12-23/15:26:20.709+0.0][4599,4647][log_jni.cc:30]TXPlayerGlobalSetting: setMaxCacheSize(MB): 100
-12-23 15:26:20.712  4599  4599 D CompatibilityChangeReporter: Compat change id reported: 237531167; UID 10192; state: DISABLED
-12-23 15:26:20.715  4599  4599 W OpenGLRenderer: Unknown dataspace 0
-12-23 15:26:20.715  4599  4647 I liteav  : [I][12-23/15:26:20.715+0.0][4599,4647][log_jni.cc:30]TXPlayerGlobalSetting: setLicenseFlexibleValid: true
-12-23 15:26:20.715  4599  4647 I liteav  : [I][12-23/15:26:20.715+0.0][4599,4647][log_jni.cc:30]VodLicenseCheck: setLicenseFlexibleValid isOpen=true
-12-23 15:26:20.716  4599  4647 I liteav  : [I][12-23/15:26:20.716+0.0][4599,4647][vod_player_control_jni.cc:18]VodPlayerControl_SetLicenseFlexibleValid, isOpen=1
-12-23 15:26:20.742  4599  4599 I Choreographer: Skipped 37 frames!  The application may be doing too much work on its main thread.
-12-23 15:26:20.758  4599  4692 W m.freereels.app: Long monitor contention with owner Thread-3 (4626) at void com.google.android.gms.ads.identifier.AdvertisingIdClient.zzc(boolean)(com.google.android.gms:play-services-ads-identifier@@18.2.0:104) waiters=0 in com.google.android.gms.ads.identifier.AdvertisingIdClient$Info com.google.android.gms.ads.identifier.AdvertisingIdClient.zzf(int) for 560ms
-12-23 15:26:20.758  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.759  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.759  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.761  4599  4646 W m.freereels.app: Long monitor contention with owner Thread-3 (4626) at void com.google.android.gms.ads.identifier.AdvertisingIdClient.zzc(boolean)(com.google.android.gms:play-services-ads-identifier@@18.2.0:104) waiters=1 in com.google.android.gms.ads.identifier.AdvertisingIdClient$Info com.google.android.gms.ads.identifier.AdvertisingIdClient.zzf(int) for 462ms
-12-23 15:26:20.762  4599  4599 W sm-thread-http2: type=1400 audit(0.0:36): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:20.778  4599  4748 W libc    : Access denied finding property "ro.debuggable"
-12-23 15:26:20.793  4599  4714 W m.freereels.app: Long monitor contention with owner Thread-3 (4626) at void com.google.android.gms.ads.identifier.AdvertisingIdClient.zzc(boolean)(com.google.android.gms:play-services-ads-identifier@@18.2.0:104) waiters=2 in com.google.android.gms.ads.identifier.AdvertisingIdClient$Info com.google.android.gms.ads.identifier.AdvertisingIdClient.zzf(int) for 484ms
-12-23 15:26:20.803  4599  4719 W OpenGLRenderer: Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
-12-23 15:26:20.806  4599  4719 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
-12-23 15:26:20.806  4599  4646 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [gaid_cache] increase sequence to 1, crc 1881789527, actualSize 4
-12-23 15:26:20.850  4599  4719 I Gralloc4: mapper 4.x is not supported
-12-23 15:26:20.860  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.860  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.860  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.884  4599  4765 I DrmHalHidl: No hidl drm factories found
-12-23 15:26:20.885  4599  4765 E DrmHalHidl: Failed to find passthrough drm factories
-12-23 15:26:20.897  4599  4753 D TrafficStats: tagSocket(112) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:20.897  4599  4747 D TrafficStats: tagSocket(127) with statsTag=0x4db64063, statsUid=-1
-12-23 15:26:20.904  4599  4719 E OpenGLRenderer: Unable to match the desired swap behavior.
-12-23 15:26:20.907  4599  4658 I FA      : Tag Manager is not found and thus will not be used
-12-23 15:26:20.946  4599  4778 D TrafficStats: tagSocket(175) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:20.960  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:20.960  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:20.962  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:20.989  4599  4765 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
-12-23 15:26:20.989  4599  4765 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
-12-23 15:26:21.005  4599  4618 I OpenGLRenderer: Davey! duration=883ms; Flags=1, FrameTimelineVsyncId=4508, IntendedVsync=62308040835, Vsync=62924707477, InputEventId=0, HandleInputStart=62934858499, AnimationStart=62934859366, PerformTraversalsStart=62934901907, DrawStart=63096235660, FrameDeadline=62324707501, FrameInterval=62934135919, FrameStartTime=16666666, SyncQueued=63096525231, SyncStart=63096872593, IssueDrawCommandsStart=63115544618, SwapBuffers=63183777775, FrameCompleted=63191499879, DequeueBufferDuration=3713, QueueBufferDuration=304689, GpuCompleted=63191499879, SwapBuffersCompleted=63186644290, DisplayPresentTime=0, CommandSubmissionCompleted=63183777775, 
-12-23 15:26:21.008  4599  4765 I DrmHalHidl: No hidl drm factories found
-12-23 15:26:21.013  4599  4682 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
-12-23 15:26:21.019  4599  4765 E DrmHalHidl: Failed to find passthrough drm factories
-12-23 15:26:21.023  4599  4765 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
-12-23 15:26:21.023  4599  4765 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
-12-23 15:26:21.023  4599  4765 E DrmHalAidl: uuid=[1077efecc0b24d02 ace33c1e52e2fb4b] Failed to make drm plugin: 4
-12-23 15:26:21.023  4599  4765 D DrmHalAidl: framework logs size 5; plugin logs size 1
-12-23 15:26:21.025  4599  4765 I DrmHalHidl: No hidl drm factories found
-12-23 15:26:21.025  4599  4765 E DrmHalHidl: Failed to find passthrough drm factories
-12-23 15:26:21.025  4599  4765 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
-12-23 15:26:21.026  4599  4765 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
-12-23 15:26:21.026  4599  4765 E DrmHalAidl: uuid=[e2719d58a985b3c9 781ab030af78d30e] Failed to make drm plugin: 4
-12-23 15:26:21.026  4599  4765 D DrmHalAidl: framework logs size 8; plugin logs size 1
-12-23 15:26:21.027  4599  4765 I DrmHalHidl: No hidl drm factories found
-12-23 15:26:21.028  4599  4765 E DrmHalHidl: Failed to find passthrough drm factories
-12-23 15:26:21.028  4599  4765 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
-12-23 15:26:21.028  4599  4765 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
-12-23 15:26:21.028  4599  4765 E DrmHalAidl: uuid=[9a04f07998404286 ab92e65be0885f95] Failed to make drm plugin: 4
-12-23 15:26:21.028  4599  4765 E DrmHalAidl: uuid=[9a04f07998404286 ab92e65be0885f95] Failed to make drm plugin: 6
-12-23 15:26:21.028  4599  4765 E DrmHalHidl: uuid=[9a04f07998404286 ab92e65be0885f95] No supported hal instance found
-12-23 15:26:21.059  4599  4682 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
-12-23 15:26:21.060  4599  4682 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
-12-23 15:26:21.067  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:21.068  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:21.068  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:21.068  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xa1], /data/user/0/com.freereels.app/files/mmkv/push_permission_state
-12-23 15:26:21.068  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732d666000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/push_permission_state]
-12-23 15:26:21.069  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xae], /data/user/0/com.freereels.app/files/mmkv/push_permission_state.crc
-12-23 15:26:21.069  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732d664000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/push_permission_state.crc]
-12-23 15:26:21.069  4599  4599 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [push_permission_state] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:21.069  4599  4599 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [push_permission_state] with 0 key-values
-12-23 15:26:21.079  4599  4599 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [push_permission_state] increase sequence to 1, crc 3048047181, actualSize 4
-12-23 15:26:21.080  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xb0], /data/user/0/com.freereels.app/files/mmkv/push_
-12-23 15:26:21.081  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732d663000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/push_]
-12-23 15:26:21.082  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xb1], /data/user/0/com.freereels.app/files/mmkv/push_.crc
-12-23 15:26:21.082  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732d5f0000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/push_.crc]
-12-23 15:26:21.086  4599  4599 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [push_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:21.087  4599  4599 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [push_] with 0 key-values
-12-23 15:26:21.087  4599  4599 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [push_] increase sequence to 1, crc 3048047181, actualSize 4
-12-23 15:26:21.108  4599  4795 D TrafficStats: tagSocket(162) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:21.175  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:21.175  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:21.175  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:21.185  4599  4649 D TrafficStats: tagSocket(166) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:21.196  4599  4765 D CompatibilityChangeReporter: Compat change id reported: 263076149; UID 10192; state: ENABLED
-12-23 15:26:21.230  4599  4765 W m.freereels.app: Accessing hidden method Landroid/telephony/TelephonyManager;->getNetworkOperator(I)Ljava/lang/String; (max-target-p, reflection, denied)
-12-23 15:26:21.230  4599  4765 W m.freereels.app: Accessing hidden method Landroid/telephony/TelephonyManager;->getNetworkOperatorName(I)Ljava/lang/String; (max-target-p, reflection, denied)
-12-23 15:26:21.230  4599  4765 W m.freereels.app: Accessing hidden method Landroid/telephony/TelephonyManager;->getSimOperator(I)Ljava/lang/String; (max-target-p, reflection, denied)
-12-23 15:26:21.230  4599  4765 W m.freereels.app: Accessing hidden method Landroid/telephony/TelephonyManager;->getSimOperatorName(I)Ljava/lang/String; (max-target-p, reflection, denied)
-12-23 15:26:21.230  4599  4765 W m.freereels.app: Accessing hidden method Landroid/telephony/TelephonyManager;->getSubscriberId(I)Ljava/lang/String; (max-target-p, reflection, denied)
-12-23 15:26:21.238  4599  4705 W m.freereels.app: No such thread for suspend: 0x7970115c8eb8:AdIdClientAutoDisconnectThread
-12-23 15:26:21.264  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xa0], /data/user/0/com.freereels.app/files/mmkv/AdWatchStore_
-12-23 15:26:21.264  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732d56e000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/AdWatchStore_]
-12-23 15:26:21.264  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xa5], /data/user/0/com.freereels.app/files/mmkv/AdWatchStore_.crc
-12-23 15:26:21.264  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732a4c5000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/AdWatchStore_.crc]
-12-23 15:26:21.264  4599  4647 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [AdWatchStore_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:21.264  4599  4647 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [AdWatchStore_] with 0 key-values
-12-23 15:26:21.264  4599  4647 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [AdWatchStore_] increase sequence to 1, crc 3048047181, actualSize 4
-12-23 15:26:21.265  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xab], /data/user/0/com.freereels.app/files/mmkv/AdWatchCommonStore
-12-23 15:26:21.266  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732a4c4000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/AdWatchCommonStore]
-12-23 15:26:21.266  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xad], /data/user/0/com.freereels.app/files/mmkv/AdWatchCommonStore.crc
-12-23 15:26:21.266  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732a4c3000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/AdWatchCommonStore.crc]
-12-23 15:26:21.266  4599  4647 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [AdWatchCommonStore] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:21.266  4599  4647 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [AdWatchCommonStore] with 0 key-values
-12-23 15:26:21.266  4599  4647 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [AdWatchCommonStore] increase sequence to 1, crc 3048047181, actualSize 4
-12-23 15:26:21.266  4599  4647 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [user_] increase sequence to 1, crc 3048047181, actualSize 4
-12-23 15:26:21.279  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:21.280  4599  4682 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
-12-23 15:26:21.281  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:21.282  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:21.294  4599  4748 W Settings: Setting adb_enabled has moved from android.provider.Settings.Secure to android.provider.Settings.Global.
-12-23 15:26:21.315  4599  4682 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
-12-23 15:26:21.332  4599  4682 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
-12-23 15:26:21.334  4599  4832 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:21.334  4599  4832 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
-12-23 15:26:21.351  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xba], /data/user/0/com.freereels.app/files/mmkv/un_read_message_info_85890506495
-12-23 15:26:21.358  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797328998000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/un_read_message_info_85890506495]
-12-23 15:26:21.359  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xbd], /data/user/0/com.freereels.app/files/mmkv/un_read_message_info_85890506495.crc
-12-23 15:26:21.361  4599  4734 I WebViewFactory: Loading com.google.android.webview version 113.0.5672.136 (code 567263637)
-12-23 15:26:21.362  4599  4830 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:21.365  4599  4830 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 0 key-values
-12-23 15:26:21.365  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 1, crc 3048047181, actualSize 4
---------- beginning of system
-12-23 15:26:21.372  4599  4765 E ActivityThread: Failed to find provider info for com.meizu.flyme.openidsdk
-12-23 15:26:21.372  4599  4765 E ActivityThread: Failed to find provider info for cn.nubia.identity
-12-23 15:26:21.377  4599  4646 I liteav  : [I][12-23/15:26:21.291+0.0][4599,4646][thread_manager.cc:369]cores num:2
-12-23 15:26:21.380  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732898f000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/un_read_message_info_85890506495.crc]
-12-23 15:26:21.382  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:21.382  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:21.382  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:21.387  4599  4765 E ActivityThread: Failed to find provider info for com.vivo.vms.IdProvider
-12-23 15:26:21.391  4599  4599 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [un_read_message_info_85890506495] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:21.404  4599  4599 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [un_read_message_info_85890506495] with 0 key-values
-12-23 15:26:21.407  4599  4734 W ziparchive: Unable to open '/data/app/~~4wWBMYGZqxXAtXj7WlRg4Q==/com.google.android.trichromelibrary_567263637-o7OXbq_ZR3u2bqDxoYgoRw==/TrichromeLibrary.dm': No such file or directory
-12-23 15:26:21.407  4599  4734 W ziparchive: Unable to open '/data/app/~~4wWBMYGZqxXAtXj7WlRg4Q==/com.google.android.trichromelibrary_567263637-o7OXbq_ZR3u2bqDxoYgoRw==/TrichromeLibrary.dm': No such file or directory
-12-23 15:26:21.408  4599  4734 W m.freereels.app: Entry not found
-12-23 15:26:21.420  4599  4830 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xb7], /data/user/0/com.freereels.app/files/mmkv/ab_scene
-12-23 15:26:21.421  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797326591000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ab_scene]
-12-23 15:26:21.421  4599  4830 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xb8], /data/user/0/com.freereels.app/files/mmkv/ab_scene.crc
-12-23 15:26:21.421  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732658f000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ab_scene.crc]
-12-23 15:26:21.422  4599  4830 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [ab_scene] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:21.422  4599  4830 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [ab_scene] with 0 key-values
-12-23 15:26:21.444  4599  4734 D nativeloader: Configuring clns-8 for other apk /data/app/~~4wWBMYGZqxXAtXj7WlRg4Q==/com.google.android.trichromelibrary_567263637-o7OXbq_ZR3u2bqDxoYgoRw==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~nzH8vefSHB-2CYGNOk9zug==/com.google.android.webview-o07XrmP2mbMuaWQQmhogKA==/lib/x86_64:/data/app/~~nzH8vefSHB-2CYGNOk9zug==/com.google.android.webview-o07XrmP2mbMuaWQQmhogKA==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~4wWBMYGZqxXAtXj7WlRg4Q==/com.google.android.trichromelibrary_567263637-o7OXbq_ZR3u2bqDxoYgoRw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
-12-23 15:26:21.447  4599  4734 D nativeloader: Configuring clns-9 for other apk /data/app/~~nzH8vefSHB-2CYGNOk9zug==/com.google.android.webview-o07XrmP2mbMuaWQQmhogKA==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~nzH8vefSHB-2CYGNOk9zug==/com.google.android.webview-o07XrmP2mbMuaWQQmhogKA==/lib/x86_64:/data/app/~~nzH8vefSHB-2CYGNOk9zug==/com.google.android.webview-o07XrmP2mbMuaWQQmhogKA==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~4wWBMYGZqxXAtXj7WlRg4Q==/com.google.android.trichromelibrary_567263637-o7OXbq_ZR3u2bqDxoYgoRw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
-12-23 15:26:21.485  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:21.485  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:21.485  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:21.518  4599  4837 I liteav  : [I][12-23/15:26:21.518+0.0][4599,4837][crash_report_impl.cc:114]exceptions record path:/data/user/0/com.freereels.app/cache/liteav/exceptions
-12-23 15:26:21.564  4599  4840 I liteav  : [I][12-23/15:26:21.564+0.0][4599,4840][log_setting.cc:141]Initialize success. path:/storage/emulated/0/Android/data/com.freereels.app/files/log/liteav
-12-23 15:26:21.566  4599  4708 W System  : Ignoring header If-None-Match because its value was null.
-12-23 15:26:21.581  4599  4659 W System  : Ignoring header If-None-Match because its value was null.
-12-23 15:26:21.585  4599  4652 W System  : Ignoring header If-None-Match because its value was null.
-12-23 15:26:21.585  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:21.586  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
-12-23 15:26:21.586  4599  4624 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
-12-23 15:26:21.626  4599  4708 D TrafficStats: tagSocket(201) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:21.636  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xcb], /data/user/0/com.freereels.app/files/mmkv/ai_watermark_store
-12-23 15:26:21.637  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7973231e7000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ai_watermark_store]
-12-23 15:26:21.637  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xcc], /data/user/0/com.freereels.app/files/mmkv/ai_watermark_store.crc
-12-23 15:26:21.637  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7973231e5000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ai_watermark_store.crc]
-12-23 15:26:21.637  4599  4647 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [ai_watermark_store] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:21.637  4599  4647 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [ai_watermark_store] with 0 key-values
-12-23 15:26:21.637  4599  4647 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [ai_watermark_store] increase sequence to 1, crc 3048047181, actualSize 4
-12-23 15:26:21.640  4599  4647 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [settings] file size from 4096 to 8192, incoming size:29, future usage:2046
-12-23 15:26:21.640  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79709312b000], oldPtr [0x79733d94f000], [/data/user/0/com.freereels.app/files/mmkv/settings]
-12-23 15:26:21.641  4599  4647 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [settings] increase sequence to 2, crc 2534009372, actualSize 3973
-12-23 15:26:21.645  4599  4652 D TrafficStats: tagSocket(188) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:21.648  4599  4659 D TrafficStats: tagSocket(193) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:21.658  4599  4734 I m.freereels.app: Waiting for a blocking GC ClassLinker
-12-23 15:26:21.670  4599  4647 I MMKV    : <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
-12-23 15:26:21.671  4599  4646 I liteav  : [I][12-23/15:26:21.671+0.0][4599,4646][house_builder_impl.cc:283]SetHouse:type:0, url:https://1330807398.trtcube-license.cn/license/v2/1330807398_1/v_cube.license, backup_url:, request_id:-1, download_count:0, last_download_time:0
-12-23 15:26:21.674  4599  4646 I liteav  : [I][12-23/15:26:21.674+0.0][4599,4646][log_setting.cc:216]SetLogLevel:kNone = 5
-12-23 15:26:21.676  4599  4848 W liteav  : [W][12-23/15:26:21.676+0.0][4599,4848][log_jni.cc:38]HouseBuilderPlatformAndroid: read asset file failed.
-12-23 15:26:21.683  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xd7], /data/user/0/com.freereels.app/files/mmkv/reward_store_
-12-23 15:26:21.683  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732633a000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/reward_store_]
-12-23 15:26:21.683  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xd8], /data/user/0/com.freereels.app/files/mmkv/reward_store_.crc
-12-23 15:26:21.683  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797326339000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/reward_store_.crc]
-12-23 15:26:21.683  4599  4647 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [reward_store_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:21.683  4599  4647 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [reward_store_] with 0 key-values
-12-23 15:26:21.683  4599  4647 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [reward_store_] increase sequence to 1, crc 3048047181, actualSize 4
-12-23 15:26:21.686  4599  4624 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
-12-23 15:26:21.686  4599  4624 W m.freereels.app: Reached maximum number of hidden api access warnings.
-12-23 15:26:21.762  4599  4646 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xdb], /data/user/0/com.freereels.app/files/mmkv/video_progress
-12-23 15:26:21.762  4599  4646 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7970917c1000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/video_progress]
-12-23 15:26:21.762  4599  4646 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xdc], /data/user/0/com.freereels.app/files/mmkv/video_progress.crc
-12-23 15:26:21.763  4599  4646 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7970917c0000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/video_progress.crc]
-12-23 15:26:21.763  4599  4646 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [video_progress] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:21.763  4599  4646 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [video_progress] with 0 key-values
-12-23 15:26:21.781  4599  4852 D TrafficStats: tagSocket(218) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:21.888  4599  4779 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [settings] file size from 8192 to 16384, incoming size:492, future usage:4416
-12-23 15:26:21.888  4599  4779 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708f7c0000], oldPtr [0x79709312b000], [/data/user/0/com.freereels.app/files/mmkv/settings]
-12-23 15:26:21.889  4599  4779 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [settings] increase sequence to 3, crc 411804569, actualSize 8181
-12-23 15:26:21.889  4599  4779 I MMKV    : <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
-12-23 15:26:21.963  4599  4855 D TrafficStats: tagSocket(223) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:21.978  4599  4862 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x8d], /data/user/0/com.freereels.app/files/mmkv/share_store
-12-23 15:26:21.986  4599  4862 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c2d8000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/share_store]
-12-23 15:26:21.987  4599  4862 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xdd], /data/user/0/com.freereels.app/files/mmkv/share_store.crc
-12-23 15:26:21.990  4599  4862 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c2d7000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/share_store.crc]
-12-23 15:26:21.991  4599  4862 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [share_store] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:21.995  4599  4860 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xde], /data/user/0/com.freereels.app/files/mmkv/low_active_state_
-12-23 15:26:21.995  4599  4860 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c2d6000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/low_active_state_]
-12-23 15:26:21.995  4599  4860 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xe0], /data/user/0/com.freereels.app/files/mmkv/low_active_state_.crc
-12-23 15:26:21.995  4599  4860 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c2d5000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/low_active_state_.crc]
-12-23 15:26:21.995  4599  4860 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [low_active_state_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:21.995  4599  4860 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [low_active_state_] with 0 key-values
-12-23 15:26:21.996  4599  4860 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [low_active_state_] increase sequence to 1, crc 3048047181, actualSize 4
-12-23 15:26:21.998  4599  4862 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [share_store] with 0 key-values
-12-23 15:26:22.005  4599  4862 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [share_store] increase sequence to 1, crc 1201007693, actualSize 4
-12-23 15:26:22.010  4599  4860 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xe4], /data/user/0/com.freereels.app/files/mmkv/AdWatchStore_85890506495
-12-23 15:26:22.010  4599  4860 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c2d3000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/AdWatchStore_85890506495]
-12-23 15:26:22.010  4599  4860 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xe5], /data/user/0/com.freereels.app/files/mmkv/AdWatchStore_85890506495.crc
-12-23 15:26:22.010  4599  4860 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c2d2000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/AdWatchStore_85890506495.crc]
-12-23 15:26:22.010  4599  4860 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [AdWatchStore_85890506495] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:22.010  4599  4860 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [AdWatchStore_85890506495] with 0 key-values
-12-23 15:26:22.010  4599  4860 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [AdWatchStore_85890506495] increase sequence to 1, crc 1201007693, actualSize 4
-12-23 15:26:22.017  4599  4860 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [settings] file size from 16384 to 65536, incoming size:31208, future usage:19881
-12-23 15:26:22.017  4599  4860 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c2c2000], oldPtr [0x79708f7c0000], [/data/user/0/com.freereels.app/files/mmkv/settings]
-12-23 15:26:22.017  4599  4860 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [settings] increase sequence to 4, crc 221881005, actualSize 8434
-12-23 15:26:22.017  4599  4860 I MMKV    : <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
-12-23 15:26:22.073  4599  4599 D CompatibilityChangeReporter: Compat change id reported: 210923482; UID 10192; state: ENABLED
-12-23 15:26:22.134  4599  4599 W sm-thread-http2: type=1400 audit(0.0:38): avc:  denied  { read } for  name="system" dev="dm-40" ino=262145 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:system_data_file:s0 tclass=dir permissive=0 app=com.freereels.app
-12-23 15:26:22.158  4599  4599 W sm-thread-http2: type=1400 audit(0.0:39): avc:  denied  { read } for  name="system" dev="dm-40" ino=262145 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:system_data_file:s0 tclass=dir permissive=0 app=com.freereels.app
-12-23 15:26:22.198  4599  4613 I m.freereels.app: Background concurrent copying GC freed 442346(22MB) AllocSpace objects, 177(27MB) LOS objects, 49% free, 22MB/44MB, paused 568us,28us total 595.873ms
-12-23 15:26:22.198  4599  4734 I m.freereels.app: WaitForGcToComplete blocked ClassLinker on Background for 539.765ms
-12-23 15:26:22.207  4599  4830 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_event_store]
-12-23 15:26:22.207  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 2, crc 0, actualSize 0
-12-23 15:26:22.207  4599  4830 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_event_store]
-12-23 15:26:22.208  4599  4830 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:22.209  4599  4830 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_event_store] has flag [0]
-12-23 15:26:22.209  4599  4830 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:22.209  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797338ae3000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:22.209  4599  4830 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
-12-23 15:26:22.209  4599  4830 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 0 key-values
-12-23 15:26:22.209  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 3, crc 1201007693, actualSize 4
-12-23 15:26:22.214  4599  4599 W sm-thread-http2: type=1400 audit(0.0:40): avc:  denied  { read } for  name="system" dev="dm-40" ino=262145 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:system_data_file:s0 tclass=dir permissive=0 app=com.freereels.app
-12-23 15:26:22.227  4599  4830 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [star_logger_event_store] file size from 4096 to 8192, incoming size:453, future usage:3720
-12-23 15:26:22.227  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c1fe000], oldPtr [0x797338ae3000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:22.227  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 4, crc 4204012646, actualSize 3724
-12-23 15:26:22.227  4599  4830 I MMKV    : <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
-12-23 15:26:22.229  4599  4734 I cr_WVCFactoryProvider: Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
-12-23 15:26:22.270  4599  4599 W sm-thread-http2: type=1400 audit(0.0:41): avc:  denied  { getattr } for  path="/proc/4599/net/arp" dev="proc" ino=4026532042 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:22.303  4599  4748 W libc    : Access denied finding property "ro.debuggable"
-12-23 15:26:22.303  4599  4748 W libc    : Access denied finding property "ro.secure"
-12-23 15:26:22.304  4599  4748 W libc    : Access denied finding property "sys.boot.reason"
-12-23 15:26:22.304  4599  4748 W libc    : Access denied finding property "qemu.sf.lcd_density"
-12-23 15:26:22.302  4599  4599 W sm-thread-http2: type=1400 audit(0.0:42): avc:  denied  { read } for  name="arp" dev="proc" ino=4026532042 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_net:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:22.302  4599  4599 W sm-thread-http2: type=1400 audit(0.0:43): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:22.329  4599  4748 W libc    : Access denied finding property "ro.boot.bootreason"
-12-23 15:26:22.302  4599  4599 W sm-thread-http2: type=1400 audit(0.0:44): avc:  denied  { read } for  name="u:object_r:userdebug_or_eng_prop:s0" dev="tmpfs" ino=320 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:userdebug_or_eng_prop:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:22.359  4599  4860 W m.freereels.app: Long monitor contention with owner FAN:ASYNC #2 (4734) at android.content.pm.PackageInfo android.webkit.WebViewFactory.getLoadedPackageInfo()(WebViewFactory.java:262) waiters=0 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 252ms
-12-23 15:26:22.360  4599  4875 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.freereels.app/app_webview/variations_seed_new"
-12-23 15:26:22.360  4599  4875 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.freereels.app/app_webview/variations_seed"
-12-23 15:26:22.360  4599  4875 I cr_VariationsUtils: Requesting new seed from IVariationsSeedServer
-12-23 15:26:22.302  4599  4599 W sm-thread-http2: type=1400 audit(0.0:45): avc:  denied  { read } for  name="u:object_r:system_boot_reason_prop:s0" dev="tmpfs" ino=293 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:system_boot_reason_prop:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:22.302  4599  4599 W sm-thread-http2: type=1400 audit(0.0:46): avc:  denied  { read } for  name="u:object_r:qemu_sf_lcd_density_prop:s0" dev="tmpfs" ino=263 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:qemu_sf_lcd_density_prop:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:22.457  4599  4830 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_event_store]
-12-23 15:26:22.457  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c1fe000], oldPtr [0x79708c1fe000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:22.457  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 5, crc 0, actualSize 0
-12-23 15:26:22.458  4599  4830 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_event_store]
-12-23 15:26:22.459  4599  4830 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:22.459  4599  4830 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_event_store] has flag [0]
-12-23 15:26:22.459  4599  4830 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:22.459  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c1ff000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:22.459  4599  4830 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
-12-23 15:26:22.459  4599  4830 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 0 key-values
-12-23 15:26:22.459  4599  4830 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [star_logger_event_store] file size from 4096 to 1048576, incoming size:70807, future usage:566520
-12-23 15:26:22.460  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x796ff1b62000], oldPtr [0x79708c1ff000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:22.460  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 6, crc 1201007693, actualSize 4
-12-23 15:26:22.474  4599  4860 I cr_LibraryLoader: Successfully loaded native library
-12-23 15:26:22.474  4599  4860 I cr_CachingUmaRecorder: Flushed 8 samples from 8 histograms.
-12-23 15:26:22.612  4599  4727 D TrafficStats: tagSocket(236) with statsTag=0x4e864ee, statsUid=-1
-12-23 15:26:22.737  4599  4599 D CompatibilityChangeReporter: Compat change id reported: 214741472; UID 10192; state: ENABLED
-12-23 15:26:22.781  4599  4719 E OpenGLRenderer: Unable to match the desired swap behavior.
-12-23 15:26:22.859  4599  4731 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x121], /data/user/0/com.freereels.app/files/mmkv/h265_downgrade
-12-23 15:26:22.860  4599  4731 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7970824e2000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/h265_downgrade]
-12-23 15:26:22.860  4599  4731 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x124], /data/user/0/com.freereels.app/files/mmkv/h265_downgrade.crc
-12-23 15:26:22.860  4599  4731 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7970824e0000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/h265_downgrade.crc]
-12-23 15:26:22.860  4599  4731 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [h265_downgrade] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:22.860  4599  4731 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [h265_downgrade] with 0 key-values
-12-23 15:26:22.860  4599  4731 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [h265_downgrade] increase sequence to 1, crc 1201007693, actualSize 4
-12-23 15:26:23.027  4599  4655 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x6a], /data/user/0/com.freereels.app/files/mmkv/episode_challenge_reporter_
-12-23 15:26:23.027  4599  4655 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797082277000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/episode_challenge_reporter_]
-12-23 15:26:23.027  4599  4655 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xda], /data/user/0/com.freereels.app/files/mmkv/episode_challenge_reporter_.crc
-12-23 15:26:23.027  4599  4655 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797082276000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/episode_challenge_reporter_.crc]
-12-23 15:26:23.030  4599  4655 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [episode_challenge_reporter_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:23.030  4599  4655 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [episode_challenge_reporter_] with 0 key-values
-12-23 15:26:23.030  4599  4655 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [episode_challenge_reporter_] increase sequence to 1, crc 906584174, actualSize 4
-12-23 15:26:23.049  4599  4599 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@a86b254
-12-23 15:26:23.191  4599  4731 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [ddns_storage] increase sequence to 1, crc 906584174, actualSize 4
-12-23 15:26:23.494  4599  4599 W thread_watchdog: type=1400 audit(0.0:56): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:23.597  4599  4613 I m.freereels.app: Background young concurrent copying GC freed 711596(26MB) AllocSpace objects, 73(2476KB) LOS objects, 57% free, 17MB/41MB, paused 97us,28us total 124.261ms
-12-23 15:26:23.700  4599  4714 D TrafficStats: tagSocket(85) with statsTag=0x4e864ee, statsUid=-1
-12-23 15:26:23.846  4599  4748 D TrafficStats: tagSocket(153) with statsTag=0x4db64063, statsUid=-1
-12-23 15:26:24.182  4599  4727 D TrafficStats: tagSocket(73) with statsTag=0x4e864ee, statsUid=-1
-12-23 15:26:24.407  4599  4901 D TrafficStats: tagSocket(76) with statsTag=0x4e864ee, statsUid=-1
-12-23 15:26:24.451  4599  4613 I m.freereels.app: Background young concurrent copying GC freed 725420(24MB) AllocSpace objects, 13(580KB) LOS objects, 56% free, 18MB/41MB, paused 9.041ms,31us total 120.865ms
-12-23 15:26:24.479  4599  4716 D TrafficStats: tagSocket(157) with statsTag=0x4e864ee, statsUid=-1
-12-23 15:26:24.617  4599  4599 D CompatibilityChangeReporter: Compat change id reported: 171228096; UID 10192; state: ENABLED
-12-23 15:26:24.676  4599  4646 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x125], /data/user/0/com.freereels.app/files/mmkv/Theater_
-12-23 15:26:24.676  4599  4646 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732ddfb000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/Theater_]
-12-23 15:26:24.676  4599  4646 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x126], /data/user/0/com.freereels.app/files/mmkv/Theater_.crc
-12-23 15:26:24.677  4599  4646 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732ddfa000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/Theater_.crc]
-12-23 15:26:24.677  4599  4646 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [Theater_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:24.677  4599  4646 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [Theater_] with 0 key-values
-12-23 15:26:24.693  4599  4599 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-23 15:26:24.693  4599  4599 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-23 15:26:24.695  4599  4646 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x127], /data/user/0/com.freereels.app/files/mmkv/vip_benefits
-12-23 15:26:24.697  4599  4646 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732ddf8000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/vip_benefits]
-12-23 15:26:24.697  4599  4646 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x128], /data/user/0/com.freereels.app/files/mmkv/vip_benefits.crc
-12-23 15:26:24.698  4599  4646 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732ddf7000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/vip_benefits.crc]
-12-23 15:26:24.698  4599  4646 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [vip_benefits] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:24.698  4599  4646 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [vip_benefits] with 0 key-values
-12-23 15:26:24.698  4599  4646 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [vip_benefits] increase sequence to 1, crc 3763678929, actualSize 4
-12-23 15:26:24.721  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x129], /data/user/0/com.freereels.app/files/mmkv/playback_store
-12-23 15:26:24.725  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732ddf6000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/playback_store]
-12-23 15:26:24.726  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x12a], /data/user/0/com.freereels.app/files/mmkv/playback_store.crc
-12-23 15:26:24.726  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732ddf5000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/playback_store.crc]
-12-23 15:26:24.726  4599  4599 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [playback_store] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:24.726  4599  4599 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [playback_store] with 0 key-values
-12-23 15:26:24.823  4599  4719 E OpenGLRenderer: Unable to match the desired swap behavior.
-12-23 15:26:24.846  4599  4662 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xcf], /data/user/0/com.freereels.app/files/mmkv/comment_info_
-12-23 15:26:24.846  4599  4662 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732dd17000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/comment_info_]
-12-23 15:26:24.846  4599  4662 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xd0], /data/user/0/com.freereels.app/files/mmkv/comment_info_.crc
-12-23 15:26:24.846  4599  4662 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732dd16000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/comment_info_.crc]
-12-23 15:26:24.847  4599  4662 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [comment_info_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:24.847  4599  4662 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [comment_info_] with 0 key-values
-12-23 15:26:24.847  4599  4662 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [comment_info_] increase sequence to 1, crc 3763678929, actualSize 4
-12-23 15:26:24.850  4599  4662 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [Theater_] increase sequence to 1, crc 3763678929, actualSize 4
-12-23 15:26:24.910  4599  4729 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x12f], /data/user/0/com.freereels.app/files/mmkv/SubTabTheater_
-12-23 15:26:24.912  4599  4729 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732dd18000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/SubTabTheater_]
-12-23 15:26:24.912  4599  4729 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x130], /data/user/0/com.freereels.app/files/mmkv/SubTabTheater_.crc
-12-23 15:26:24.912  4599  4729 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732dd13000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/SubTabTheater_.crc]
-12-23 15:26:24.912  4599  4729 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [SubTabTheater_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:24.912  4599  4729 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [SubTabTheater_] with 0 key-values
-12-23 15:26:25.007  4599  4646 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x132], /data/user/0/com.freereels.app/files/mmkv/ugc_rules
-12-23 15:26:25.008  4599  4646 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79732628a000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ugc_rules]
-12-23 15:26:25.008  4599  4646 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x133], /data/user/0/com.freereels.app/files/mmkv/ugc_rules.crc
-12-23 15:26:25.008  4599  4646 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797326289000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ugc_rules.crc]
-12-23 15:26:25.009  4599  4646 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [ugc_rules] with 0 actual size, file size 4096, InterProcess 1, meta info version:0
-12-23 15:26:25.009  4599  4646 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [ugc_rules] with 0 key-values
-12-23 15:26:25.009  4599  4646 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [ugc_rules] increase sequence to 1, crc 393579130, actualSize 4
-12-23 15:26:25.142  4599  4599 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@8d9676e
-12-23 15:26:25.159  4599  4599 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [un_read_message_info_85890506495] increase sequence to 1, crc 393579130, actualSize 4
-12-23 15:26:25.300  4599  4646 E HttpRequestThrowable: error: HTTP 404 }
-12-23 15:26:25.324  4599  4646 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [SubTabTheater_] file size from 4096 to 1048576, incoming size:111251, future usage:890072
-12-23 15:26:25.325  4599  4646 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x796fe3bdc000], oldPtr [0x79732dd18000], [/data/user/0/com.freereels.app/files/mmkv/SubTabTheater_]
-12-23 15:26:25.326  4599  4646 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [SubTabTheater_] increase sequence to 1, crc 393579130, actualSize 4
-12-23 15:26:25.425  4599  4655 W libc    : Access denied finding property "ro.vendor.qti.soc_name"
-12-23 15:26:25.425  4599  4655 W libc    : Access denied finding property "ro.vendor.qti.soc_model"
-12-23 15:26:25.425  4599  4655 W libc    : Access denied finding property "vendor.hw.platform"
-12-23 15:26:25.425  4599  4655 W libc    : Access denied finding property "ro.hardware.chipname"
-12-23 15:26:25.443  4599  4737 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [skin_store] increase sequence to 1, crc 393579130, actualSize 4
-12-23 15:26:25.494  4599  4599 W thread_watchdog: type=1400 audit(0.0:61): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:25.507  4599  4719 E OpenGLRenderer: Unable to match the desired swap behavior.
-12-23 15:26:25.536  4599  4730 E HttpRequestThrowable: error: no pop-up}
-12-23 15:26:25.540  4599  5151 D TrafficStats: tagSocket(327) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:25.540  4599  5147 D TrafficStats: tagSocket(338) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:25.543  4599  4655 I DrmHalHidl: No hidl drm factories found
-12-23 15:26:25.543  4599  4655 E DrmHalHidl: Failed to find passthrough drm factories
-12-23 15:26:25.544  4599  4855 D TrafficStats: tagSocket(308) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:25.544  4599  5143 D TrafficStats: tagSocket(324) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:25.576  4599  5156 D TrafficStats: tagSocket(6) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:25.605  4599  4655 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
-12-23 15:26:25.605  4599  4655 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
-12-23 15:26:25.632  4599  4655 I DrmHalHidl: No hidl drm factories found
-12-23 15:26:25.632  4599  4655 E DrmHalHidl: Failed to find passthrough drm factories
-12-23 15:26:25.637  4599  4655 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
-12-23 15:26:25.638  4599  4655 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
-12-23 15:26:25.645  4599  4655 I DrmHalHidl: No hidl drm factories found
-12-23 15:26:25.646  4599  4655 E DrmHalHidl: Failed to find passthrough drm factories
-12-23 15:26:25.646  4599  4655 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/clearkey]
-12-23 15:26:25.646  4599  4655 I DrmUtils: found IDrmFactory. Instance name:[android.hardware.drm.IDrmFactory/widevine]
-12-23 15:26:26.015  4599  4655 D JniHelper: JniHelper::setJavaVM(0x79729317cbd0), pthread_self() = 133522449075440
-12-23 15:26:26.032  4599  4655 I JNI_DownloadProxy: initService
-12-23 15:26:26.182  4599  4830 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_event_store]
-12-23 15:26:26.182  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x796ff1b62000], oldPtr [0x796ff1b62000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:26.182  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 7, crc 0, actualSize 0
-12-23 15:26:26.186  4599  4830 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_event_store]
-12-23 15:26:26.186  4599  4830 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:26.186  4599  4830 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_event_store] has flag [0]
-12-23 15:26:26.186  4599  4830 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:26.186  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797073408000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:26.186  4599  4830 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
-12-23 15:26:26.186  4599  4830 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 0 key-values
-12-23 15:26:26.440  4599  4613 W m.freereels.app: Cleared Reference was only reachable from finalizer (only reported once)
-12-23 15:26:26.499  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 8, crc 3181488011, actualSize 4
-12-23 15:26:26.503  4599  4830 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [star_logger_event_store] file size from 4096 to 32768, incoming size:2717, future usage:21288
-12-23 15:26:26.509  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79702ff95000], oldPtr [0x797073408000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:26.509  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 9, crc 3386013340, actualSize 2601
-12-23 15:26:26.509  4599  4830 I MMKV    : <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
-12-23 15:26:26.666  4599  4830 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_event_store]
-12-23 15:26:26.679  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79702ff95000], oldPtr [0x79702ff95000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:26.679  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 10, crc 0, actualSize 0
-12-23 15:26:26.680  4599  4830 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_event_store]
-12-23 15:26:26.680  4599  4830 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:26.680  4599  4830 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_event_store] has flag [0]
-12-23 15:26:26.680  4599  4830 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:26.680  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79702ff9c000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:26.680  4599  4830 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
-12-23 15:26:26.680  4599  4830 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 0 key-values
-12-23 15:26:26.790  4599  4719 D EGL_emulation: app_time_stats: avg=61.36ms min=1.79ms max=920.92ms count=27
-12-23 15:26:27.283  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 11, crc 1930530550, actualSize 4
-12-23 15:26:27.494  4599  4599 W thread_watchdog: type=1400 audit(0.0:62): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:27.793  4599  4719 D EGL_emulation: app_time_stats: avg=501.34ms min=228.49ms max=774.20ms count=2
-12-23 15:26:28.129  4599  4830 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_event_store]
-12-23 15:26:28.130  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 12, crc 0, actualSize 0
-12-23 15:26:28.131  4599  4830 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_event_store]
-12-23 15:26:28.132  4599  4830 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:28.132  4599  4830 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_event_store] has flag [0]
-12-23 15:26:28.132  4599  4830 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:28.132  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797335ffb000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:28.132  4599  4830 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
-12-23 15:26:28.132  4599  4830 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 0 key-values
-12-23 15:26:29.494  4599  4599 W thread_watchdog: type=1400 audit(0.0:63): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:29.786  4599  4719 D EGL_emulation: app_time_stats: avg=996.36ms min=994.42ms max=998.31ms count=2
-12-23 15:26:30.597  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 13, crc 2752597385, actualSize 4
-12-23 15:26:30.792  4599  4719 D EGL_emulation: app_time_stats: avg=1005.67ms min=1005.67ms max=1005.67ms count=1
-12-23 15:26:30.868  4599  4730 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x139], /data/user/0/com.freereels.app/files/mmkv/drama_info_
-12-23 15:26:30.868  4599  4730 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79702f772000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/drama_info_]
-12-23 15:26:30.868  4599  4730 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x145], /data/user/0/com.freereels.app/files/mmkv/drama_info_.crc
-12-23 15:26:30.868  4599  4730 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7970154a0000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/drama_info_.crc]
-12-23 15:26:30.868  4599  4730 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [drama_info_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:30.868  4599  4730 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [drama_info_] with 0 key-values
-12-23 15:26:30.875  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x146], /data/user/0/com.freereels.app/files/mmkv/video_reward_reporter_
-12-23 15:26:30.875  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79701549f000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/video_reward_reporter_]
-12-23 15:26:30.875  4599  4599 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x158], /data/user/0/com.freereels.app/files/mmkv/video_reward_reporter_.crc
-12-23 15:26:30.875  4599  4599 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79701549e000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/video_reward_reporter_.crc]
-12-23 15:26:30.875  4599  4599 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [video_reward_reporter_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:30.875  4599  4599 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [video_reward_reporter_] with 0 key-values
-12-23 15:26:30.914  4599  4599 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
-12-23 15:26:30.914  4599  4599 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
-12-23 15:26:30.930  4599  4719 E OpenGLRenderer: Unable to match the desired swap behavior.
-12-23 15:26:30.942  4599  4647 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [ab_scene] increase sequence to 1, crc 2752597385, actualSize 4
-12-23 15:26:30.962  4599  4863 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [settings] file size from 65536 to 131072, incoming size:492, future usage:22444
-12-23 15:26:30.962  4599  4863 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797015465000], oldPtr [0x79708c2c2000], [/data/user/0/com.freereels.app/files/mmkv/settings]
-12-23 15:26:30.964  4599  4863 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [settings] increase sequence to 5, crc 3152174282, actualSize 44219
-12-23 15:26:30.964  4599  4863 I MMKV    : <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
-12-23 15:26:30.979  4599  4647 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [user_] file size from 4096 to 8192, incoming size:1847, future usage:1512
-12-23 15:26:30.979  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c2cf000], oldPtr [0x797338a00000], [/data/user/0/com.freereels.app/files/mmkv/user_]
-12-23 15:26:30.979  4599  4647 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [user_] increase sequence to 2, crc 196925506, actualSize 1350
-12-23 15:26:30.979  4599  4647 I MMKV    : <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
-12-23 15:26:30.982  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x162], /data/user/0/com.freereels.app/files/mmkv/WalletInfoStore_
-12-23 15:26:30.982  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797338a00000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/WalletInfoStore_]
-12-23 15:26:30.982  4599  4647 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x164], /data/user/0/com.freereels.app/files/mmkv/WalletInfoStore_.crc
-12-23 15:26:30.982  4599  4647 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x79708c2ce000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/WalletInfoStore_.crc]
-12-23 15:26:30.982  4599  4647 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [WalletInfoStore_] with 0 actual size, file size 4096, InterProcess 0, meta info version:0
-12-23 15:26:30.982  4599  4647 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [WalletInfoStore_] with 0 key-values
-12-23 15:26:30.982  4599  4647 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [WalletInfoStore_] increase sequence to 1, crc 2752597385, actualSize 4
-12-23 15:26:31.075  4599  4830 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [star_logger_event_store] file size from 4096 to 16384, incoming size:925, future usage:4496
-12-23 15:26:31.075  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797015461000], oldPtr [0x797335ffb000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:31.075  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 14, crc 2572674712, actualSize 3563
-12-23 15:26:31.075  4599  4830 I MMKV    : <MMKV.cpp:1170::sync> MMKV::sync, SyncFlag = 1
-12-23 15:26:31.197  4599  4830 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_event_store]
-12-23 15:26:31.197  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797015461000], oldPtr [0x797015461000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:31.197  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 15, crc 0, actualSize 0
-12-23 15:26:31.198  4599  4830 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_event_store]
-12-23 15:26:31.198  4599  4830 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:31.198  4599  4830 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_event_store] has flag [0]
-12-23 15:26:31.198  4599  4830 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x49], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:31.198  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797335ffb000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:31.198  4599  4830 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
-12-23 15:26:31.198  4599  4830 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 0 key-values
-12-23 15:26:31.211  4599  4830 I MMKV    : <MMKV_IO.cpp:432::expandAndWriteBack> extending [star_logger_event_store] file size from 4096 to 1048576, incoming size:70807, future usage:566520
-12-23 15:26:31.211  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x796fc2fac000], oldPtr [0x797335ffb000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:31.212  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 16, crc 366576569, actualSize 4
-12-23 15:26:31.494  4599  4599 W thread_watchdog: type=1400 audit(0.0:64): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:33.494  4599  4599 W thread_watchdog: type=1400 audit(0.0:65): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:34.068  4599  4719 D EGL_emulation: app_time_stats: avg=1564.05ms min=58.68ms max=3069.41ms count=2
-12-23 15:26:35.494  4599  4599 W thread_watchdog: type=1400 audit(0.0:66): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:37.498  4599  4599 W thread_watchdog: type=1400 audit(0.0:67): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:39.136  4599  4830 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_event_store]
-12-23 15:26:39.136  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x796fc2fac000], oldPtr [0x796fc2fac000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:39.137  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 17, crc 0, actualSize 0
-12-23 15:26:39.137  4599  4830 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_event_store]
-12-23 15:26:39.137  4599  4830 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x49], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:39.137  4599  4830 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_event_store] has flag [0]
-12-23 15:26:39.137  4599  4830 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x49], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
-12-23 15:26:39.137  4599  4830 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x797013d11000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
-12-23 15:26:39.137  4599  4830 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
-12-23 15:26:39.137  4599  4830 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 0 key-values
-12-23 15:26:39.498  4599  4599 W thread_watchdog: type=1400 audit(0.0:68): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:41.498  4599  4599 W thread_watchdog: type=1400 audit(0.0:69): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:43.502  4599  4599 W thread_watchdog: type=1400 audit(0.0:70): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:45.055  4599  4621 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10192; state: ENABLED
-12-23 15:26:45.502  4599  4599 W thread_watchdog: type=1400 audit(0.0:71): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:47.502  4599  4599 W thread_watchdog: type=1400 audit(0.0:76): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:49.163  4599  5656 I ActivityThread: Removing dead content provider:android.content.ContentProviderProxy@1f5bda4
-12-23 15:26:49.163  4599  5656 I ActivityThread: Removing dead content provider:android.content.ContentProviderProxy@1f5bda4
-12-23 15:26:49.502  4599  4599 W thread_watchdog: type=1400 audit(0.0:77): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:51.502  4599  4599 W thread_watchdog: type=1400 audit(0.0:80): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:53.502  4599  4599 W thread_watchdog: type=1400 audit(0.0:81): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:53.992  4599  4654 D TrafficStats: tagSocket(188) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:55.017  4599  4830 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 18, crc 3197791941, actualSize 4
-12-23 15:26:55.502  4599  4599 W thread_watchdog: type=1400 audit(0.0:82): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:57.502  4599  4599 W thread_watchdog: type=1400 audit(0.0:83): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
-12-23 15:26:59.210  4599  4654 D TrafficStats: tagSocket(194) with statsTag=0xffffffff, statsUid=-1
-12-23 15:26:59.502  4599  4599 W thread_watchdog: type=1400 audit(0.0:84): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+12-23 15:32:58.307  5466  5466 I m.freereels.app: Using CollectorTypeCC GC.
+12-23 15:32:58.307  5466  5466 W m.freereels.app: Unexpected CPU variant for x86: x86_64.
+12-23 15:32:58.307  5466  5466 W m.freereels.app: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-23 15:32:58.348  5466  5466 I ndk_translation: Initialized NDK translation (aarch64), version 0.2.3
+12-23 15:32:58.527  5466  5466 E m.freereels.app: Not starting debugger since process cannot load the jdwp agent.
+12-23 15:32:58.589  5466  5466 D CompatibilityChangeReporter: Compat change id reported: 171979766; UID 10192; state: ENABLED
+12-23 15:32:58.589  5466  5466 D CompatibilityChangeReporter: Compat change id reported: 242716250; UID 10192; state: ENABLED
+12-23 15:32:58.592  5466  5466 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=36, uses_libraries=ALL, library_path=/data/app/~~5GJCvNSW7_oVOos8uvOAoA==/com.freereels.app-9yQu4eP8H7QdSZlUm0H5Dw==/lib/arm64:/data/app/~~5GJCvNSW7_oVOos8uvOAoA==/com.freereels.app-9yQu4eP8H7QdSZlUm0H5Dw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.freereels.app
+12-23 15:32:58.611  5466  5466 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-23 15:32:58.611  5466  5466 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-23 15:32:58.654  5466  5466 D nativeloader: Configuring clns-7 for other apk /data/app/~~5GJCvNSW7_oVOos8uvOAoA==/com.freereels.app-9yQu4eP8H7QdSZlUm0H5Dw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~5GJCvNSW7_oVOos8uvOAoA==/com.freereels.app-9yQu4eP8H7QdSZlUm0H5Dw==/lib/arm64:/data/app/~~5GJCvNSW7_oVOos8uvOAoA==/com.freereels.app-9yQu4eP8H7QdSZlUm0H5Dw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.freereels.app
+12-23 15:32:58.700  5466  5466 V GraphicsEnvironment: Currently set values for:
+12-23 15:32:58.700  5466  5466 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-23 15:32:58.700  5466  5466 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-23 15:32:58.704  5466  5466 V GraphicsEnvironment: ANGLE GameManagerService for com.freereels.app: false
+12-23 15:32:58.704  5466  5466 V GraphicsEnvironment: com.freereels.app is not listed in per-application setting
+12-23 15:32:58.704  5466  5466 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-23 15:32:58.719  5466  5466 W m.freereels.app: Accessing hidden method Ldalvik/system/VMRuntime;->setHiddenApiExemptions([Ljava/lang/String;)V (blocked,core-platform-api, reflection, denied)
+12-23 15:32:58.719  5466  5466 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:58.719  5466  5466 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:58.719  5466  5466 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:58.720  5466  5466 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:58.720  5466  5466 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:58.720  5466  5466 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:58.756  5466  5466 I MultiDex: VM with version 2.1.0 has multidex support
+12-23 15:32:58.756  5466  5466 I MultiDex: install
+12-23 15:32:58.756  5466  5466 I MultiDex: VM has multidex support, MultiDex support library is disabled.
+12-23 15:32:58.799  5466  5466 D CompatibilityChangeReporter: Compat change id reported: 183155436; UID 10192; state: ENABLED
+12-23 15:32:58.835  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:58.835  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:58.835  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:58.871  5466  5466 D CompatibilityChangeReporter: Compat change id reported: 3400644; UID 10192; state: ENABLED
+12-23 15:32:58.939  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:58.939  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:58.939  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:58.958  5466  5494 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-23 15:32:58.958  5466  5494 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.dm': No such file or directory
+12-23 15:32:58.985  5466  5466 I MMKV    : <MMKV.cpp:166::initialize> version v1.3.14, page size 4096, arch arm64-v8a
+12-23 15:32:58.990  5466  5466 I MMKV    : <MMKV.cpp:179::initialize> armv8 AES instructions is not supported
+12-23 15:32:58.990  5466  5466 I MMKV    : <MMKV.cpp:187::initialize> armv8 CRC32 instructions is not supported
+12-23 15:32:58.997  5466  5466 I MMKV    : <MMKV.cpp:225::initializeMMKV> root dir: /data/user/0/com.freereels.app/files/mmkv
+12-23 15:32:58.989  5466  5466 W m.freereels.app: type=1400 audit(0.0:61): avc:  denied  { getattr } for  path="/dev/pmsg0" dev="tmpfs" ino=397 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=com.freereels.app
+12-23 15:32:59.016  5466  5466 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x49], /data/user/0/com.freereels.app/files/mmkv/settings
+12-23 15:32:59.016  5466  5466 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e55577000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/settings]
+12-23 15:32:59.016  5466  5466 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x4a], /data/user/0/com.freereels.app/files/mmkv/settings.crc
+12-23 15:32:59.016  5466  5466 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e5996f000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/settings.crc]
+12-23 15:32:59.017  5466  5466 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [settings] has flag [0]
+12-23 15:32:59.029  5466  5466 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [settings] with 78705 actual size, file size 131072, InterProcess 1, meta info version:4
+12-23 15:32:59.029  5466  5466 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [settings] with crc 1232165094 sequence 6 version 4
+12-23 15:32:59.039  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.039  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.039  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.067  5466  5466 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [settings] with 360 key-values
+12-23 15:32:59.078  5466  5502 D libcrashlytics: Initializing libcrashlytics version 3.2.0
+12-23 15:32:59.134  5466  5502 D libcrashlytics: Initializing native crash handling successful.
+12-23 15:32:59.140  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.140  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.140  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.235  5466  5530 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.239  5466  5530 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.240  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.240  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.240  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.241  5466  5535 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.273  5466  5466 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x51], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+12-23 15:32:59.274  5466  5466 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e5514b000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+12-23 15:32:59.274  5466  5466 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x52], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store.crc
+12-23 15:32:59.274  5466  5466 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e59213000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store.crc]
+12-23 15:32:59.274  5466  5466 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x53], /data/user/0/com.freereels.app/files/mmkv/star_logger_store
+12-23 15:32:59.274  5466  5466 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e59212000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_store]
+12-23 15:32:59.274  5466  5466 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x54], /data/user/0/com.freereels.app/files/mmkv/star_logger_store.crc
+12-23 15:32:59.274  5466  5466 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e59199000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_store.crc]
+12-23 15:32:59.275  5466  5466 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_store] has flag [0]
+12-23 15:32:59.276  5466  5466 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
+12-23 15:32:59.278  5466  5466 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_store] with 0 key-values
+12-23 15:32:59.286  5466  5515 I FA      : App measurement initialized, version: 133005
+12-23 15:32:59.286  5466  5515 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-23 15:32:59.286  5466  5515 I FA      : To enable faster debug mode event logging run:
+12-23 15:32:59.286  5466  5515 I FA      :   adb shell setprop debug.firebase.analytics.app com.freereels.app
+12-23 15:32:59.294  5466  5539 I SafeDK  : SafeDK Device ID: 533e9d49-b8bb-46b6-85f9-c71b76584d4eSafeDK version: 5.8.0, isOnUiThread = false
+12-23 15:32:59.328  5466  5550 D CompatibilityChangeReporter: Compat change id reported: 160794467; UID 10192; state: ENABLED
+12-23 15:32:59.341  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.341  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.341  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.344  5466  5545 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x4e], /data/user/0/com.freereels.app/files/mmkv/user_
+12-23 15:32:59.344  5466  5545 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e59162000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/user_]
+12-23 15:32:59.344  5466  5545 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5a], /data/user/0/com.freereels.app/files/mmkv/user_.crc
+12-23 15:32:59.344  5466  5545 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e59161000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/user_.crc]
+12-23 15:32:59.344  5466  5545 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [user_] has flag [0]
+12-23 15:32:59.345  5466  5545 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [user_] with 3273 actual size, file size 8192, InterProcess 0, meta info version:4
+12-23 15:32:59.345  5466  5545 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [user_] with crc 213636454 sequence 2 version 4
+12-23 15:32:59.345  5466  5545 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [user_] with 18 key-values
+12-23 15:32:59.347  5466  5545 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5b], /data/user/0/com.freereels.app/files/mmkv/gaid_cache
+12-23 15:32:59.347  5466  5545 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e5915e000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/gaid_cache]
+12-23 15:32:59.347  5466  5545 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5c], /data/user/0/com.freereels.app/files/mmkv/gaid_cache.crc
+12-23 15:32:59.347  5466  5545 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e590ef000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/gaid_cache.crc]
+12-23 15:32:59.347  5466  5545 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [gaid_cache] has flag [0]
+12-23 15:32:59.347  5466  5545 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [gaid_cache] with 47 actual size, file size 4096, InterProcess 1, meta info version:4
+12-23 15:32:59.347  5466  5545 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [gaid_cache] with crc 2825924269 sequence 1 version 4
+12-23 15:32:59.347  5466  5545 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [gaid_cache] with 1 key-values
+12-23 15:32:59.352  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.352  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.352  5466  5466 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_store]
+12-23 15:32:59.352  5466  5466 I MMKV    : <MMKV_IO.cpp:1457::clearAll> nothing to clear for [star_logger_store]
+12-23 15:32:59.352  5466  5466 I MMKV    : <MMKV.cpp:336::close> close [star_logger_store]
+12-23 15:32:59.352  5466  5466 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_store]
+12-23 15:32:59.352  5466  5466 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x53], /data/user/0/com.freereels.app/files/mmkv/star_logger_store
+12-23 15:32:59.353  5466  5466 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x54], /data/user/0/com.freereels.app/files/mmkv/star_logger_store.crc
+12-23 15:32:59.353  5466  5466 I MMKV    : <MMKV.cpp:149::~MMKV> destruct [star_logger_store]
+12-23 15:32:59.354  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.354  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.355  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.355  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.357  5466  5546 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x53], /data/user/0/com.freereels.app/files/mmkv/device_info
+12-23 15:32:59.357  5466  5546 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e5907e000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/device_info]
+12-23 15:32:59.358  5466  5546 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x5e], /data/user/0/com.freereels.app/files/mmkv/device_info.crc
+12-23 15:32:59.358  5466  5546 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e5907d000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/device_info.crc]
+12-23 15:32:59.358  5466  5546 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [device_info] has flag [0]
+12-23 15:32:59.358  5466  5546 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [device_info] with 83 actual size, file size 4096, InterProcess 1, meta info version:4
+12-23 15:32:59.358  5466  5546 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [device_info] with crc 3640114333 sequence 1 version 4
+12-23 15:32:59.358  5466  5546 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [device_info] with 3 key-values
+12-23 15:32:59.366  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.366  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.366  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.366  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.367  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.367  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.368  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.368  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.370  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.370  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.371  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.371  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.388  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.388  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.407  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.407  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.411  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.411  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.413  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.413  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.415  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.415  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.417  5466  5546 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x6e], /data/user/0/com.freereels.app/files/mmkv/skin_store
+12-23 15:32:59.431  5466  5546 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e56f35000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/skin_store]
+12-23 15:32:59.431  5466  5546 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x70], /data/user/0/com.freereels.app/files/mmkv/skin_store.crc
+12-23 15:32:59.434  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/ParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.434  5466  5545 W m.freereels.app: Accessing hidden method Landroid/content/pm/BaseParceledListSlice;->getList()Ljava/util/List; (max-target-r, reflection, denied)
+12-23 15:32:59.436  5466  5546 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e55880000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/skin_store.crc]
+12-23 15:32:59.442  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.442  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.442  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.477  5466  5523 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-23 15:32:59.477  5466  5523 W ziparchive: Unable to open '/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.dm': No such file or directory
+12-23 15:32:59.485  5466  5546 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [skin_store] has flag [0]
+12-23 15:32:59.486  5466  5546 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [skin_store] with 574 actual size, file size 4096, InterProcess 1, meta info version:4
+12-23 15:32:59.486  5466  5546 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [skin_store] with crc 466956894 sequence 1 version 4
+12-23 15:32:59.486  5466  5544 W m.freereels.app: Long monitor contention with owner Thread-3 (5486) at void com.google.android.gms.ads.identifier.AdvertisingIdClient.zzc(boolean)(com.google.android.gms:play-services-ads-identifier@@18.2.0:104) waiters=0 in com.google.android.gms.ads.identifier.AdvertisingIdClient$Info com.google.android.gms.ads.identifier.AdvertisingIdClient.zzf(int) for 197ms
+12-23 15:32:59.486  5466  5546 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [skin_store] with 18 key-values
+12-23 15:32:59.486  5466  5545 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x75], /data/user/0/com.freereels.app/files/mmkv/un_read_message_info_
+12-23 15:32:59.486  5466  5545 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e557ef000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/un_read_message_info_]
+12-23 15:32:59.486  5466  5545 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x76], /data/user/0/com.freereels.app/files/mmkv/un_read_message_info_.crc
+12-23 15:32:59.486  5466  5545 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e557c2000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/un_read_message_info_.crc]
+12-23 15:32:59.487  5466  5545 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [un_read_message_info_] has flag [0]
+12-23 15:32:59.487  5466  5545 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [un_read_message_info_] with 23 actual size, file size 4096, InterProcess 0, meta info version:4
+12-23 15:32:59.487  5466  5545 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [un_read_message_info_] with crc 2161380739 sequence 1 version 4
+12-23 15:32:59.487  5466  5545 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [un_read_message_info_] with 1 key-values
+12-23 15:32:59.525  5466  5522 D CompatibilityChangeReporter: Compat change id reported: 263076149; UID 10192; state: ENABLED
+12-23 15:32:59.542  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.543  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.543  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.602  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.627  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.646  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.646  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.646  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.663  5466  5519 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x7e], /data/user/0/com.freereels.app/files/mmkv/h265_downgrade
+12-23 15:32:59.663  5466  5519 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e57a11000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/h265_downgrade]
+12-23 15:32:59.663  5466  5519 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x7f], /data/user/0/com.freereels.app/files/mmkv/h265_downgrade.crc
+12-23 15:32:59.663  5466  5519 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e57a10000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/h265_downgrade.crc]
+12-23 15:32:59.663  5466  5519 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [h265_downgrade] has flag [0]
+12-23 15:32:59.664  5466  5519 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [h265_downgrade] with 76 actual size, file size 4096, InterProcess 1, meta info version:4
+12-23 15:32:59.664  5466  5519 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [h265_downgrade] with crc 281833522 sequence 1 version 4
+12-23 15:32:59.664  5466  5519 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [h265_downgrade] with 2 key-values
+12-23 15:32:59.698  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.699  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.699  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.699  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.699  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.705  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.709  5466  5497 D TrafficStats: tagSocket(95) with statsTag=0xffffffff, statsUid=-1
+12-23 15:32:59.714  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.714  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.737  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.738  5466  5534 E com.facebook.GraphResponse: GraphRequest can't be used when Facebook SDK isn't fully initialized
+12-23 15:32:59.746  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.746  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.746  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.844  5466  5500 D TrafficStats: tagSocket(98) with statsTag=0xffffffff, statsUid=-1
+12-23 15:32:59.849  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.849  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.849  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.887  5466  5517 I liteav  : [I][12-23/15:32:59.871+0.0][5466,5517][log_jni.cc:30]TXPlayerGlobalSetting: setMaxCacheSize(MB): 100
+12-23 15:32:59.899  5466  5517 I liteav  : [I][12-23/15:32:59.897+0.0][5466,5517][log_jni.cc:30]TXPlayerGlobalSetting: setMaxCacheSize(MB): 100
+12-23 15:32:59.907  5466  5517 I liteav  : [I][12-23/15:32:59.907+0.0][5466,5517][log_jni.cc:30]TXPlayerGlobalSetting: setMaxCacheSize(MB): 100
+12-23 15:32:59.908  5466  5517 I liteav  : [I][12-23/15:32:59.908+0.0][5466,5517][log_jni.cc:30]TXPlayerGlobalSetting: setLicenseFlexibleValid: true
+12-23 15:32:59.908  5466  5517 I liteav  : [I][12-23/15:32:59.908+0.0][5466,5517][log_jni.cc:30]VodLicenseCheck: setLicenseFlexibleValid isOpen=true
+12-23 15:32:59.908  5466  5517 I liteav  : [I][12-23/15:32:59.908+0.0][5466,5517][vod_player_control_jni.cc:18]VodPlayerControl_SetLicenseFlexibleValid, isOpen=1
+12-23 15:32:59.952  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:32:59.952  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:32:59.952  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:32:59.955  5466  5517 I liteav  : [I][12-23/15:32:59.953+0.0][5466,5517][thread_manager.cc:369]cores num:2
+12-23 15:32:59.998  5466  5622 I liteav  : [I][12-23/15:32:59.998+0.0][5466,5622][log_setting.cc:141]Initialize success. path:/storage/emulated/0/Android/data/com.freereels.app/files/log/liteav
+12-23 15:33:00.020  5466  5621 I liteav  : [I][12-23/15:33:00.020+0.0][5466,5621][crash_report_impl.cc:114]exceptions record path:/data/user/0/com.freereels.app/cache/liteav/exceptions
+12-23 15:33:00.035  5466  5517 I liteav  : [I][12-23/15:33:00.035+0.0][5466,5517][house_builder_impl.cc:283]SetHouse:type:0, url:https://1330807398.trtcube-license.cn/license/v2/1330807398_1/v_cube.license, backup_url:, request_id:-1, download_count:0, last_download_time:0
+12-23 15:33:00.035  5466  5517 I liteav  : [I][12-23/15:33:00.035+0.0][5466,5517][log_setting.cc:216]SetLogLevel:kNone = 5
+12-23 15:33:00.053  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.053  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:33:00.053  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:33:00.078  5466  5517 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x80], /data/user/0/com.freereels.app/files/mmkv/video_progress
+12-23 15:33:00.078  5466  5517 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e53bfe000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/video_progress]
+12-23 15:33:00.078  5466  5517 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x86], /data/user/0/com.freereels.app/files/mmkv/video_progress.crc
+12-23 15:33:00.078  5466  5517 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e53bfd000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/video_progress.crc]
+12-23 15:33:00.078  5466  5517 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [video_progress] has flag [0]
+12-23 15:33:00.078  5466  5517 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [video_progress] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
+12-23 15:33:00.078  5466  5517 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [video_progress] with 0 key-values
+12-23 15:33:00.128  5466  5550 I WebViewFactory: Loading com.google.android.webview version 113.0.5672.136 (code 567263637)
+12-23 15:33:00.131  5466  5632 D TrafficStats: tagSocket(124) with statsTag=0xffffffff, statsUid=-1
+12-23 15:33:00.139  5466  5550 W ziparchive: Unable to open '/data/app/~~-OkS_g4Do9pFQm3WesF1cQ==/com.google.android.trichromelibrary_567263637-GOckEKLLGQHtJ2GxTbo60w==/TrichromeLibrary.dm': No such file or directory
+12-23 15:33:00.139  5466  5550 W ziparchive: Unable to open '/data/app/~~-OkS_g4Do9pFQm3WesF1cQ==/com.google.android.trichromelibrary_567263637-GOckEKLLGQHtJ2GxTbo60w==/TrichromeLibrary.dm': No such file or directory
+12-23 15:33:00.139  5466  5550 W m.freereels.app: Entry not found
+12-23 15:33:00.153  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.153  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:33:00.153  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:33:00.154  5466  5550 D nativeloader: Configuring clns-8 for other apk /data/app/~~-OkS_g4Do9pFQm3WesF1cQ==/com.google.android.trichromelibrary_567263637-GOckEKLLGQHtJ2GxTbo60w==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~se1Xw8SaeBP_6T0xv4YYfw==/com.google.android.webview-C44fldlvThFJBoqDN06QNw==/lib/x86_64:/data/app/~~se1Xw8SaeBP_6T0xv4YYfw==/com.google.android.webview-C44fldlvThFJBoqDN06QNw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~-OkS_g4Do9pFQm3WesF1cQ==/com.google.android.trichromelibrary_567263637-GOckEKLLGQHtJ2GxTbo60w==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-23 15:33:00.161  5466  5550 D nativeloader: Configuring clns-9 for other apk /data/app/~~se1Xw8SaeBP_6T0xv4YYfw==/com.google.android.webview-C44fldlvThFJBoqDN06QNw==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~se1Xw8SaeBP_6T0xv4YYfw==/com.google.android.webview-C44fldlvThFJBoqDN06QNw==/lib/x86_64:/data/app/~~se1Xw8SaeBP_6T0xv4YYfw==/com.google.android.webview-C44fldlvThFJBoqDN06QNw==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~-OkS_g4Do9pFQm3WesF1cQ==/com.google.android.trichromelibrary_567263637-GOckEKLLGQHtJ2GxTbo60w==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-23 15:33:00.205  5466  5550 I cr_WVCFactoryProvider: Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-23 15:33:00.214  5466  5466 I cr_LibraryLoader: Successfully loaded native library
+12-23 15:33:00.214  5466  5466 I cr_CachingUmaRecorder: Flushed 8 samples from 8 histograms.
+12-23 15:33:00.234  5466  5466 I cr_VariationsUtils: Loaded seed with age 48s
+12-23 15:33:00.255  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.255  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:33:00.255  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:33:00.356  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.356  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:33:00.356  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:33:00.457  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.457  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:33:00.457  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:33:00.468  5466  5466 D CompatibilityChangeReporter: Compat change id reported: 214741472; UID 10192; state: ENABLED
+12-23 15:33:00.502  5466  5550 D CompatibilityChangeReporter: Compat change id reported: 247079863; UID 10192; state: ENABLED
+12-23 15:33:00.557  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.558  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:33:00.558  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:33:00.660  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.660  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:33:00.660  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:33:00.760  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.760  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:33:00.760  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:33:00.860  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.860  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->mCreators:Ljava/util/HashMap; (max-target-p, reflection, denied)
+12-23 15:33:00.860  5466  5484 W m.freereels.app: Accessing hidden field Landroid/os/Parcel;->sPairedCreators:Ljava/util/HashMap; (blocked, reflection, denied)
+12-23 15:33:00.961  5466  5484 W m.freereels.app: Accessing hidden field Landroid/content/pm/PackageManager;->sPackageInfoCache:Landroid/app/PropertyInvalidatedCache; (blocked, reflection, denied)
+12-23 15:33:00.961  5466  5484 W m.freereels.app: Reached maximum number of hidden api access warnings.
+12-23 15:33:02.017  5466  5466 W thread_watchdog: type=1400 audit(0.0:62): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+12-23 15:33:04.017  5466  5466 W thread_watchdog: type=1400 audit(0.0:63): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+12-23 15:33:06.017  5466  5466 W thread_watchdog: type=1400 audit(0.0:64): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+12-23 15:33:08.017  5466  5466 W thread_watchdog: type=1400 audit(0.0:65): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+12-23 15:33:09.354  5466  5840 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_event_store] has flag [0]
+12-23 15:33:09.354  5466  5840 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 80419 actual size, file size 262144, InterProcess 0, meta info version:4
+12-23 15:33:09.354  5466  5840 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [star_logger_event_store] with crc 79281388 sequence 15 version 4
+12-23 15:33:09.355  5466  5840 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 9 key-values
+12-23 15:33:09.359  5466  5840 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x6], /data/user/0/com.freereels.app/files/mmkv/device_id_store
+12-23 15:33:09.359  5466  5840 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e590c7000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/device_id_store]
+12-23 15:33:09.359  5466  5840 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x7c], /data/user/0/com.freereels.app/files/mmkv/device_id_store.crc
+12-23 15:33:09.359  5466  5840 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e590c6000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/device_id_store.crc]
+12-23 15:33:09.359  5466  5840 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [device_id_store] has flag [0]
+12-23 15:33:09.359  5466  5840 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [device_id_store] with 34 actual size, file size 4096, InterProcess 1, meta info version:4
+12-23 15:33:09.359  5466  5840 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [device_id_store] with crc 3259055110 sequence 1 version 4
+12-23 15:33:09.359  5466  5840 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [device_id_store] with 1 key-values
+12-23 15:33:09.402  5466  5840 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x88], /data/user/0/com.freereels.app/files/mmkv/ab_scene
+12-23 15:33:09.402  5466  5840 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e590c5000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ab_scene]
+12-23 15:33:09.402  5466  5840 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x89], /data/user/0/com.freereels.app/files/mmkv/ab_scene.crc
+12-23 15:33:09.402  5466  5840 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e590c4000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ab_scene.crc]
+12-23 15:33:09.402  5466  5840 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [ab_scene] has flag [0]
+12-23 15:33:09.402  5466  5840 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [ab_scene] with 25 actual size, file size 4096, InterProcess 1, meta info version:4
+12-23 15:33:09.402  5466  5840 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [ab_scene] with crc 3600501209 sequence 1 version 4
+12-23 15:33:09.402  5466  5840 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [ab_scene] with 1 key-values
+12-23 15:33:09.500  5466  5864 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xa4], /data/user/0/com.freereels.app/files/mmkv/ddns_storage
+12-23 15:33:09.500  5466  5864 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e590c1000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ddns_storage]
+12-23 15:33:09.500  5466  5864 I MMKV    : <MemoryFile.cpp:98::open> open fd[0xa5], /data/user/0/com.freereels.app/files/mmkv/ddns_storage.crc
+12-23 15:33:09.500  5466  5864 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e56f01000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/ddns_storage.crc]
+12-23 15:33:09.500  5466  5864 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [ddns_storage] has flag [0]
+12-23 15:33:09.500  5466  5864 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [ddns_storage] with 874 actual size, file size 4096, InterProcess 1, meta info version:4
+12-23 15:33:09.500  5466  5864 I MMKV    : <MMKV_IO.cpp:89::loadFromFile> loading [ddns_storage] with crc 1037210816 sequence 1 version 4
+12-23 15:33:09.500  5466  5864 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [ddns_storage] with 1 key-values
+12-23 15:33:09.515  5466  5864 D TrafficStats: tagSocket(206) with statsTag=0xffffffff, statsUid=-1
+12-23 15:33:09.687  5466  5840 I MMKV    : <MMKV_IO.cpp:1446::clearAll> cleaning all key-values from [star_logger_event_store]
+12-23 15:33:09.687  5466  5840 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e5514b000], oldPtr [0x7c0e5514b000], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+12-23 15:33:09.687  5466  5840 I MMKV    : <MMKV_IO.cpp:515::writeActualSize> [star_logger_event_store] increase sequence to 16, crc 0, actualSize 0
+12-23 15:33:09.688  5466  5840 I MMKV    : <MMKV.cpp:307::clearMemoryCache> clearMemoryCache [star_logger_event_store]
+12-23 15:33:09.688  5466  5840 I MMKV    : <MemoryFile.cpp:104::close> closing fd[0x51], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+12-23 15:33:09.688  5466  5840 I MMKV    : <MMKV_IO.cpp:214::loadMetaInfoAndCheck> meta file [star_logger_event_store] has flag [0]
+12-23 15:33:09.688  5466  5840 I MMKV    : <MemoryFile.cpp:98::open> open fd[0x51], /data/user/0/com.freereels.app/files/mmkv/star_logger_event_store
+12-23 15:33:09.688  5466  5840 I MMKV    : <MemoryFile.cpp:203::mmap> mmap to address [0x7c0e56efa000], oldPtr [0x0], [/data/user/0/com.freereels.app/files/mmkv/star_logger_event_store]
+12-23 15:33:09.688  5466  5840 I MMKV    : <MMKV_IO.cpp:84::loadFromFile> loading [star_logger_event_store] with 0 actual size, file size 4096, InterProcess 0, meta info version:4
+12-23 15:33:09.688  5466  5840 I MMKV    : <MMKV_IO.cpp:133::loadFromFile> loaded [star_logger_event_store] with 0 key-values
+12-23 15:33:10.017  5466  5466 W thread_watchdog: type=1400 audit(0.0:68): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+12-23 15:33:12.017  5466  5466 W thread_watchdog: type=1400 audit(0.0:71): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+12-23 15:33:19.017  5466  5466 W thread_watchdog: type=1400 audit(0.0:72): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+12-23 15:33:19.057  5466  5475 W m.freereels.app: Suspending all threads took: 54.775ms
+12-23 15:33:19.063  5466  5481 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10192; state: ENABLED
+12-23 15:33:19.184  5466  5500 D TrafficStats: tagSocket(209) with statsTag=0xffffffff, statsUid=-1
+12-23 15:33:19.342  5466  5500 D TrafficStats: tagSocket(212) with statsTag=0xffffffff, statsUid=-1
+12-23 15:33:21.017  5466  5466 W thread_watchdog: type=1400 audit(0.0:75): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
+12-23 15:33:23.017  5466  5466 W thread_watchdog: type=1400 audit(0.0:78): avc:  denied  { getattr } for  path="/proc/stat" dev="proc" ino=4026532030 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:proc_stat:s0 tclass=file permissive=0 app=com.freereels.app
