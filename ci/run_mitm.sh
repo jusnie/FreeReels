@@ -28,25 +28,19 @@ else
   echo "ca: MISSING"; exit 1
 fi
 
-echo "=== trust CA in the system store ==="
+echo "=== trust CA (Android 14 keeps the store in the conscrypt apex) ==="
 HASH=$(openssl x509 -inform PEM -subject_hash_old -in "$HOME/.mitmproxy/mitmproxy-ca-cert.pem" | head -1)
 echo "ca_hash=$HASH"
 adb root >/dev/null 2>&1 || true
-sleep 3
-adb remount >/dev/null 2>&1 || adb shell mount -o rw,remount /system || true
-adb push "$HOME/.mitmproxy/mitmproxy-ca-cert.pem" "/system/etc/security/cacerts/$HASH.0" 2>&1 | tail -1
-adb shell "chmod 644 /system/etc/security/cacerts/$HASH.0" || true
-adb shell "ls -l /system/etc/security/cacerts/$HASH.0" || true
-
-echo "=== reboot so the CA is picked up ==="
-adb reboot || true
-adb wait-for-device
-for i in $(seq 1 60); do
-  boot=$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')
-  [ "$boot" = "1" ] && break
-  sleep 5
-done
-echo "boot_completed=$(adb shell getprop sys.boot_completed | tr -d '\r')"
+sleep 5
+adb shell id | tee "$OUT/root.txt"
+adb shell 'rm -rf /data/local/tmp/cacerts; mkdir -p /data/local/tmp/cacerts' || true
+adb shell 'cp /apex/com.android.conscrypt/cacerts/* /data/local/tmp/cacerts/ 2>/dev/null; ls /data/local/tmp/cacerts | wc -l'
+adb push "$HOME/.mitmproxy/mitmproxy-ca-cert.pem" "/data/local/tmp/cacerts/$HASH.0" 2>&1 | tail -1
+adb shell "chmod 644 /data/local/tmp/cacerts/*"
+adb shell 'mount -t tmpfs tmpfs /apex/com.android.conscrypt/cacerts' 2>&1 | tee -a "$OUT/root.txt"
+adb shell 'cp /data/local/tmp/cacerts/* /apex/com.android.conscrypt/cacerts/ && chmod 644 /apex/com.android.conscrypt/cacerts/* && echo mounted_ok' | tee -a "$OUT/root.txt"
+adb shell 'ls /apex/com.android.conscrypt/cacerts | wc -l'
 
 echo "=== network ==="
 adb root >/dev/null 2>&1 || true
@@ -62,7 +56,7 @@ adb install -r FreeReels-Yasuda-unlocked.apk > "$OUT/install.txt" 2>&1
 tail -1 "$OUT/install.txt"
 adb shell am force-stop "$PKG" || true
 adb shell am start -W -n "$PKG/com.dramawave.app.MainActivity" > "$OUT/launch.txt" 2>&1 || true
-sleep 45
+sleep 60
 adb shell dumpsys activity activities | grep -E 'topResumedActivity' | head -1 | tee "$OUT/activity.txt"
 adb exec-out screencap -p > "$OUT/feed.png"
 
