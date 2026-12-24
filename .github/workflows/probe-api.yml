@@ -1,0 +1,33 @@
+name: probe-api
+
+# Talk to the FreeReels API from the runner (no emulator needed) to see the real
+# error behind "Authentication failed or unauthorized".
+on:
+  workflow_dispatch:
+  push:
+    branches: [arena/3e8dcb59-freereels]
+    paths:
+      - ci/probe_api.py
+      - .github/workflows/probe-api.yml
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Probe the content API
+        run: python3 ci/probe_api.py
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "ci-evidence"
+          git config user.email "ci-evidence@users.noreply.github.com"
+          git add -f ci/out/api || true
+          git commit -m "ci: api probe for run ${{ github.run_id }} [skip ci]" || echo "nothing to commit"
+          git push origin HEAD:${GITHUB_REF_NAME}
