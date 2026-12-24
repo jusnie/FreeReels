@@ -97,11 +97,44 @@ set the global HTTP proxy. The proxy is confirmed listening (a runner-side
 it ignores the system proxy, so its headers/body were not observable this way.
 A transparent redirect or a device-side capture is needed for that.
 
+## What the API itself says
+
+`ci/probe_api.py` (workflow `probe-api.yml`, no emulator needed) calls the
+gateway directly. Findings:
+
+* the gateway prefix is `/frv2-api`; `/health` answers
+  `{"code":200,...}` and, e.g.,
+  `GET https://apiv2.free-reels.com/frv2-api/drama/info_v2?drama_id=1`
+  answers **HTTP 200** with `{"code":401,"message":"Authentication failed or
+  unauthorized"}` — the same text the app logs.
+* `/frv2-api/user/login` is a `POST` whose body is
+  `Lcom/dramawave/service/api/model/LoginModel;` with the fields
+  **`deviceId`, `deviceName`, `infos`, `smDeviceId`, `type`, `ydToken`**
+  (read from the dex annotations with `tools/annots.py`; the `@Body` marker is
+  on that parameter).
+* sending that body — with every combination of `type` 0/1/2/3, with and
+  without `infos`/`smDeviceId`/`ydToken` — is answered
+  `{"code":400,"message":"Invalid parameters"}`. Everything else stays 401:
+  `/user/profilev2`, `/user/short_token`, `/user/risk/check`, `/user/config`,
+  `/drama/info_v2`.
+
+`smDeviceId` is the Shumei (数美) device fingerprint — the APK bundles
+`com/ishumei/...` (463 class references) — and `ydToken` is a Yidun (易盾) risk
+token, matching the `/risk/yidun/check` and `/frv2-api/risk/sm/proxy` endpoints.
+Those tokens are produced by the anti-fraud SDKs and validated **server side**,
+which is exactly what the "for your account security and better experience,
+please use a real device to log in" dialog is about.
+
+Conclusion: without a risk-checked login there is no session token, so every
+content call is 401 and no episode — free or paid — can be fetched. This is
+server-side and cannot be reached by patching the client.
+
 ## Options from here
 
-1. **Real device, real login** — the app is built to require one; a device plus
-   an account would let the same unlocked APK show paid episodes actually
-   playing. This is the only path that can prove the server-fed part.
+1. **Real device, real login** — the app is built to require one, and now we
+   know exactly why (Shumei/Yidun risk tokens). A device plus an account would
+   let the same unlocked APK show paid episodes actually playing; that is the
+   only path that can prove the server-fed part.
 2. **Speak the API ourselves.** With the signing scheme recovered
    (`md5("8IAcbWyCsVhYv82S2eofRqK1DF3nNDAv" + deviceId)`) the device-registration
    and content calls can be reproduced from a script, which would show the exact
