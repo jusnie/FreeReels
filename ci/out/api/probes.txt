@@ -4,27 +4,27 @@ sign=1aee06cd70a74a0efa38ddb222e439db
 
 
 
-=== auth matrix on /frv2-api ===
+=== login matrix on /frv2-api/user/login ===
 
 --- probe 1: GET /frv2-api/drama/info_v2
     params={"drama_id": "1"}
     headers=null
     -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
 
---- probe 2: GET /frv2-api/drama/info_v2
-    params={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db", "platform": "android", "app_version": "3.2.0", "os_version": "14", "channel": "google", "timestamp": "1766
+--- probe 2: POST /frv2-api/user/login
+    params=null
     headers=null
-    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
+    -> 200 {"code":400,"message":"Invalid parameters"}
 
---- probe 3: GET /frv2-api/drama/info_v2
-    params={"drama_id": "1"}
-    headers={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
-    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
+--- probe 3: POST /frv2-api/user/login
+    params=null
+    headers=null
+    -> 200 {"code":400,"message":"Invalid parameters"}
 
---- probe 4: GET /frv2-api/drama/info_v2
-    params={"drama_id": "1"}
-    headers={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
-    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
+--- probe 4: POST /frv2-api/user/login
+    params=null
+    headers=null
+    -> 200 {"code":400,"message":"Invalid parameters"}
 
 --- probe 5: POST /frv2-api/user/login
     params=null
@@ -38,35 +38,30 @@ sign=1aee06cd70a74a0efa38ddb222e439db
 
 --- probe 7: POST /frv2-api/user/login
     params=null
-    headers={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+    headers=null
     -> 200 {"code":400,"message":"Invalid parameters"}
 
---- probe 8: GET /frv2-api/user/short_token
-    params={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+--- probe 8: POST /frv2-api/user/login
+    params=null
+    headers=null
+    -> 200 {"code":400,"message":"Invalid parameters"}
+
+--- probe 9: POST /frv2-api/risk/yidun/check
+    params=null
     headers=null
     -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
 
---- probe 9: GET /frv2-api/user/short_token
-    params={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+--- probe 10: GET /frv2-api/user/profilev2
+    params=null
     headers=null
     -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
 
---- probe 10: GET /frv2-api/user/risk/check
-    params={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+--- probe 11: GET /frv2-api/welfare/v2/guide-login
+    params={"type": "0"}
     headers=null
     -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
 
---- probe 11: GET /frv2-api/user/config
-    params={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+--- probe 12: POST /frv2-api/user/logout
+    params=null
     headers=null
     -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
-
---- probe 12: GET /frv2-api/drama/view
-    params={"id": "1", "deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
-    headers=null
-    -> 404 
-
---- probe 13: GET /frv2-api/drama/hls-key
-    params={"episode_id": "1", "deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
-    headers=null
-    -> 404 
