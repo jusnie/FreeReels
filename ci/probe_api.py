@@ -51,6 +51,21 @@ def main():
               'app_version': '3.2.0', 'os_version': '14', 'channel': 'google',
               'timestamp': '1766000000'}
 
+    # which path prefix does the gateway route on?
+    print('=== prefix discovery ===')
+    lines.append('=== prefix discovery ===')
+    for prefix in ('', '/frv2-api', '/api', '/v1', '/v2', '/api/v1', '/api/v2',
+                   '/app', '/gateway', '/drama', '/service'):
+        for path in ('/', '/health', '/drama/info_v2?drama_id=1'):
+            status, text = call('GET', prefix + path)
+            head = text[:90].replace('\n', ' ')
+            entry = f'  {prefix + path:<34} -> {status} {head}'
+            print(entry)
+            lines.append(entry)
+            if status != 404:
+                break
+    lines.append('')
+
     probes = [
         ('GET', '/drama/info_v2', {'drama_id': '1'}, None, None),
         ('GET', '/drama/info_v2', dict(common, drama_id='1'), None, None),
