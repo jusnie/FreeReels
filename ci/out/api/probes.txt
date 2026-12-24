@@ -4,202 +4,69 @@ sign=1aee06cd70a74a0efa38ddb222e439db
 
 
 
-=== prefix discovery ===
+=== auth matrix on /frv2-api ===
 
-  /                                  -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /health                            -> 200 {"code":200,"message":"success","data":{"status":"ok","timestamp":1798071445}}
-
-  /frv2-api/                         -> 404 404 page not found 
-
-  /frv2-api/health                   -> 404 404 page not found 
-
-  /frv2-api/drama/info_v2?drama_id=1 -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
-
-  /api/                              -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /api/health                        -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /api/drama/info_v2?drama_id=1      -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /v1/                               -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /v1/health                         -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /v1/drama/info_v2?drama_id=1       -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /v2/                               -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /v2/health                         -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /v2/drama/info_v2?drama_id=1       -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /api/v1/                           -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /api/v1/health                     -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /api/v1/drama/info_v2?drama_id=1   -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /api/v2/                           -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /api/v2/health                     -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /api/v2/drama/info_v2?drama_id=1   -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /app/                              -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /app/health                        -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /app/drama/info_v2?drama_id=1      -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /gateway/                          -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /gateway/health                    -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /gateway/drama/info_v2?drama_id=1  -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /drama/                            -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /drama/health                      -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /drama/drama/info_v2?drama_id=1    -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /service/                          -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /service/health                    -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-  /service/drama/info_v2?drama_id=1  -> 404 <html> <head><title>404 Not Found</title></head> <body> <center><h1>404 Not Found</h1><
-
-
-
---- probe 1: GET /drama/info_v2
+--- probe 1: GET /frv2-api/drama/info_v2
     params={"drama_id": "1"}
     headers=null
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
+    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
 
-
---- probe 2: GET /drama/info_v2
+--- probe 2: GET /frv2-api/drama/info_v2
     params={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db", "platform": "android", "app_version": "3.2.0", "os_version": "14", "channel": "google", "timestamp": "1766
     headers=null
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
+    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
 
+--- probe 3: GET /frv2-api/drama/info_v2
+    params={"drama_id": "1"}
+    headers={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
 
---- probe 3: GET /drama/view
-    params={"id": "1"}
-    headers=null
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
-
-
---- probe 4: GET /drama/view
-    params={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db", "platform": "android", "app_version": "3.2.0", "os_version": "14", "channel": "google", "timestamp": "1766
-    headers=null
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
-
-
---- probe 5: GET /user/config
-    params=null
-    headers=null
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
-
-
---- probe 6: GET /user/config
-    params={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db", "platform": "android", "app_version": "3.2.0", "os_version": "14", "channel": "google", "timestamp": "1766
-    headers=null
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
-
-
---- probe 7: GET /user/config
-    params=null
+--- probe 4: GET /frv2-api/drama/info_v2
+    params={"drama_id": "1"}
     headers={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
+    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
 
-
---- probe 8: POST /user/login
+--- probe 5: POST /frv2-api/user/login
     params=null
     headers=null
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
+    -> 200 {"code":400,"message":"Invalid parameters"}
 
-
---- probe 9: POST /user/login
+--- probe 6: POST /frv2-api/user/login
     params=null
-    headers={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
-
-
---- probe 10: GET /user/short_token
-    params={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db", "platform": "android", "app_version": "3.2.0", "os_version": "14", "channel": "google", "timestamp": "1766
     headers=null
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
+    -> 200 {"code":400,"message":"Invalid parameters"}
 
+--- probe 7: POST /frv2-api/user/login
+    params=null
+    headers={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+    -> 200 {"code":400,"message":"Invalid parameters"}
 
---- probe 11: GET /user/risk/check
-    params={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db", "platform": "android", "app_version": "3.2.0", "os_version": "14", "channel": "google", "timestamp": "1766
+--- probe 8: GET /frv2-api/user/short_token
+    params={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
     headers=null
-    -> 404 <html>
-<head><title>404 Not Found</title></head>
-<body>
-<center><h1>404 Not Found</h1></center>
-<hr><center>nginx/1.30.0</center>
-</body>
-</html>
+    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
 
+--- probe 9: GET /frv2-api/user/short_token
+    params={"device_id": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+    headers=null
+    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
+
+--- probe 10: GET /frv2-api/user/risk/check
+    params={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+    headers=null
+    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
+
+--- probe 11: GET /frv2-api/user/config
+    params={"deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+    headers=null
+    -> 200 {"code":401,"message":"Authentication failed or unauthorized"}
+
+--- probe 12: GET /frv2-api/drama/view
+    params={"id": "1", "deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+    headers=null
+    -> 404 
+
+--- probe 13: GET /frv2-api/drama/hls-key
+    params={"episode_id": "1", "deviceId": "196f9cd9919e7eb8e55738f91ffc3d58", "sign": "1aee06cd70a74a0efa38ddb222e439db"}
+    headers=null
+    -> 404 
