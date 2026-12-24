@@ -51,36 +51,31 @@ def main():
               'app_version': '3.2.0', 'os_version': '14', 'channel': 'google',
               'timestamp': '1766000000'}
 
-    # which path prefix does the gateway route on?
-    print('=== prefix discovery ===')
-    lines.append('=== prefix discovery ===')
-    for prefix in ('', '/frv2-api', '/api', '/v1', '/v2', '/api/v1', '/api/v2',
-                   '/app', '/gateway', '/drama', '/service'):
-        for path in ('/', '/health', '/drama/info_v2?drama_id=1'):
-            status, text = call('GET', prefix + path)
-            head = text[:90].replace('\n', ' ')
-            entry = f'  {prefix + path:<34} -> {status} {head}'
-            print(entry)
-            lines.append(entry)
-            if status != 404:
-                break
-    lines.append('')
-
+    # the gateway routes on /frv2-api (discovered in the previous run)
+    print('=== auth matrix on /frv2-api ===')
+    lines.append('=== auth matrix on /frv2-api ===')
+    P = '/frv2-api'
     probes = [
-        ('GET', '/drama/info_v2', {'drama_id': '1'}, None, None),
-        ('GET', '/drama/info_v2', dict(common, drama_id='1'), None, None),
-        ('GET', '/drama/view', {'id': '1'}, None, None),
-        ('GET', '/drama/view', dict(common, id='1'), None, None),
-        ('GET', '/user/config', None, None, None),
-        ('GET', '/user/config', common, None, None),
-        ('GET', '/user/config', None, None, {'device_id': DEVICE_ID, 'sign': SIGN}),
-        ('POST', '/user/login', None,
-         {'deviceId': DEVICE_ID, 'deviceName': 'Pixel 7', 'sign': SIGN}, None),
-        ('POST', '/user/login', None,
-         {'deviceId': DEVICE_ID, 'deviceName': 'Pixel 7', 'sign': SIGN},
+        ('GET', f'{P}/drama/info_v2', {'drama_id': '1'}, None, None),
+        ('GET', f'{P}/drama/info_v2', dict(common, drama_id='1'), None, None),
+        ('GET', f'{P}/drama/info_v2', {'drama_id': '1'}, None,
+         {'deviceId': DEVICE_ID, 'sign': SIGN}),
+        ('GET', f'{P}/drama/info_v2', {'drama_id': '1'}, None,
          {'device_id': DEVICE_ID, 'sign': SIGN}),
-        ('GET', '/user/short_token', dict(common), None, None),
-        ('GET', '/user/risk/check', dict(common), None, None),
+        ('POST', f'{P}/user/login', None,
+         {'deviceId': DEVICE_ID, 'deviceName': 'Pixel 7', 'sign': SIGN}, None),
+        ('POST', f'{P}/user/login', None,
+         {'device_id': DEVICE_ID, 'device_name': 'Pixel 7', 'sign': SIGN}, None),
+        ('POST', f'{P}/user/login', None,
+         {'deviceId': DEVICE_ID, 'deviceName': 'Pixel 7', 'sign': SIGN},
+         {'deviceId': DEVICE_ID, 'sign': SIGN}),
+        ('GET', f'{P}/user/short_token', {'deviceId': DEVICE_ID, 'sign': SIGN}, None, None),
+        ('GET', f'{P}/user/short_token', {'device_id': DEVICE_ID, 'sign': SIGN}, None, None),
+        ('GET', f'{P}/user/risk/check', {'deviceId': DEVICE_ID, 'sign': SIGN}, None, None),
+        ('GET', f'{P}/user/config', {'deviceId': DEVICE_ID, 'sign': SIGN}, None, None),
+        ('GET', f'{P}/drama/view', {'id': '1', 'deviceId': DEVICE_ID, 'sign': SIGN}, None, None),
+        ('GET', f'{P}/drama/hls-key', {'episode_id': '1', 'deviceId': DEVICE_ID,
+                                       'sign': SIGN}, None, None),
     ]
 
     for i, (method, path, params, body, headers) in enumerate(probes, 1):
