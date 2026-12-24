@@ -51,31 +51,29 @@ def main():
               'app_version': '3.2.0', 'os_version': '14', 'channel': 'google',
               'timestamp': '1766000000'}
 
-    # the gateway routes on /frv2-api (discovered in the previous run)
-    print('=== auth matrix on /frv2-api ===')
-    lines.append('=== auth matrix on /frv2-api ===')
+    # /user/login takes a LoginModel: deviceId, deviceName, infos, smDeviceId,
+    # type, ydToken (ydToken = Yidun 易盾 anti-fraud token, smDeviceId = Shumei).
+    print('=== login matrix on /frv2-api/user/login ===')
+    lines.append('=== login matrix on /frv2-api/user/login ===')
     P = '/frv2-api'
+    full = {'deviceId': DEVICE_ID, 'deviceName': 'Pixel 7', 'infos': '{}',
+            'smDeviceId': '', 'type': '0', 'ydToken': ''}
     probes = [
         ('GET', f'{P}/drama/info_v2', {'drama_id': '1'}, None, None),
-        ('GET', f'{P}/drama/info_v2', dict(common, drama_id='1'), None, None),
-        ('GET', f'{P}/drama/info_v2', {'drama_id': '1'}, None,
-         {'deviceId': DEVICE_ID, 'sign': SIGN}),
-        ('GET', f'{P}/drama/info_v2', {'drama_id': '1'}, None,
-         {'device_id': DEVICE_ID, 'sign': SIGN}),
+        ('POST', f'{P}/user/login', None, dict(full), None),
+        ('POST', f'{P}/user/login', None, dict(full, type='1'), None),
+        ('POST', f'{P}/user/login', None, dict(full, type='2'), None),
+        ('POST', f'{P}/user/login', None, dict(full, type='3'), None),
         ('POST', f'{P}/user/login', None,
-         {'deviceId': DEVICE_ID, 'deviceName': 'Pixel 7', 'sign': SIGN}, None),
+         {'deviceId': DEVICE_ID, 'deviceName': 'Pixel 7', 'type': '0'}, None),
         ('POST', f'{P}/user/login', None,
-         {'device_id': DEVICE_ID, 'device_name': 'Pixel 7', 'sign': SIGN}, None),
+         dict(full, ydToken='0' * 32, smDeviceId='0' * 32), None),
         ('POST', f'{P}/user/login', None,
-         {'deviceId': DEVICE_ID, 'deviceName': 'Pixel 7', 'sign': SIGN},
-         {'deviceId': DEVICE_ID, 'sign': SIGN}),
-        ('GET', f'{P}/user/short_token', {'deviceId': DEVICE_ID, 'sign': SIGN}, None, None),
-        ('GET', f'{P}/user/short_token', {'device_id': DEVICE_ID, 'sign': SIGN}, None, None),
-        ('GET', f'{P}/user/risk/check', {'deviceId': DEVICE_ID, 'sign': SIGN}, None, None),
-        ('GET', f'{P}/user/config', {'deviceId': DEVICE_ID, 'sign': SIGN}, None, None),
-        ('GET', f'{P}/drama/view', {'id': '1', 'deviceId': DEVICE_ID, 'sign': SIGN}, None, None),
-        ('GET', f'{P}/drama/hls-key', {'episode_id': '1', 'deviceId': DEVICE_ID,
-                                       'sign': SIGN}, None, None),
+         dict(full, infos='{"model":"Pixel 7","os":"14"}'), None),
+        ('POST', f'{P}/risk/yidun/check', None, {'token': ''}, None),
+        ('GET', f'{P}/user/profilev2', None, None, None),
+        ('GET', f'{P}/welfare/v2/guide-login', {'type': '0'}, None, None),
+        ('POST', f'{P}/user/logout', None, dict(full), None),
     ]
 
     for i, (method, path, params, body, headers) in enumerate(probes, 1):
