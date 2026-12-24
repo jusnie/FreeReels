@@ -29,3 +29,34 @@ activity=    topResumedActivity=ActivityRecord{7296a48 u0 com.freereels.app/com.
 auth_failures=18
 png_bytes=26390
 crash=0 bytes
+=== guard-only control run Thu Dec 24 00:25:10 UTC 2026 ===
+=== build ===
+classes7.dex: revert PlayUnlockLayer.b0: neutralise orphaned move-result in dead code
+classes9.dex: revert episode list padlock -> GONE (goto 195)
+wrote _work/guardonly.apk (79743843 bytes, v2 digest a98156cd74b8dd29…, verify OK)
+=== install ===
+install_rc=0
+Success
+install_rc=0
+=== network ===
+10.0.2.0/24 dev wlan0 proto kernel scope link src 10.0.2.16 
+probe 1: HTTP/1.0 204 No Content
+=== launch ===
+    topResumedActivity=ActivityRecord{f7df68c u0 com.freereels.app/com.dramawave.app.MainActivity t9}
+--- labels ---
+For You
+For assistance, you may contact us at
+Home
+My Saved
+Network Diagnosis
+Network connection error. Please check your network settings.
+Profile
+Rewards
+Try again
+net@free-reels.com
+--- auth failures ---
+18
+activity=    topResumedActivity=ActivityRecord{f7df68c u0 com.freereels.app/com.dramawave.app.MainActivity t9}
+auth_failures=18
+png_bytes=26445
+crash=0 bytes

@@ -1120,3 +1120,117 @@ drwxr-xr-x 4 runner runner   4096 Dec 23 18:09 ..
 -rw-r--r-- 1 runner runner  65127 Dec 23 18:11 run.log
 -rw-r--r-- 1 runner runner  13470 Dec 23 18:11 steps.txt
 -rw-r--r-- 1 runner runner    100 Dec 23 18:07 verdict.txt
+=== run Thu Dec 24 00:22:32 UTC 2026 ===
+=== install ===
+install_rc=0
+Performing Streamed Install
+Success
+install_rc=0
+=== network ===
+probe 1: HTTP/1.0 204 No Content
+Content-Length: 0
+Cross-Origin-Resource-Policy: cross-origin
+Date: Thu, 24 Dec 2026 00:22:55 GMT
+
+rc=0
+http_ok=1
+api_tcp: tcp_rc=0
+api_dns: /system/bin/sh: getent: inaccessible or not found
+toybox: Unknown command nslookup (see "toybox --help")
+api_probe: tcp_rc=0
+Physical size: 320x640
+=== launch ===
+    topResumedActivity=ActivityRecord{c28f09f u0 com.freereels.app/com.dramawave.app.MainActivity t8}
+[shot] 01-launch rc=0 bytes=26456 
+--- launched | activity=com.freereels.app/com.dramawave.app.MainActivity
+[diag] launch: 258 lines -> ci/out/diag-launch.txt
+[dump] dismiss-0: 51 nodes; labels=['Network connection error. Please check your network settings.', 'For assistance, you may contact us at', 'net@free-reels.com', 'Try again', 'Network Diagnosis', 'For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+[shot] 02-after-dismiss rc=0 bytes=26456 
+--- dialogs dismissed | activity=com.freereels.app/com.dramawave.app.MainActivity
+[diag] after-dismiss: 258 lines -> ci/out/diag-after-dismiss.txt
+[dump] 03-feed-0: 51 nodes; labels=['Network connection error. Please check your network settings.', 'For assistance, you may contact us at', 'net@free-reels.com', 'Try again', 'Network Diagnosis', 'For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- feed dump 0: Network connection error. Please check your network settings. | For assistance, you may contact us at | net@free-reels.com | Try again | Network Diagnosis | For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[wm] 320 640
+[tap] bottom-left info block (0) (80,320)
+[shot] 04-after-entry-0 rc=0 bytes=26328 
+[dump] 05-sheet-0: 51 nodes; labels=['Network connection error. Please check your network settings.', 'For assistance, you may contact us at', 'net@free-reels.com', 'Try again', 'Network Diagnosis', 'For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- sheet dump 0: Network connection error. Please check your network settings. | For assistance, you may contact us at | net@free-reels.com | Try again | Network Diagnosis | For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[dump] 03-feed-1: 51 nodes; labels=['Network connection error. Please check your network settings.', 'For assistance, you may contact us at', 'net@free-reels.com', 'Try again', 'Network Diagnosis', 'For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- feed dump 1: Network connection error. Please check your network settings. | For assistance, you may contact us at | net@free-reels.com | Try again | Network Diagnosis | For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[wm] 320 640
+[tap] bottom-left info block (1) (80,320)
+[shot] 04-after-entry-1 rc=0 bytes=26328 
+[dump] 05-sheet-1: 51 nodes; labels=['Network connection error. Please check your network settings.', 'For assistance, you may contact us at', 'net@free-reels.com', 'Try again', 'Network Diagnosis', 'For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- sheet dump 1: Network connection error. Please check your network settings. | For assistance, you may contact us at | net@free-reels.com | Try again | Network Diagnosis | For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[dump] 03-feed-2: 51 nodes; labels=['Network connection error. Please check your network settings.', 'For assistance, you may contact us at', 'net@free-reels.com', 'Try again', 'Network Diagnosis', 'For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- feed dump 2: Network connection error. Please check your network settings. | For assistance, you may contact us at | net@free-reels.com | Try again | Network Diagnosis | For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[wm] 320 640
+[tap] bottom-left info block (2) (80,320)
+[shot] 04-after-entry-2 rc=0 bytes=26328 
+[dump] 05-sheet-2: 51 nodes; labels=['Network connection error. Please check your network settings.', 'For assistance, you may contact us at', 'net@free-reels.com', 'Try again', 'Network Diagnosis', 'For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- sheet dump 2: Network connection error. Please check your network settings. | For assistance, you may contact us at | net@free-reels.com | Try again | Network Diagnosis | For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+[tap] sheet fallback tap (540,1400)
+--- sheet fallback tap | activity=com.freereels.app/com.dramawave.app.MainActivity
+[shot] 06-after-episode-tap rc=0 bytes=26388 
+[dump] 07-after-episode-tap: 51 nodes; labels=['Network connection error. Please check your network settings.', 'For assistance, you may contact us at', 'net@free-reels.com', 'Try again', 'Network Diagnosis', 'For You', 'For You', 'Home', 'Home', 'Rewards', 'Rewards', 'My Saved', 'My Saved', 'Profile', 'Profile']
+--- after tap: Network connection error. Please check your network settings. | For assistance, you may contact us at | net@free-reels.com | Try again | Network Diagnosis | For You | For You | Home | Home | Rewards | Rewards | My Saved | My Saved | Profile | Profile | activity=com.freereels.app/com.dramawave.app.MainActivity
+Traceback (most recent call last):
+  File "<stdin>", line 79, in <module>
+  File "/home/runner/work/FreeReels/FreeReels/ci/ui.py", line 191, in player_evidence
+    with open(f'{OUT}/applog-{tag}.txt', 'w') as f:
+                              ^^^
+NameError: name 'tag' is not defined. Did you mean: 'tap'?
+=== artifacts ===
+total 1020
+drwxr-xr-x 5 runner runner   4096 Dec 24 00:25 .
+drwxr-xr-x 4 runner runner   4096 Dec 24 00:23 ..
+-rw-r--r-- 1 runner runner  26456 Dec 24 00:23 01-launch.png
+-rw-r--r-- 1 runner runner  26456 Dec 24 00:23 02-after-dismiss.png
+-rw-r--r-- 1 runner runner   1761 Dec 24 00:23 03-feed-0.txt
+-rw-r--r-- 1 runner runner  18553 Dec 24 00:23 03-feed-0.xml
+-rw-r--r-- 1 runner runner   1761 Dec 24 00:24 03-feed-1.txt
+-rw-r--r-- 1 runner runner  18553 Dec 24 00:24 03-feed-1.xml
+-rw-r--r-- 1 runner runner   1761 Dec 24 00:24 03-feed-2.txt
+-rw-r--r-- 1 runner runner  18553 Dec 24 00:24 03-feed-2.xml
+-rw-r--r-- 1 runner runner   1138 Dec 24 00:21 03-feed.txt
+-rw-r--r-- 1 runner runner  11853 Dec 24 00:21 03-feed.xml
+-rw-r--r-- 1 runner runner  26328 Dec 24 00:24 04-after-entry-0.png
+-rw-r--r-- 1 runner runner  26328 Dec 24 00:24 04-after-entry-1.png
+-rw-r--r-- 1 runner runner  26328 Dec 24 00:24 04-after-entry-2.png
+-rw-r--r-- 1 runner runner 206856 Dec 24 00:21 04-episode-sheet.png
+-rw-r--r-- 1 runner runner   1138 Dec 24 00:21 05-episode-sheet.txt
+-rw-r--r-- 1 runner runner  11853 Dec 24 00:21 05-episode-sheet.xml
+-rw-r--r-- 1 runner runner   1761 Dec 24 00:24 05-sheet-0.txt
+-rw-r--r-- 1 runner runner  18553 Dec 24 00:24 05-sheet-0.xml
+-rw-r--r-- 1 runner runner   1761 Dec 24 00:24 05-sheet-1.txt
+-rw-r--r-- 1 runner runner  18553 Dec 24 00:24 05-sheet-1.xml
+-rw-r--r-- 1 runner runner   1761 Dec 24 00:24 05-sheet-2.txt
+-rw-r--r-- 1 runner runner  18553 Dec 24 00:24 05-sheet-2.xml
+-rw-r--r-- 1 runner runner  26388 Dec 24 00:25 06-after-episode-tap.png
+-rw-r--r-- 1 runner runner   1761 Dec 24 00:25 07-after-episode-tap.txt
+-rw-r--r-- 1 runner runner  18553 Dec 24 00:25 07-after-episode-tap.xml
+-rw-r--r-- 1 runner runner   3961 Dec 24 00:21 08-player.png
+-rw-r--r-- 1 runner runner    102 Dec 24 00:23 activity-launch.txt
+drwxr-xr-x 2 runner runner   4096 Dec 24 00:21 api
+-rw-r--r-- 1 runner runner  76933 Dec 24 00:23 applog-after-dismiss.txt
+-rw-r--r-- 1 runner runner  75106 Dec 24 00:23 applog-launch.txt
+-rw-r--r-- 1 runner runner      0 Dec 24 00:23 crash.txt
+-rw-r--r-- 1 runner runner  48623 Dec 24 00:23 diag-after-dismiss.txt
+-rw-r--r-- 1 runner runner  43521 Dec 24 00:23 diag-launch.txt
+-rw-r--r-- 1 runner runner   1761 Dec 24 00:23 dismiss-0.txt
+-rw-r--r-- 1 runner runner  18553 Dec 24 00:23 dismiss-0.xml
+-rw-r--r-- 1 runner runner    446 Dec 24 00:21 dismiss-1.txt
+-rw-r--r-- 1 runner runner   4061 Dec 24 00:21 dismiss-1.xml
+-rw-r--r-- 1 runner runner   1138 Dec 24 00:21 dismiss-2.txt
+-rw-r--r-- 1 runner runner  11853 Dec 24 00:21 dismiss-2.xml
+-rw-r--r-- 1 runner runner   6703 Dec 24 00:21 evidence-logcat_player.txt
+-rw-r--r-- 1 runner runner   7538 Dec 24 00:21 evidence-media_session.txt
+-rw-r--r-- 1 runner runner   3078 Dec 24 00:21 evidence-surface_list.txt
+drwxr-xr-x 2 runner runner   4096 Dec 24 00:21 guard
+-rw-r--r-- 1 runner runner     49 Dec 24 00:22 install.txt
+-rw-r--r-- 1 runner runner    202 Dec 24 00:23 launch.txt
+drwxr-xr-x 2 runner runner   4096 Dec 24 00:21 mitm
+-rw-r--r-- 1 runner runner    477 Dec 24 00:22 network.txt
+-rw-r--r-- 1 runner runner  74682 Dec 24 00:25 run.log
+-rw-r--r-- 1 runner runner  15965 Dec 24 00:25 steps.txt
+-rw-r--r-- 1 runner runner    100 Dec 24 00:21 verdict.txt

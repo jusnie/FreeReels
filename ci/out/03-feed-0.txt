@@ -1,3 +1,10 @@
+(80, 105, 240, 265) click=1 cls=ImageView text='' desc='' id=com.freereels.app:id/icon
+(0, 265, 320, 325) click=0 cls=TextView text='Network connection error. Please check your network settings.' desc='' id=com.freereels.app:id/tv
+(43, 333, 278, 352) click=0 cls=TextView text='For assistance, you may contact us at' desc='' id=com.freereels.app:id/tv_feedback
+(91, 352, 212, 371) click=1 cls=TextView text='net@free-reels.com' desc='' id=com.freereels.app:id/tv_feedback_emile
+(216, 354, 230, 368) click=1 cls=ImageView text='' desc='' id=com.freereels.app:id/iv_copy
+(91, 391, 229, 423) click=1 cls=TextView text='Try again' desc='' id=com.freereels.app:id/btn
+(93, 435, 228, 451) click=1 cls=TextView text='Network Diagnosis' desc='' id=com.freereels.app:id/tv_network_diagnosis
 (0, 588, 64, 640) click=1 cls=FrameLayout text='' desc='For You' id=
 (13, 621, 50, 635) click=0 cls=TextView text='For You' desc='' id=com.freereels.app:id/navigation_bar_item_small_label_view
 (64, 588, 128, 640) click=0 cls=FrameLayout text='' desc='Home' id=

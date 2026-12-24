@@ -1,4 +1,4 @@
-activity=    topResumedActivity=ActivityRecord{7296a48 u0 com.freereels.app/com.dramawave.app.MainActivity t9}
+activity=    topResumedActivity=ActivityRecord{f7df68c u0 com.freereels.app/com.dramawave.app.MainActivity t9}
 auth_failures=18
-png_bytes=26390
+png_bytes=26445
 crash=0 bytes
